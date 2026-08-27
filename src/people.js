@@ -9,6 +9,35 @@ function shuffledCopy(arr) {
   return copy;
 }
 
+function normalizePersonName(name) {
+  return name
+    .normalize('NFD')
+    .replace(/[̀-ͯ]/g, '')
+    .trim()
+    .toLowerCase();
+}
+
+// Figure names are identical across every locale (Wikipedia lookup keys),
+// so I18N.lifePathData() is a safe source regardless of current language.
+function findPersonPath(query) {
+  const key = normalizePersonName(query);
+  if (!key) return null;
+
+  const data = I18N.lifePathData();
+  for (const n of Object.keys(data)) {
+    const match = (data[n].figures || []).find(name => normalizePersonName(name) === key);
+    if (match) return { name: match, number: Number(n) };
+  }
+  return null;
+}
+
+function allFigureNames() {
+  const data = I18N.lifePathData();
+  const names = new Set();
+  Object.keys(data).forEach(n => (data[n].figures || []).forEach(name => names.add(name)));
+  return Array.from(names).sort((a, b) => a.localeCompare(b));
+}
+
 function initials(name) {
   return name
     .split(' ')

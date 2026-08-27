@@ -111,7 +111,18 @@
     <button id="calculate"></button>
   </div>
 
+  <div class="card" id="lookupCard">
+    <label id="lookupLabel"></label>
+    <div class="lookup-row">
+      <input type="text" id="personSearch" list="personNamesList" autocomplete="off" spellcheck="false">
+      <datalist id="personNamesList"></datalist>
+    </div>
+    <p class="lookup-error" id="lookupError" hidden></p>
+    <button id="lookupBtn" type="button"></button>
+  </div>
+
   <div class="card" id="result">
+    <div class="result-source" id="resultSource" hidden></div>
     <div class="number-display">
       <div class="big" id="number"></div>
       <div class="title" id="numberTitle"></div>
@@ -379,6 +390,7 @@
 
   const btn = document.getElementById('calculate');
   const resultEl = document.getElementById('result');
+  const resultSourceEl = document.getElementById('resultSource');
   const numberEl = document.getElementById('number');
   const numberTitleEl = document.getElementById('numberTitle');
   const meaningEl = document.getElementById('meaning');
@@ -386,7 +398,12 @@
   const figuresEl = document.getElementById('figures');
   const breakdownEl = document.getElementById('breakdown');
   const toggleBtn = document.getElementById('toggleBreakdown');
+  const personSearchInput = document.getElementById('personSearch');
+  const personNamesListEl = document.getElementById('personNamesList');
+  const lookupBtn = document.getElementById('lookupBtn');
+  const lookupErrorEl = document.getElementById('lookupError');
   let breakdownShowing = false;
+  let lastRender = null;
 
   toggleBtn.addEventListener('click', () => {
     breakdownShowing = breakdownEl.style.display === 'none';
@@ -394,23 +411,16 @@
     toggleBtn.textContent = I18N.t(breakdownShowing ? 'hideWorking' : 'showWorking');
   });
 
-  btn.addEventListener('click', () => {
-    const selected = getSelected();
-    if (!selected) {
-      const invalid = !yearInput.value || Number(yearInput.value) < 1900 || Number(yearInput.value) > currentYear
-        ? yearInput
-        : parseMonth(monthInput.value) === null ? monthInput : dayInput;
-      invalid.focus();
-      return;
-    }
-    saveDob();
-    const { year, month, day } = selected;
-    const { result, breakdown } = calculateLifePath(year, month, day);
-    const data = I18N.lifePathData()[result];
+  function showResult(number, opts) {
+    opts = opts || {};
+    const data = I18N.lifePathData()[number];
 
-    setDialActive(dial, result);
+    setDialActive(dial, number);
 
-    numberEl.textContent = result;
+    resultSourceEl.hidden = !opts.sourceLabel;
+    resultSourceEl.textContent = opts.sourceLabel || '';
+
+    numberEl.textContent = number;
     numberTitleEl.textContent = data ? data.title : '';
     meaningEl.innerHTML = data ? data.meaning : '';
 
@@ -428,11 +438,60 @@
       figuresEl.appendChild(buildPeopleSection(shuffledCopy(data.figures)));
     }
 
-    breakdownEl.textContent = breakdown;
+    toggleBtn.hidden = !opts.breakdown;
+    breakdownEl.textContent = opts.breakdown || '';
     breakdownEl.style.display = 'none';
     breakdownShowing = false;
     toggleBtn.textContent = I18N.t('showWorking');
     resultEl.classList.add('visible');
+  }
+
+  btn.addEventListener('click', () => {
+    const selected = getSelected();
+    if (!selected) {
+      const invalid = !yearInput.value || Number(yearInput.value) < 1900 || Number(yearInput.value) > currentYear
+        ? yearInput
+        : parseMonth(monthInput.value) === null ? monthInput : dayInput;
+      invalid.focus();
+      return;
+    }
+    saveDob();
+    const { year, month, day } = selected;
+    const { result, breakdown } = calculateLifePath(year, month, day);
+    lastRender = () => showResult(result, { breakdown });
+    lastRender();
+    resultEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  });
+
+  function populatePersonList() {
+    personNamesListEl.innerHTML = allFigureNames().map(name => `<option value="${name}"></option>`).join('');
+  }
+
+  function doPersonLookup() {
+    const query = personSearchInput.value.trim();
+    lookupErrorEl.hidden = true;
+    if (!query) {
+      personSearchInput.focus();
+      return;
+    }
+    const match = findPersonPath(query);
+    if (!match) {
+      lookupErrorEl.textContent = I18N.t('personNotFound', { name: query });
+      lookupErrorEl.hidden = false;
+      return;
+    }
+    lastRender = () => showResult(match.number, { sourceLabel: I18N.t('resultForPerson', { name: match.name }) });
+    lastRender();
+    resultEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }
+
+  lookupBtn.addEventListener('click', doPersonLookup);
+  personSearchInput.addEventListener('input', () => { lookupErrorEl.hidden = true; });
+  personSearchInput.addEventListener('keydown', (e) => {
+    if (e.key === 'Enter') {
+      e.preventDefault();
+      doPersonLookup();
+    }
   });
 
   function applyTexts() {
@@ -450,6 +509,10 @@
     btn.textContent = I18N.t('calculateBtn');
     toggleBtn.textContent = I18N.t(breakdownShowing ? 'hideWorking' : 'showWorking');
     document.getElementById('txtFooter').textContent = I18N.t('footerIndex');
+    document.getElementById('lookupLabel').textContent = I18N.t('lookupLabel');
+    personSearchInput.placeholder = I18N.t('lookupPlaceholder');
+    lookupBtn.textContent = I18N.t('lookupBtn');
+    populatePersonList();
 
     const weekdays = I18N.t('weekdayShort');
     document.getElementById('dobWeekdays').innerHTML = weekdays.map(d => `<span>${d}</span>`).join('');
@@ -457,8 +520,8 @@
 
     if (!popup.hidden) renderGrid();
 
-    if (resultEl.classList.contains('visible')) {
-      btn.click();
+    if (resultEl.classList.contains('visible') && lastRender) {
+      lastRender();
     }
   }
 

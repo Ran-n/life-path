@@ -732,12 +732,67 @@ button:focus-visible {
   outline-offset: 2px;
 }
 
+.lookup-row {
+  position: relative;
+}
+
+.lookup-row input {
+  width: 100%;
+  padding: 13px 14px;
+  background: var(--ink-900);
+  border: 1px solid var(--line);
+  border-radius: 3px;
+  color: var(--parchment);
+  font-family: var(--font-body);
+  font-size: 1rem;
+  transition: border-color 0.2s ease;
+}
+
+.lookup-row input::placeholder {
+  color: var(--muted);
+}
+
+.lookup-row input:hover {
+  border-color: var(--brass);
+}
+
+.lookup-row input:focus-visible {
+  outline: 2px solid var(--brass);
+  outline-offset: 1px;
+}
+
+.lookup-error {
+  margin: 12px 2px 0;
+  color: var(--brass-bright);
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  line-height: 1.5;
+}
+
+.lookup-error[hidden] {
+  display: none;
+}
+
 #result {
   display: none;
 }
 
 #result.visible {
   display: block;
+}
+
+.result-source {
+  text-align: center;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--brass);
+  margin-bottom: 16px;
+}
+
+.result-source[hidden] {
+  display: none;
 }
 
 .number-display {

@@ -6,6 +6,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ## [Unreleased]
 
+### Added
+
+- Name lookup on the calculator page: search any of the 453 notable figures and see their full life path reading (number, meaning, details, figures panel) exactly as if the dial had been read for their birth date, with autocomplete and full localization across all 25 languages
+
 ### Changed
 
 - Massively expanded the "notable figures" lists for every life path number with historical figures alongside the existing names (15–64 figures per number, up from a fixed 8, 453 total), so each spans multiple eras instead of skewing toward recent celebrities/politicians; also corrected several numerology mismatches surfaced along the way (e.g. Louis Armstrong was under path 1 instead of his actual 5, Mother Teresa under 33 instead of her actual 9)
