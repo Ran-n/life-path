@@ -8,9 +8,9 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ### Changed
 
-- Expanded the "notable figures" lists for every life path number with many more historical figures alongside the existing names (9–30 figures per number, up from a fixed 8), so each spans multiple eras instead of skewing toward recent celebrities/politicians; also corrected several numerology mismatches surfaced along the way (e.g. Louis Armstrong was under path 1 instead of his actual 5, Mother Teresa under 33 instead of her actual 9)
+- Massively expanded the "notable figures" lists for every life path number with historical figures alongside the existing names (15–64 figures per number, up from a fixed 8, 453 total), so each spans multiple eras instead of skewing toward recent celebrities/politicians; also corrected several numerology mismatches surfaced along the way (e.g. Louis Armstrong was under path 1 instead of his actual 5, Mother Teresa under 33 instead of her actual 9)
 - The figures panel is now paginated 8 at a time with prev/next controls, instead of loading every figure's Wikipedia card at once
-- Replaced the pagination prev/next buttons' text-glyph chevrons with crisp inline SVG icons, properly centered in their circles
+- Replaced the pagination prev/next buttons' text-glyph chevrons with crisp inline SVG icons, and fixed a global `button` margin-top rule that was pushing them 20px below the page-count label instead of centering with it
 
 ### Added
 

@@ -35,6 +35,12 @@ window.I18N.strings.en = {
   readFullProfile: "Read the full profile",
   hideFullProfile: "Hide the full profile",
 
+  lookupLabel: "Or find a name already on the dial",
+  lookupPlaceholder: "Type a name…",
+  lookupBtn: "Find Their Path",
+  personNotFound: "No one by that name is on the dial yet. Check the spelling and try again.",
+  resultForPerson: "{name}'s Life Path",
+
   monthNames: ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"],
   weekdayShort: ["S", "M", "T", "W", "T", "F", "S"]
 };
@@ -47,7 +53,7 @@ window.I18N.data.en = {
     strengths: ["Self-starting", "Original thinking", "Decisive under pressure", "Natural authority"],
     challenges: ["Impatience with others' pace", "Can tip into stubbornness", "Struggles to delegate"],
     compatible: [3, 5, 7],
-    figures: ["Elizabeth I", "William Shakespeare", "Isaac Newton", "George Washington", "Napoleon Bonaparte", "Ada Lovelace", "Emily Brontë", "Karl Marx", "Herman Melville", "Walt Whitman", "Florence Nightingale", "Susan B. Anthony", "Leo Tolstoy", "Alfred Nobel", "Nikola Tesla", "Rabindranath Tagore", "Charlie Chaplin", "Ernest Hemingway", "Walt Disney", "Grace Hopper", "Maya Angelou", "Martin Luther King Jr.", "Wangari Maathai", "Jim Morrison", "Bruce Springsteen", "Steve Jobs", "Eminem", "LeBron James", "Lady Gaga"],
+    figures: ["Elizabeth I", "William Shakespeare", "Isaac Newton", "George Washington", "Napoleon Bonaparte", "Ada Lovelace", "Emily Brontë", "Karl Marx", "Herman Melville", "Walt Whitman", "Florence Nightingale", "Susan B. Anthony", "Leo Tolstoy", "Alfred Nobel", "Nikola Tesla", "Rabindranath Tagore", "Charlie Chaplin", "Ernest Hemingway", "Walt Disney", "Grace Hopper", "Maya Angelou", "Martin Luther King Jr.", "Wangari Maathai", "Jim Morrison", "Bruce Springsteen", "Steve Jobs", "Eminem", "LeBron James", "Lady Gaga", "James Watt", "Ernest Rutherford", "Werner Heisenberg", "Carl Sagan", "E. O. Wilson", "Eugène Delacroix", "Georges Seurat", "Piet Mondrian", "Rainer Maria Rilke", "Gabriel García Márquez", "Wole Soyinka", "Salman Rushdie", "Chuck Berry", "Marvin Gaye", "Sam Cooke", "Konrad Adenauer", "Lech Walesa", "Mikhail Gorbachev", "Oliver Tambo", "John Lewis", "Billy Graham", "Averroes", "Magic Johnson", "Tiger Woods", "Lionel Messi", "Buster Keaton", "Humphrey Bogart", "Sean Connery", "Ernest Shackleton"],
     details: [
       "The Spark doesn't wait for permission. You'll usually be the one who raises a hand first, ships the rough draft first, or walks into the unfamiliar room first — not because you're fearless, but because moving beats standing still while you figure out if you're afraid.",
       "Teams and relationships ask you to slow your pace to someone else's, and that's the part of this path that chafes. You'd rather own a decision outright than negotiate it, which wins you a lot of ground fast but can leave the people around you feeling like passengers instead of co-pilots.",
@@ -61,7 +67,7 @@ window.I18N.data.en = {
     strengths: ["Reads a room instantly", "Patient mediator", "Deeply loyal", "Detail-aware"],
     challenges: ["Conflict-averse", "Over-gives at their own expense", "Indecisive alone"],
     compatible: [4, 6, 8],
-    figures: ["Elizabeth Cady Stanton", "Claude Monet", "Amelia Earhart", "Ella Fitzgerald", "Joe Biden", "Madonna", "Tony Robbins", "Barack Obama", "Jennifer Aniston", "Jennifer Lopez", "Kobe Bryant"],
+    figures: ["Elizabeth Cady Stanton", "Claude Monet", "Amelia Earhart", "Ella Fitzgerald", "Joe Biden", "Madonna", "Tony Robbins", "Barack Obama", "Jennifer Aniston", "Jennifer Lopez", "Kobe Bryant", "Gustav Klimt", "Marc Chagall", "Kazuo Ishiguro", "Gustav Mahler", "Judi Dench", "Yuri Gagarin", "Sally Ride", "John Glenn"],
     details: [
       "The Bridge exists to connect two sides, and that's how you tend to live — measuring almost every choice, from a job to a friendship, by whether it draws people closer or pushes them apart. A partnership that works smoothly matters more to you than one that wins.",
       "The wear shows up quietly. You'll swallow a complaint rather than risk tension, or let a deserved ask go unspoken because pushing for it feels like picking a fight. Over years, that habit can mean you're the last name on the list of people whose needs get met — including your own list.",
@@ -75,7 +81,7 @@ window.I18N.data.en = {
     strengths: ["Magnetic communicator", "Quick wit", "Optimistic outlook", "Artistic instinct"],
     challenges: ["Scatters focus across projects", "Avoids hard emotions with humor", "Prone to mood swings"],
     compatible: [1, 5, 9],
-    figures: ["Andrew Jackson", "John Quincy Adams", "Jane Austen", "Charles Dickens", "Queen Victoria", "Anne Sullivan", "W.E.B. Du Bois", "Franz Kafka", "Frida Kahlo", "Indira Gandhi", "Shirley Chisholm", "Fidel Castro", "Thich Nhat Hanh", "Anne Frank", "Audrey Hepburn", "Wilma Mankiller", "David Bowie", "Hillary Clinton", "Jackie Chan", "John Travolta", "Chris Rock", "Vin Diesel", "Snoop Dogg", "Katy Perry"],
+    figures: ["Andrew Jackson", "John Quincy Adams", "Jane Austen", "Charles Dickens", "Queen Victoria", "Anne Sullivan", "W.E.B. Du Bois", "Franz Kafka", "Frida Kahlo", "Indira Gandhi", "Shirley Chisholm", "Fidel Castro", "Thich Nhat Hanh", "Anne Frank", "Audrey Hepburn", "Wilma Mankiller", "David Bowie", "Hillary Clinton", "Jackie Chan", "John Travolta", "Chris Rock", "Vin Diesel", "Snoop Dogg", "Katy Perry", "Robert Koch", "Niels Bohr", "James Watson", "Salvador Dalí", "Johann Wolfgang von Goethe", "Victor Hugo", "F. Scott Fitzgerald", "Nina Simone", "Emperor Meiji", "C.S. Lewis", "Thomas Merton", "Cristiano Ronaldo", "Groucho Marx"],
     details: [
       "The Muse turns almost anything into material — a bad day becomes a good story, a stray thought becomes a caption worth writing. Words come easily to you, which is why so many people on this path end up on a stage, in front of a camera, or behind a byline without quite planning to.",
       "Pulling people in is the easy part; keeping them close is the harder one. You'd rather keep a conversation fun and moving than sit inside something heavy, and a long commitment can start to feel like it's fencing off every other possibility still out there worth trying.",
@@ -89,7 +95,7 @@ window.I18N.data.en = {
     strengths: ["Relentless work ethic", "Reliable under pressure", "Methodical planner", "Loyal to commitments"],
     challenges: ["Rigid about process", "Resistant to sudden change", "Can overwork to exhaustion"],
     compatible: [2, 6, 8],
-    figures: ["Leonardo da Vinci", "Sarah Josepha Hale", "Sitting Bull", "Sigmund Freud", "Marie Curie", "Guglielmo Marconi", "Frances Perkins", "Che Guevara", "Clint Eastwood", "Harvey Milk", "Oprah Winfrey", "Bill Gates", "Demi Moore", "Kim Kardashian"],
+    figures: ["Leonardo da Vinci", "Sarah Josepha Hale", "Sitting Bull", "Sigmund Freud", "Marie Curie", "Guglielmo Marconi", "Frances Perkins", "Che Guevara", "Clint Eastwood", "Harvey Milk", "Oprah Winfrey", "Bill Gates", "Demi Moore", "Kim Kardashian", "Michael Faraday", "John Snow", "Gregor Mendel", "Max Planck", "Enrico Fermi", "J. Robert Oppenheimer", "Henri Matisse", "Wassily Kandinsky", "Robert Frost", "Richard Wagner", "King George VI", "Toussaint Louverture", "Kwame Nkrumah", "Julius Nyerere", "David Ben-Gurion", "Margaret Thatcher", "Desmond Tutu", "Dietrich Bonhoeffer", "Rumi", "Babe Ruth", "Larry Bird", "Vasco da Gama"],
     details: [
       "The Foundation holds weight without needing to announce it. You're rarely the loudest presence in a room, but you're often the one thing everyone else is quietly relying on, because you process a setback methodically instead of dramatically and then just keep going.",
       "That trust in method, built up over years, is also where the ceiling sits. Once you've decided how something is supposed to be done, a better way can have a hard time getting past the door — the discipline that makes you reliable can just as easily make you hard to update.",
@@ -103,7 +109,7 @@ window.I18N.data.en = {
     strengths: ["Adapts on the fly", "Magnetic curiosity", "Fearless with change", "Broad skill range"],
     challenges: ["Commitment feels confining", "Restless, easily bored", "Impulsive decisions"],
     compatible: [1, 3, 7],
-    figures: ["Benjamin Franklin", "Thomas Jefferson", "Simón Bolívar", "Abraham Lincoln", "Charles Darwin", "Frédéric Chopin", "Søren Kierkegaard", "James Clerk Maxwell", "Vincent van Gogh", "Helen Keller", "Franklin D. Roosevelt", "Georgia O'Keeffe", "Clark Gable", "Louis Armstrong", "Malcolm X", "Steven Spielberg", "Denzel Washington", "J.K. Rowling", "Jay-Z", "Angelina Jolie", "Beyoncé", "Mark Zuckerberg", "Bruno Mars"],
+    figures: ["Benjamin Franklin", "Thomas Jefferson", "Simón Bolívar", "Abraham Lincoln", "Charles Darwin", "Frédéric Chopin", "Søren Kierkegaard", "James Clerk Maxwell", "Vincent van Gogh", "Helen Keller", "Franklin D. Roosevelt", "Georgia O'Keeffe", "Clark Gable", "Louis Armstrong", "Malcolm X", "Steven Spielberg", "Denzel Washington", "J.K. Rowling", "Jay-Z", "Angelina Jolie", "Beyoncé", "Mark Zuckerberg", "Bruno Mars", "Linus Pauling", "Paul Cézanne", "Auguste Renoir", "Keith Haring", "Jean-Michel Basquiat", "James Joyce", "Herman Hesse", "William Faulkner", "John Steinbeck", "Jorge Luis Borges", "Yukio Mishima", "John Coltrane", "Little Richard", "José de San Martín", "Haile Selassie", "Theodore Roosevelt", "Steve Biko", "Stokely Carmichael", "Coretta Scott King", "Ibn Khaldun", "Avicenna", "Billie Jean King", "Michael Phelps", "Marlon Brando", "Sidney Poitier", "Roald Amundsen"],
     details: [
       "The Wind doesn't settle in one direction for long. You learn by doing rather than by planning it out first, and the second something stops teaching you anything new, some part of you is already scanning for the next thing worth chasing.",
       "That same restlessness makes new people easy to meet and hard to keep. You're generous and exciting in the early stretch of a friendship or a romance, but the pull to move on can hit right as things are about to get deep — and staying past that point takes real, deliberate effort for you.",
@@ -117,7 +123,7 @@ window.I18N.data.en = {
     strengths: ["Natural caretaker", "Strong sense of justice", "Builds community", "Dependable anchor"],
     challenges: ["Takes on too much responsibility", "Can be controlling 'for their own good'", "Neglects own needs"],
     compatible: [2, 4, 9],
-    figures: ["Joan of Arc", "Galileo Galilei", "James Madison", "Elizabeth Fry", "Lucretia Mott", "Thomas Edison", "Albert Einstein", "Eleanor Roosevelt", "D. H. Lawrence", "Agatha Christie", "Charles de Gaulle", "Dwight D. Eisenhower", "Ho Chi Minh", "Duke Ellington", "Alan Turing", "Bayard Rustin", "Warren Buffett", "Jane Goodall", "Barbara Jordan", "John Lennon", "Neil Young", "Stevie Wonder"],
+    figures: ["Joan of Arc", "Galileo Galilei", "James Madison", "Elizabeth Fry", "Lucretia Mott", "Thomas Edison", "Albert Einstein", "Eleanor Roosevelt", "D. H. Lawrence", "Agatha Christie", "Charles de Gaulle", "Dwight D. Eisenhower", "Ho Chi Minh", "Duke Ellington", "Alan Turing", "Bayard Rustin", "Warren Buffett", "Jane Goodall", "Barbara Jordan", "John Lennon", "Neil Young", "Stevie Wonder", "Francisco Goya", "Edgar Degas", "Edvard Munch", "Jackson Pollock", "Alexandre Dumas", "Honoré de Balzac", "Thomas Mann", "T.S. Eliot", "Pablo Neruda", "Robert Schumann", "Giuseppe Verdi", "Igor Stravinsky", "Sergei Rachmaninoff", "B.B. King", "Otis Redding", "James Brown", "Jawaharlal Nehru", "Richard Nixon", "Woodrow Wilson", "Vandana Shiva", "Pope Paul VI", "Rafael Nadal", "Cary Grant", "James Dean"],
     details: [
       "The Hearth warms a room just by being in it. Whoever's in front of you — a stranger, a close friend, someone you'd normally have nothing in common with — tends to get the same treatment from you: patience, respect, and a real offer of help, which is why counseling, teaching, and mentoring so often find people on this path rather than the other way around.",
       "That instinct extends past your own circle. Showing up for a cause, backing someone who's being overlooked, or simply being the one who notices when a person needs help feels less like generosity to you and more like the obvious thing to do.",
@@ -131,7 +137,7 @@ window.I18N.data.en = {
     strengths: ["Sharp analytical mind", "Comfortable alone", "Deep, focused study", "Trusts intuition"],
     challenges: ["Withdraws from others", "Overthinks decisions", "Guards emotions closely"],
     compatible: [1, 5, 11],
-    figures: ["Voltaire", "Frederick Douglass", "Louis Pasteur", "Emily Dickinson", "Pyotr Tchaikovsky", "Marcel Proust", "Winston Churchill", "Golda Meir", "Barbara McClintock", "Josephine Baker", "Katharine Hepburn", "Fannie Lou Hamer", "John F. Kennedy", "Marilyn Monroe", "Fred Rogers", "Toni Morrison", "Ruth Bader Ginsburg", "Bruce Lee", "Muhammad Ali", "Stephen Hawking", "Freddie Mercury", "Antonio Banderas", "Princess Diana", "Julia Roberts", "Elon Musk", "Leonardo DiCaprio", "Novak Djokovic", "Taylor Swift"],
+    figures: ["Voltaire", "Frederick Douglass", "Louis Pasteur", "Emily Dickinson", "Pyotr Tchaikovsky", "Marcel Proust", "Winston Churchill", "Golda Meir", "Barbara McClintock", "Josephine Baker", "Katharine Hepburn", "Fannie Lou Hamer", "John F. Kennedy", "Marilyn Monroe", "Fred Rogers", "Toni Morrison", "Ruth Bader Ginsburg", "Bruce Lee", "Muhammad Ali", "Stephen Hawking", "Freddie Mercury", "Antonio Banderas", "Princess Diana", "Julia Roberts", "Elon Musk", "Leonardo DiCaprio", "Novak Djokovic", "Taylor Swift", "Edward Jenner", "Stephen Jay Gould", "Tim Berners-Lee", "Paul Gauguin", "Diego Rivera", "Andy Warhol", "Friedrich Schiller", "Fyodor Dostoevsky", "Franz Liszt", "Johnny Cash", "Curtis Mayfield", "Queen Elizabeth II", "Vaclav Havel", "Harry S. Truman", "Jackie Robinson", "Wilma Rudolph", "Arthur Ashe", "Simone Biles", "Ian McKellen", "Buzz Aldrin"],
     details: [
       "The Lantern is for seeing by, not for crowds — you tend to spend more time turning a question over in private than talking it through out loud. What makes that habit useful rather than just introverted is pairing hard analysis with a gut sense that's usually right, so you rarely settle for the first explanation that comes along.",
       "You'll happily go deep into a subject on your own terms, but a rulebook that can't bend when new evidence shows up loses you fast — that goes for organized religion as much as office policy. Time alone isn't a deficit for you; it's the only condition under which your thinking actually gets clear.",
@@ -145,7 +151,7 @@ window.I18N.data.en = {
     strengths: ["Strategic ambition", "Sound judgment with resources", "Natural executive presence", "Resilient under setbacks"],
     challenges: ["Ties self-worth to results", "Can prioritize work over people", "Power struggles"],
     compatible: [2, 4, 22],
-    figures: ["Michelangelo", "Rembrandt", "Catherine the Great", "Ludwig van Beethoven", "Elizabeth Blackwell", "Harriet Tubman", "Andrew Carnegie", "Alexander Graham Bell", "Oscar Wilde", "Emmeline Pankhurst", "Rudyard Kipling", "Pablo Picasso", "Dorothy Day", "George Orwell", "Jonas Salk", "Nelson Mandela", "Rosalind Franklin", "James Baldwin", "Paul Newman", "Cesar Chavez", "Neil Armstrong", "Bob Dylan", "Aretha Franklin", "Barbra Streisand", "Martin Scorsese", "Aung San Suu Kyi", "Robin Williams", "Sandra Bullock", "Matt Damon", "Dwayne Johnson"],
+    figures: ["Michelangelo", "Rembrandt", "Catherine the Great", "Ludwig van Beethoven", "Elizabeth Blackwell", "Harriet Tubman", "Andrew Carnegie", "Alexander Graham Bell", "Oscar Wilde", "Emmeline Pankhurst", "Rudyard Kipling", "Pablo Picasso", "Dorothy Day", "George Orwell", "Jonas Salk", "Nelson Mandela", "Rosalind Franklin", "James Baldwin", "Paul Newman", "Cesar Chavez", "Neil Armstrong", "Bob Dylan", "Aretha Franklin", "Barbra Streisand", "Martin Scorsese", "Aung San Suu Kyi", "Robin Williams", "Sandra Bullock", "Matt Damon", "Dwayne Johnson", "Dmitri Mendeleev", "Erwin Schrödinger", "Richard Feynman", "Katherine Johnson", "Hedy Lamarr", "Rembrandt van Rijn", "Johannes Vermeer", "Mary Cassatt", "Ezra Pound", "Henry James", "Isabel Allende", "Naguib Mahfouz", "Johann Sebastian Bach", "Buddy Holly", "Sun Yat-sen", "Willy Brandt", "Francois Mitterrand", "Boris Yeltsin", "Deng Xiaoping", "Gerald Ford", "Lyndon B. Johnson", "Ulysses S. Grant", "James Monroe", "Huey Newton", "Medgar Evers", "Ibn Battuta", "Al-Khwarizmi", "Jesse Owens", "Wayne Gretzky", "Usain Bolt", "Roger Federer", "Ingrid Bergman", "Grace Kelly", "Elizabeth Taylor"],
     details: [
       "The Scale weighs effort against result, and you tend to grade your own life the same way — the bigger the target, the more it means to actually hit it. Money and status aren't really the goal for you so much as the receipt proving the work happened.",
       "Being told what to do by someone you don't respect is close to intolerable. You lead as naturally as you breathe, so pushing back on authority is almost automatic for you, even when going along would clearly cost less. The slower lesson is that every relationship, a boss included, still runs on give-and-take, not just your read being right.",
@@ -159,7 +165,7 @@ window.I18N.data.en = {
     strengths: ["Deep empathy", "Big-picture idealism", "Generous with time and resources", "Wise perspective"],
     challenges: ["Struggles to let go", "Martyr tendencies", "Disappointed by others' self-interest"],
     compatible: [3, 6, 33],
-    figures: ["Sojourner Truth", "Henry David Thoreau", "Maria Mitchell", "Gustave Flaubert", "Louisa May Alcott", "John Muir", "John D. Rockefeller", "Anton Chekhov", "Mahatma Gandhi", "Albert Schweitzer", "Carl Jung", "Virginia Woolf", "Khalil Gibran", "Zora Neale Hurston", "Marian Anderson", "Mother Teresa", "Jimmy Carter", "Elvis Presley", "Jimi Hendrix", "Bob Marley", "Prince", "Jim Carrey", "Whitney Houston", "Alicia Keys", "Serena Williams", "Ariana Grande", "Malala Yousafzai"],
+    figures: ["Sojourner Truth", "Henry David Thoreau", "Maria Mitchell", "Gustave Flaubert", "Louisa May Alcott", "John Muir", "John D. Rockefeller", "Anton Chekhov", "Mahatma Gandhi", "Albert Schweitzer", "Carl Jung", "Virginia Woolf", "Khalil Gibran", "Zora Neale Hurston", "Marian Anderson", "Mother Teresa", "Jimmy Carter", "Elvis Presley", "Jimi Hendrix", "Bob Marley", "Prince", "Jim Carrey", "Whitney Houston", "Alicia Keys", "Serena Williams", "Ariana Grande", "Malala Yousafzai", "Joseph Lister", "Henri de Toulouse-Lautrec", "Haruki Murakami", "George Frideric Handel", "Johannes Brahms", "Billie Holiday", "Ray Charles", "Dolores Huerta", "Angela Davis", "Thurgood Marshall", "Pope John XXIII", "G.K. Chesterton", "Jack Nicklaus", "Morgan Freeman", "Anthony Hopkins", "Ferdinand Magellan", "Marco Polo"],
     details: [
       "The Horizon is earned by walking toward it, and so is your particular kind of wisdom — less borrowed philosophy, more the residue of having actually been through something and come out the other side. People end up leaning on you for exactly that reason, and you tend to let them, because what you know genuinely helps.",
       "A pull toward something larger than yourself — spiritual, religious, or just a strong gut sense — often runs underneath the surface here, less as a habit than as ballast. When logic runs out mid-crisis, that's usually what steadies you.",
@@ -173,7 +179,7 @@ window.I18N.data.en = {
     strengths: ["Heightened intuition", "Inspires through presence", "Sees patterns others miss", "Visionary empathy"],
     challenges: ["Nervous energy, anxiety-prone", "Sets impossibly high standards", "Feels others' emotions too intensely"],
     compatible: [2, 7, 22],
-    figures: ["Julius Caesar", "Wolfgang Amadeus Mozart", "Hans Christian Andersen", "Otto von Bismarck", "Jules Verne", "Booker T. Washington", "Beatrix Potter", "Mary McLeod Bethune", "Coco Chanel", "Rosa Parks", "Bill Clinton", "Michael Jordan", "Michelle Obama", "David Beckham"],
+    figures: ["Julius Caesar", "Wolfgang Amadeus Mozart", "Hans Christian Andersen", "Otto von Bismarck", "Jules Verne", "Booker T. Washington", "Beatrix Potter", "Mary McLeod Bethune", "Coco Chanel", "Rosa Parks", "Bill Clinton", "Michael Jordan", "Michelle Obama", "David Beckham", "J.M.W. Turner", "Édouard Manet", "Berthe Morisot", "Willa Cather", "Antonio Vivaldi", "Joseph Haydn", "Franz Schubert", "Giacomo Puccini", "Claude Debussy", "Édith Piaf", "Chiang Kai-shek", "Ronald Reagan", "John Adams", "Ella Baker", "Reinhold Niebuhr", "Pelé", "Diego Maradona", "Edmund Hillary", "Valentina Tereshkova"],
     details: [
       "The Mirror reflects what's usually invisible, and that's close to what your instincts do — a read on people and situations that runs well past ordinary hunches, closer to what others might call a sixth sense. The point of that gift was never just to have it; it's meant to be used for someone besides yourself.",
       "Carrying a Master Number is a heavier load than it looks, and 11 is no exception — self-doubt and a wired, anxious energy tend to shadow this path, making it genuinely hard to trust what you're picking up on rather than second-guess it. Most of the work here is that trust, not the sensitivity itself, which was never really in question.",
@@ -187,7 +193,7 @@ window.I18N.data.en = {
     strengths: ["Turns vision into structure", "Operates at massive scale", "Disciplined execution", "Practical idealism"],
     challenges: ["Crushing self-imposed pressure", "Fear of not living up to potential", "Overextends on scope"],
     compatible: [4, 8, 11],
-    figures: ["Harriet Beecher Stowe", "Mark Twain", "Ida B. Wells", "Rachel Carson", "Anne Sexton", "Dalai Lama", "Paul McCartney", "Richard Branson", "Will Smith"],
+    figures: ["Harriet Beecher Stowe", "Mark Twain", "Ida B. Wells", "Rachel Carson", "Anne Sexton", "Dalai Lama", "Paul McCartney", "Richard Branson", "Will Smith", "Francis Crick", "Chinua Achebe", "Antonín Dvořák", "Miles Davis", "Charlie Parker", "Andrew Johnson"],
     details: [
       "The Blueprint is only worth anything once it's built, and that's the standard you tend to hold yourself to — the number most capable of turning a fuzzy dream into something you can actually stand inside. There's real weight to it too: it can feel like you've been handed a gift you now owe the world something built with, even if it takes years to figure out what.",
       "What separates you from other hard workers isn't effort, it's scope — you're rarely climbing a ladder just to climb it, you're building toward something that outlasts you. That same sense of obligation can curdle into a sharp fear of falling short, and learning to burn that fear as fuel instead of freezing under it is most of the job.",
@@ -201,7 +207,7 @@ window.I18N.data.en = {
     strengths: ["Selfless devotion to others", "Healing, uplifting presence", "Rare emotional wisdom", "Leads by example"],
     challenges: ["Extreme self-sacrifice", "Rarely asks for help", "Burnout from carrying others"],
     compatible: [6, 9, 11],
-    figures: ["Wilbur Wright", "Vladimir Lenin", "Meryl Streep"],
+    figures: ["Wilbur Wright", "Vladimir Lenin", "Meryl Streep", "Fred Hampton"],
     details: [
       "The Flame is the rarest mark on the whole dial — it takes an unusual alignment of birth-date numbers to land here at all, and the people who do get called Master Teachers: healers who show others the way back to their own heart, mostly by example.",
       "Selflessness runs through nearly everything you do. You listen without waiting for your turn to talk, and you offer a kind of emotional support that's genuinely hard to find elsewhere — which is exactly why the people close to you count themselves lucky. The flip side is that the same instinct to give first can leave your own needs sitting unattended for years at a stretch.",
