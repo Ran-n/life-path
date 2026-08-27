@@ -41,6 +41,9 @@ window.I18N.strings.es = {
   personNotFound: "Nadie con ese nombre está en el dial todavía. Revisa la ortografía e inténtalo de nuevo.",
   resultForPerson: "El Camino de Vida de {name}",
 
+  tabByDate: "Por Fecha",
+  tabByName: "Por Nombre",
+
   monthNames: ["Enero", "Febrero", "Marzo", "Abril", "Mayo", "Junio", "Julio", "Agosto", "Septiembre", "Octubre", "Noviembre", "Diciembre"],
   weekdayShort: ["D", "L", "M", "X", "J", "V", "S"]
 };
@@ -151,7 +154,7 @@ window.I18N.data.es = {
     strengths: ["Ambición estratégica", "Buen juicio con los recursos", "Presencia ejecutiva natural", "Resiliente ante los contratiempos"],
     challenges: ["Liga la autoestima a los resultados", "Puede priorizar el trabajo sobre las personas", "Luchas de poder"],
     compatible: [2, 4, 22],
-    figures: ["Michelangelo", "Rembrandt", "Catherine the Great", "Ludwig van Beethoven", "Elizabeth Blackwell", "Harriet Tubman", "Andrew Carnegie", "Alexander Graham Bell", "Oscar Wilde", "Emmeline Pankhurst", "Rudyard Kipling", "Pablo Picasso", "Dorothy Day", "George Orwell", "Jonas Salk", "Nelson Mandela", "Rosalind Franklin", "James Baldwin", "Paul Newman", "Cesar Chavez", "Neil Armstrong", "Bob Dylan", "Aretha Franklin", "Barbra Streisand", "Martin Scorsese", "Aung San Suu Kyi", "Robin Williams", "Sandra Bullock", "Matt Damon", "Dwayne Johnson", "Dmitri Mendeleev", "Erwin Schrödinger", "Richard Feynman", "Katherine Johnson", "Hedy Lamarr", "Rembrandt van Rijn", "Johannes Vermeer", "Mary Cassatt", "Ezra Pound", "Henry James", "Isabel Allende", "Naguib Mahfouz", "Johann Sebastian Bach", "Buddy Holly", "Sun Yat-sen", "Willy Brandt", "Francois Mitterrand", "Boris Yeltsin", "Deng Xiaoping", "Gerald Ford", "Lyndon B. Johnson", "Ulysses S. Grant", "James Monroe", "Huey Newton", "Medgar Evers", "Ibn Battuta", "Al-Khwarizmi", "Jesse Owens", "Wayne Gretzky", "Usain Bolt", "Roger Federer", "Ingrid Bergman", "Grace Kelly", "Elizabeth Taylor"],
+    figures: ["Michelangelo", "Rembrandt", "Catherine the Great", "Ludwig van Beethoven", "Elizabeth Blackwell", "Harriet Tubman", "Andrew Carnegie", "Alexander Graham Bell", "Oscar Wilde", "Emmeline Pankhurst", "Rudyard Kipling", "Pablo Picasso", "Dorothy Day", "George Orwell", "Jonas Salk", "Nelson Mandela", "Rosalind Franklin", "James Baldwin", "Paul Newman", "Cesar Chavez", "Neil Armstrong", "Bob Dylan", "Aretha Franklin", "Barbra Streisand", "Martin Scorsese", "Aung San Suu Kyi", "Robin Williams", "Sandra Bullock", "Matt Damon", "Dwayne Johnson", "Dmitri Mendeleev", "Erwin Schrödinger", "Richard Feynman", "Katherine Johnson", "Hedy Lamarr", "Johannes Vermeer", "Mary Cassatt", "Ezra Pound", "Henry James", "Isabel Allende", "Naguib Mahfouz", "Johann Sebastian Bach", "Buddy Holly", "Sun Yat-sen", "Willy Brandt", "Francois Mitterrand", "Boris Yeltsin", "Deng Xiaoping", "Gerald Ford", "Lyndon B. Johnson", "Ulysses S. Grant", "James Monroe", "Huey Newton", "Medgar Evers", "Ibn Battuta", "Al-Khwarizmi", "Jesse Owens", "Wayne Gretzky", "Usain Bolt", "Roger Federer", "Ingrid Bergman", "Grace Kelly", "Elizabeth Taylor"],
     details: [
       "La Balanza pesa el esfuerzo frente al resultado, y tiendes a juzgar tu propia vida de la misma manera — cuanto mayor es el objetivo, más significa alcanzarlo de verdad. El dinero y el estatus no son realmente la meta para ti, sino el recibo que demuestra que el trabajo ocurrió.",
       "Que alguien a quien no respetas te diga lo que tienes que hacer es casi intolerable. Lideras con la misma naturalidad con que respiras, por lo que enfrentarte a la autoridad es casi automático para ti, aunque ceder claramente costara menos. La lección más lenta es que toda relación, incluida la de un jefe, funciona con el dar y el recibir, no sólo con que tengas razón.",

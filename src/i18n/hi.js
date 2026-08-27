@@ -41,6 +41,9 @@ window.I18N.strings.hi = {
   personNotFound: "इस नाम से कोई चक्र पर नहीं है। वर्तनी जाँचें और फिर से प्रयास करें।",
   resultForPerson: "{name} का जीवन पथ",
 
+  tabByDate: "तिथि से",
+  tabByName: "नाम से",
+
   monthNames: ["जनवरी", "फ़रवरी", "मार्च", "अप्रैल", "मई", "जून", "जुलाई", "अगस्त", "सितंबर", "अक्टूबर", "नवंबर", "दिसंबर"],
   weekdayShort: ["र", "सो", "मं", "बु", "गु", "शु", "श"]
 };
@@ -151,7 +154,7 @@ window.I18N.data.hi = {
     strengths: ["रणनीतिक महत्वाकांक्षा", "संसाधनों पर सटीक निर्णय", "स्वाभाविक कार्यकारी उपस्थिति", "झटकों में लचीलापन"],
     challenges: ["आत्म-मूल्य को नतीजों से जोड़ते हैं", "काम को लोगों से ऊपर रख सकते हैं", "सत्ता-संघर्ष"],
     compatible: [2, 4, 22],
-    figures: ["Michelangelo", "Rembrandt", "Catherine the Great", "Ludwig van Beethoven", "Elizabeth Blackwell", "Harriet Tubman", "Andrew Carnegie", "Alexander Graham Bell", "Oscar Wilde", "Emmeline Pankhurst", "Rudyard Kipling", "Pablo Picasso", "Dorothy Day", "George Orwell", "Jonas Salk", "Nelson Mandela", "Rosalind Franklin", "James Baldwin", "Paul Newman", "Cesar Chavez", "Neil Armstrong", "Bob Dylan", "Aretha Franklin", "Barbra Streisand", "Martin Scorsese", "Aung San Suu Kyi", "Robin Williams", "Sandra Bullock", "Matt Damon", "Dwayne Johnson", "Dmitri Mendeleev", "Erwin Schrödinger", "Richard Feynman", "Katherine Johnson", "Hedy Lamarr", "Rembrandt van Rijn", "Johannes Vermeer", "Mary Cassatt", "Ezra Pound", "Henry James", "Isabel Allende", "Naguib Mahfouz", "Johann Sebastian Bach", "Buddy Holly", "Sun Yat-sen", "Willy Brandt", "Francois Mitterrand", "Boris Yeltsin", "Deng Xiaoping", "Gerald Ford", "Lyndon B. Johnson", "Ulysses S. Grant", "James Monroe", "Huey Newton", "Medgar Evers", "Ibn Battuta", "Al-Khwarizmi", "Jesse Owens", "Wayne Gretzky", "Usain Bolt", "Roger Federer", "Ingrid Bergman", "Grace Kelly", "Elizabeth Taylor"],
+    figures: ["Michelangelo", "Rembrandt", "Catherine the Great", "Ludwig van Beethoven", "Elizabeth Blackwell", "Harriet Tubman", "Andrew Carnegie", "Alexander Graham Bell", "Oscar Wilde", "Emmeline Pankhurst", "Rudyard Kipling", "Pablo Picasso", "Dorothy Day", "George Orwell", "Jonas Salk", "Nelson Mandela", "Rosalind Franklin", "James Baldwin", "Paul Newman", "Cesar Chavez", "Neil Armstrong", "Bob Dylan", "Aretha Franklin", "Barbra Streisand", "Martin Scorsese", "Aung San Suu Kyi", "Robin Williams", "Sandra Bullock", "Matt Damon", "Dwayne Johnson", "Dmitri Mendeleev", "Erwin Schrödinger", "Richard Feynman", "Katherine Johnson", "Hedy Lamarr", "Johannes Vermeer", "Mary Cassatt", "Ezra Pound", "Henry James", "Isabel Allende", "Naguib Mahfouz", "Johann Sebastian Bach", "Buddy Holly", "Sun Yat-sen", "Willy Brandt", "Francois Mitterrand", "Boris Yeltsin", "Deng Xiaoping", "Gerald Ford", "Lyndon B. Johnson", "Ulysses S. Grant", "James Monroe", "Huey Newton", "Medgar Evers", "Ibn Battuta", "Al-Khwarizmi", "Jesse Owens", "Wayne Gretzky", "Usain Bolt", "Roger Federer", "Ingrid Bergman", "Grace Kelly", "Elizabeth Taylor"],
     details: [
       "तराज़ू मेहनत और नतीजे को तौलती है, और आप अपनी ज़िंदगी को भी कुछ ऐसे ही आँकते हैं — जितना बड़ा लक्ष्य, उसे सच में हासिल करने का उतना ही मतलब। पैसा और रुतबा आपके लिए असली मकसद नहीं है — वे तो बस वह रसीद हैं जो साबित करती है कि काम हुआ।",
       "किसी ऐसे व्यक्ति का हुक्म मानना जिसका आप सम्मान नहीं करते, आपके लिए लगभग असहनीय है। नेतृत्व आपके लिए साँस लेने जितना स्वाभाविक है, इसलिए अधिकार से टकराना लगभग अपने-आप होता है, भले ही माना लेना साफ़ तौर पर कम खर्चीला हो। धीरे-धीरे जो सबक आता है वह यह है कि हर रिश्ता — बॉस भी — देना और लेना दोनों पर चलता है, केवल आपके सही होने पर नहीं।",

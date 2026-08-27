@@ -41,6 +41,9 @@ window.I18N.strings.ru = {
   personNotFound: "Пока никого с таким именем нет на циферблате. Проверьте написание и попробуйте снова.",
   resultForPerson: "Путь жизни {name}",
 
+  tabByDate: "По Дате",
+  tabByName: "По Имени",
+
   monthNames: ["Январь", "Февраль", "Март", "Апрель", "Май", "Июнь", "Июль", "Август", "Сентябрь", "Октябрь", "Ноябрь", "Декабрь"],
   weekdayShort: ["Вс", "Пн", "Вт", "Ср", "Чт", "Пт", "Сб"]
 };
@@ -151,7 +154,7 @@ window.I18N.data.ru = {
     strengths: ["Стратегические амбиции", "Здравый смысл в работе с ресурсами", "Природная управленческая харизма", "Устойчивость перед неудачами"],
     challenges: ["Привязывает самооценку к результатам", "Может ставить работу выше людей", "Борьба за власть"],
     compatible: [2, 4, 22],
-    figures: ["Michelangelo", "Rembrandt", "Catherine the Great", "Ludwig van Beethoven", "Elizabeth Blackwell", "Harriet Tubman", "Andrew Carnegie", "Alexander Graham Bell", "Oscar Wilde", "Emmeline Pankhurst", "Rudyard Kipling", "Pablo Picasso", "Dorothy Day", "George Orwell", "Jonas Salk", "Nelson Mandela", "Rosalind Franklin", "James Baldwin", "Paul Newman", "Cesar Chavez", "Neil Armstrong", "Bob Dylan", "Aretha Franklin", "Barbra Streisand", "Martin Scorsese", "Aung San Suu Kyi", "Robin Williams", "Sandra Bullock", "Matt Damon", "Dwayne Johnson", "Dmitri Mendeleev", "Erwin Schrödinger", "Richard Feynman", "Katherine Johnson", "Hedy Lamarr", "Rembrandt van Rijn", "Johannes Vermeer", "Mary Cassatt", "Ezra Pound", "Henry James", "Isabel Allende", "Naguib Mahfouz", "Johann Sebastian Bach", "Buddy Holly", "Sun Yat-sen", "Willy Brandt", "Francois Mitterrand", "Boris Yeltsin", "Deng Xiaoping", "Gerald Ford", "Lyndon B. Johnson", "Ulysses S. Grant", "James Monroe", "Huey Newton", "Medgar Evers", "Ibn Battuta", "Al-Khwarizmi", "Jesse Owens", "Wayne Gretzky", "Usain Bolt", "Roger Federer", "Ingrid Bergman", "Grace Kelly", "Elizabeth Taylor"],
+    figures: ["Michelangelo", "Rembrandt", "Catherine the Great", "Ludwig van Beethoven", "Elizabeth Blackwell", "Harriet Tubman", "Andrew Carnegie", "Alexander Graham Bell", "Oscar Wilde", "Emmeline Pankhurst", "Rudyard Kipling", "Pablo Picasso", "Dorothy Day", "George Orwell", "Jonas Salk", "Nelson Mandela", "Rosalind Franklin", "James Baldwin", "Paul Newman", "Cesar Chavez", "Neil Armstrong", "Bob Dylan", "Aretha Franklin", "Barbra Streisand", "Martin Scorsese", "Aung San Suu Kyi", "Robin Williams", "Sandra Bullock", "Matt Damon", "Dwayne Johnson", "Dmitri Mendeleev", "Erwin Schrödinger", "Richard Feynman", "Katherine Johnson", "Hedy Lamarr", "Johannes Vermeer", "Mary Cassatt", "Ezra Pound", "Henry James", "Isabel Allende", "Naguib Mahfouz", "Johann Sebastian Bach", "Buddy Holly", "Sun Yat-sen", "Willy Brandt", "Francois Mitterrand", "Boris Yeltsin", "Deng Xiaoping", "Gerald Ford", "Lyndon B. Johnson", "Ulysses S. Grant", "James Monroe", "Huey Newton", "Medgar Evers", "Ibn Battuta", "Al-Khwarizmi", "Jesse Owens", "Wayne Gretzky", "Usain Bolt", "Roger Federer", "Ingrid Bergman", "Grace Kelly", "Elizabeth Taylor"],
     details: [
       "Весы взвешивают усилие против результата, и вы склонны оценивать свою жизнь так же — чем крупнее цель, тем больше значит её действительное достижение. Деньги и статус не являются для вас самой целью — скорее квитанцией, подтверждающей, что работа была сделана.",
       "Получать приказы от того, кого вы не уважаете, почти невыносимо. Вы ведёте так же естественно, как дышите, поэтому оспорить чужой авторитет для вас почти рефлекторно — даже когда подчинение явно обошлось бы дешевле. Медленный урок состоит в том, что любые отношения, включая отношения с начальником, по-прежнему работают на взаимном обмене, а не только на вашей правоте.",

@@ -41,6 +41,9 @@ window.I18N.strings.ar = {
   personNotFound: "لا يوجد أحد بهذا الاسم على الدائرة بعد. تحقق من التهجئة وحاول مرة أخرى.",
   resultForPerson: "مسار حياة {name}",
 
+  tabByDate: "حسب التاريخ",
+  tabByName: "حسب الاسم",
+
   monthNames: ["يناير", "فبراير", "مارس", "أبريل", "مايو", "يونيو", "يوليو", "أغسطس", "سبتمبر", "أكتوبر", "نوفمبر", "ديسمبر"],
   weekdayShort: ["ح", "ن", "ث", "ر", "خ", "ج", "س"]
 };
@@ -151,7 +154,7 @@ window.I18N.data.ar = {
     strengths: ["طموح استراتيجي", "حكم سليم في إدارة الموارد", "حضور قيادي طبيعي", "مرن أمام الانتكسات"],
     challenges: ["يربط قيمة نفسه بالنتائج", "قد يُقدّم العمل على الناس", "صراعات على السلطة"],
     compatible: [2, 4, 22],
-    figures: ["Michelangelo", "Rembrandt", "Catherine the Great", "Ludwig van Beethoven", "Elizabeth Blackwell", "Harriet Tubman", "Andrew Carnegie", "Alexander Graham Bell", "Oscar Wilde", "Emmeline Pankhurst", "Rudyard Kipling", "Pablo Picasso", "Dorothy Day", "George Orwell", "Jonas Salk", "Nelson Mandela", "Rosalind Franklin", "James Baldwin", "Paul Newman", "Cesar Chavez", "Neil Armstrong", "Bob Dylan", "Aretha Franklin", "Barbra Streisand", "Martin Scorsese", "Aung San Suu Kyi", "Robin Williams", "Sandra Bullock", "Matt Damon", "Dwayne Johnson", "Dmitri Mendeleev", "Erwin Schrödinger", "Richard Feynman", "Katherine Johnson", "Hedy Lamarr", "Rembrandt van Rijn", "Johannes Vermeer", "Mary Cassatt", "Ezra Pound", "Henry James", "Isabel Allende", "Naguib Mahfouz", "Johann Sebastian Bach", "Buddy Holly", "Sun Yat-sen", "Willy Brandt", "Francois Mitterrand", "Boris Yeltsin", "Deng Xiaoping", "Gerald Ford", "Lyndon B. Johnson", "Ulysses S. Grant", "James Monroe", "Huey Newton", "Medgar Evers", "Ibn Battuta", "Al-Khwarizmi", "Jesse Owens", "Wayne Gretzky", "Usain Bolt", "Roger Federer", "Ingrid Bergman", "Grace Kelly", "Elizabeth Taylor"],
+    figures: ["Michelangelo", "Rembrandt", "Catherine the Great", "Ludwig van Beethoven", "Elizabeth Blackwell", "Harriet Tubman", "Andrew Carnegie", "Alexander Graham Bell", "Oscar Wilde", "Emmeline Pankhurst", "Rudyard Kipling", "Pablo Picasso", "Dorothy Day", "George Orwell", "Jonas Salk", "Nelson Mandela", "Rosalind Franklin", "James Baldwin", "Paul Newman", "Cesar Chavez", "Neil Armstrong", "Bob Dylan", "Aretha Franklin", "Barbra Streisand", "Martin Scorsese", "Aung San Suu Kyi", "Robin Williams", "Sandra Bullock", "Matt Damon", "Dwayne Johnson", "Dmitri Mendeleev", "Erwin Schrödinger", "Richard Feynman", "Katherine Johnson", "Hedy Lamarr", "Johannes Vermeer", "Mary Cassatt", "Ezra Pound", "Henry James", "Isabel Allende", "Naguib Mahfouz", "Johann Sebastian Bach", "Buddy Holly", "Sun Yat-sen", "Willy Brandt", "Francois Mitterrand", "Boris Yeltsin", "Deng Xiaoping", "Gerald Ford", "Lyndon B. Johnson", "Ulysses S. Grant", "James Monroe", "Huey Newton", "Medgar Evers", "Ibn Battuta", "Al-Khwarizmi", "Jesse Owens", "Wayne Gretzky", "Usain Bolt", "Roger Federer", "Ingrid Bergman", "Grace Kelly", "Elizabeth Taylor"],
     details: [
       "الميزان يزن الجهد مقابل النتيجة، وهكذا تميل إلى تقييم حياتك الخاصة — كلّما كان الهدف أكبر، كان الوصول إليه أكثر أهمية. المال والمكانة ليسا الهدف الحقيقي بقدر ما هما الإيصال الذي يُثبت أن العمل تمّ.",
       "تلقّي أوامر من شخص لا تحترمه يكاد يكون أمراً لا يُطاق. تقود بشكل طبيعي كما تتنفس، لذا فإن التحدي للسلطة يكاد يكون تلقائياً لديك، حتى حين يكون الانصياع سيُكلّف أقل وضوحاً. الدرس الأصعب هو أن كل علاقة، بما فيها مع رئيسك في العمل، تسير على المبادلة لا فقط على صحة رأيك.",

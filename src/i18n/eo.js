@@ -41,6 +41,9 @@ window.I18N.strings.eo = {
   personNotFound: "Neniu kun tiu nomo estas ankoraŭ sur la ciferplato. Kontrolu la literumadon kaj provu denove.",
   resultForPerson: "La Vivovojo de {name}",
 
+  tabByDate: "Laŭ Dato",
+  tabByName: "Laŭ Nomo",
+
   monthNames: ["Januaro", "Februaro", "Marto", "Aprilo", "Majo", "Junio", "Julio", "Aŭgusto", "Septembro", "Oktobro", "Novembro", "Decembro"],
   weekdayShort: ["D", "L", "Ma", "Me", "Ĵ", "V", "S"]
 };
@@ -151,7 +154,7 @@ window.I18N.data.eo = {
     strengths: ["Strategia ambicio", "Sana juĝo pri rimedoj", "Natura plenuma ĉeesto", "Eltenema ĉe retropasoj"],
     challenges: ["Ligas memvaloron al rezultoj", "Povas prioritati laboron super homojn", "Povo-luktoj"],
     compatible: [2, 4, 22],
-    figures: ["Michelangelo", "Rembrandt", "Catherine the Great", "Ludwig van Beethoven", "Elizabeth Blackwell", "Harriet Tubman", "Andrew Carnegie", "Alexander Graham Bell", "Oscar Wilde", "Emmeline Pankhurst", "Rudyard Kipling", "Pablo Picasso", "Dorothy Day", "George Orwell", "Jonas Salk", "Nelson Mandela", "Rosalind Franklin", "James Baldwin", "Paul Newman", "Cesar Chavez", "Neil Armstrong", "Bob Dylan", "Aretha Franklin", "Barbra Streisand", "Martin Scorsese", "Aung San Suu Kyi", "Robin Williams", "Sandra Bullock", "Matt Damon", "Dwayne Johnson", "Dmitri Mendeleev", "Erwin Schrödinger", "Richard Feynman", "Katherine Johnson", "Hedy Lamarr", "Rembrandt van Rijn", "Johannes Vermeer", "Mary Cassatt", "Ezra Pound", "Henry James", "Isabel Allende", "Naguib Mahfouz", "Johann Sebastian Bach", "Buddy Holly", "Sun Yat-sen", "Willy Brandt", "Francois Mitterrand", "Boris Yeltsin", "Deng Xiaoping", "Gerald Ford", "Lyndon B. Johnson", "Ulysses S. Grant", "James Monroe", "Huey Newton", "Medgar Evers", "Ibn Battuta", "Al-Khwarizmi", "Jesse Owens", "Wayne Gretzky", "Usain Bolt", "Roger Federer", "Ingrid Bergman", "Grace Kelly", "Elizabeth Taylor"],
+    figures: ["Michelangelo", "Rembrandt", "Catherine the Great", "Ludwig van Beethoven", "Elizabeth Blackwell", "Harriet Tubman", "Andrew Carnegie", "Alexander Graham Bell", "Oscar Wilde", "Emmeline Pankhurst", "Rudyard Kipling", "Pablo Picasso", "Dorothy Day", "George Orwell", "Jonas Salk", "Nelson Mandela", "Rosalind Franklin", "James Baldwin", "Paul Newman", "Cesar Chavez", "Neil Armstrong", "Bob Dylan", "Aretha Franklin", "Barbra Streisand", "Martin Scorsese", "Aung San Suu Kyi", "Robin Williams", "Sandra Bullock", "Matt Damon", "Dwayne Johnson", "Dmitri Mendeleev", "Erwin Schrödinger", "Richard Feynman", "Katherine Johnson", "Hedy Lamarr", "Johannes Vermeer", "Mary Cassatt", "Ezra Pound", "Henry James", "Isabel Allende", "Naguib Mahfouz", "Johann Sebastian Bach", "Buddy Holly", "Sun Yat-sen", "Willy Brandt", "Francois Mitterrand", "Boris Yeltsin", "Deng Xiaoping", "Gerald Ford", "Lyndon B. Johnson", "Ulysses S. Grant", "James Monroe", "Huey Newton", "Medgar Evers", "Ibn Battuta", "Al-Khwarizmi", "Jesse Owens", "Wayne Gretzky", "Usain Bolt", "Roger Federer", "Ingrid Bergman", "Grace Kelly", "Elizabeth Taylor"],
     details: [
       "La Pesilo pezas penon kontraŭ rezulto, kaj vi emas taksi vian propran vivon same — ju pli granda la celo, des pli ĝi signifas efektive atingi ĝin. Mono kaj statuso ne estas vere la celo por vi, sed la kvitanco pruvanta ke la laboro okazis.",
       "Esti dirata kion fari de iu kiun vi ne respektas estas preskaŭ neeltenebla. Vi gvidas same nature kiel vi spiras, do kontraŭstari aŭtoritaton estas preskaŭ aŭtomata por vi, eĉ kiam cedi klare kostus malpli. La pli malrapida leciono estas ke ĉiu rilato, inkluzive estron, ankoraŭ funkcias per doni-kaj-ricevi, ne nur per via interpretado esti prava.",

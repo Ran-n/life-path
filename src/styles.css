@@ -732,6 +732,45 @@ button:focus-visible {
   outline-offset: 2px;
 }
 
+.input-tabs {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 24px;
+}
+
+.input-tab {
+  flex: 1;
+  width: auto;
+  margin: 0;
+  padding: 10px 14px;
+  background: transparent;
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  color: var(--muted);
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: border-color 0.2s ease, color 0.2s ease, background 0.2s ease;
+}
+
+.input-tab:hover {
+  border-color: var(--brass);
+  color: var(--brass-bright);
+}
+
+.input-tab-active {
+  background: var(--brass-soft);
+  border-color: var(--brass);
+  color: var(--brass-bright);
+}
+
+.input-panel[hidden] {
+  display: none;
+}
+
 .lookup-row {
   position: relative;
 }

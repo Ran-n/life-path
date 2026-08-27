@@ -41,6 +41,9 @@ window.I18N.strings.ko = {
   personNotFound: "아직 다이얼에 그 이름이 없습니다. 철자를 확인하고 다시 시도하세요.",
   resultForPerson: "{name}의 라이프 패스",
 
+  tabByDate: "날짜로",
+  tabByName: "이름으로",
+
   monthNames: ["1월", "2월", "3월", "4월", "5월", "6월", "7월", "8월", "9월", "10월", "11월", "12월"],
   weekdayShort: ["일", "월", "화", "수", "목", "금", "토"]
 };
@@ -151,7 +154,7 @@ window.I18N.data.ko = {
     strengths: ["전략적 야망", "자원에 대한 탁월한 판단력", "타고난 리더의 존재감", "역경에 대한 회복력"],
     challenges: ["자기 가치를 결과에 연결함", "사람보다 일을 우선할 수 있음", "권력 다툼"],
     compatible: [2, 4, 22],
-    figures: ["Michelangelo", "Rembrandt", "Catherine the Great", "Ludwig van Beethoven", "Elizabeth Blackwell", "Harriet Tubman", "Andrew Carnegie", "Alexander Graham Bell", "Oscar Wilde", "Emmeline Pankhurst", "Rudyard Kipling", "Pablo Picasso", "Dorothy Day", "George Orwell", "Jonas Salk", "Nelson Mandela", "Rosalind Franklin", "James Baldwin", "Paul Newman", "Cesar Chavez", "Neil Armstrong", "Bob Dylan", "Aretha Franklin", "Barbra Streisand", "Martin Scorsese", "Aung San Suu Kyi", "Robin Williams", "Sandra Bullock", "Matt Damon", "Dwayne Johnson", "Dmitri Mendeleev", "Erwin Schrödinger", "Richard Feynman", "Katherine Johnson", "Hedy Lamarr", "Rembrandt van Rijn", "Johannes Vermeer", "Mary Cassatt", "Ezra Pound", "Henry James", "Isabel Allende", "Naguib Mahfouz", "Johann Sebastian Bach", "Buddy Holly", "Sun Yat-sen", "Willy Brandt", "Francois Mitterrand", "Boris Yeltsin", "Deng Xiaoping", "Gerald Ford", "Lyndon B. Johnson", "Ulysses S. Grant", "James Monroe", "Huey Newton", "Medgar Evers", "Ibn Battuta", "Al-Khwarizmi", "Jesse Owens", "Wayne Gretzky", "Usain Bolt", "Roger Federer", "Ingrid Bergman", "Grace Kelly", "Elizabeth Taylor"],
+    figures: ["Michelangelo", "Rembrandt", "Catherine the Great", "Ludwig van Beethoven", "Elizabeth Blackwell", "Harriet Tubman", "Andrew Carnegie", "Alexander Graham Bell", "Oscar Wilde", "Emmeline Pankhurst", "Rudyard Kipling", "Pablo Picasso", "Dorothy Day", "George Orwell", "Jonas Salk", "Nelson Mandela", "Rosalind Franklin", "James Baldwin", "Paul Newman", "Cesar Chavez", "Neil Armstrong", "Bob Dylan", "Aretha Franklin", "Barbra Streisand", "Martin Scorsese", "Aung San Suu Kyi", "Robin Williams", "Sandra Bullock", "Matt Damon", "Dwayne Johnson", "Dmitri Mendeleev", "Erwin Schrödinger", "Richard Feynman", "Katherine Johnson", "Hedy Lamarr", "Johannes Vermeer", "Mary Cassatt", "Ezra Pound", "Henry James", "Isabel Allende", "Naguib Mahfouz", "Johann Sebastian Bach", "Buddy Holly", "Sun Yat-sen", "Willy Brandt", "Francois Mitterrand", "Boris Yeltsin", "Deng Xiaoping", "Gerald Ford", "Lyndon B. Johnson", "Ulysses S. Grant", "James Monroe", "Huey Newton", "Medgar Evers", "Ibn Battuta", "Al-Khwarizmi", "Jesse Owens", "Wayne Gretzky", "Usain Bolt", "Roger Federer", "Ingrid Bergman", "Grace Kelly", "Elizabeth Taylor"],
     details: [
       "저울은 노력을 결과와 대조하고, 당신도 자신의 삶을 그렇게 평가한다——목표가 클수록 실제로 이루는 것이 더 의미 있다. 돈과 지위는 진정한 목표가 아니라 일이 이루어졌다는 영수증에 가깝다.",
       "존중하지 않는 사람에게 지시받는 건 거의 견디기 힘들다. 리드하는 게 숨쉬기만큼 자연스러워서, 권위에 맞서는 건 거의 자동적이다——따르는 게 분명히 비용이 적게 들 때도. 더 오래 걸려 배우는 교훈은, 상사를 포함한 모든 관계는 여전히 주고받음 위에서 돌아간다는 것이다. 당신의 판단이 맞는 것만으로는 부족하다.",

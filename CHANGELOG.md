@@ -8,7 +8,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ### Added
 
-- Name lookup on the calculator page: search any of the 453 notable figures and see their full life path reading (number, meaning, details, figures panel) exactly as if the dial had been read for their birth date, with autocomplete and full localization across all 25 languages
+- Name lookup on the calculator page: search any of the 453 notable figures and see their full life path reading (number, meaning, details, figures panel) exactly as if the dial had been read for their birth date, with autocomplete and full localization across all 25 languages; presented as a "By Date" / "By Name" tab pair sharing one card and one submit button, rather than a separate block below the date form
 
 ### Changed
 

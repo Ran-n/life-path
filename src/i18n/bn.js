@@ -41,6 +41,9 @@ window.I18N.strings.bn = {
   personNotFound: "এই নামে কেউ এখনো ডায়ালে নেই। বানান পরীক্ষা করে আবার চেষ্টা করুন।",
   resultForPerson: "{name}-এর জীবন পথ",
 
+  tabByDate: "তারিখ অনুযায়ী",
+  tabByName: "নাম অনুযায়ী",
+
   monthNames: ["জানুয়ারি", "ফেব্রুয়ারি", "মার্চ", "এপ্রিল", "মে", "জুন", "জুলাই", "আগস্ট", "সেপ্টেম্বর", "অক্টোবর", "নভেম্বর", "ডিসেম্বর"],
   weekdayShort: ["র", "স", "ম", "বু", "বৃ", "শু", "শ"]
 };
@@ -151,7 +154,7 @@ window.I18N.data.bn = {
     strengths: ["কৌশলগত উচ্চাকাঙ্ক্ষা", "সম্পদে সুষ্ঠু বিচারবুদ্ধি", "স্বাভাবিক নেতৃত্বসুলভ ব্যক্তিত্ব", "বিপর্যয়েও মনোবল অটুট"],
     challenges: ["আত্মমূল্য ফলাফলের সাথে জোড়া", "কাজকে সম্পর্কের উপরে রাখতে পারো", "ক্ষমতার দ্বন্দ্ব"],
     compatible: [2, 4, 22],
-    figures: ["Michelangelo", "Rembrandt", "Catherine the Great", "Ludwig van Beethoven", "Elizabeth Blackwell", "Harriet Tubman", "Andrew Carnegie", "Alexander Graham Bell", "Oscar Wilde", "Emmeline Pankhurst", "Rudyard Kipling", "Pablo Picasso", "Dorothy Day", "George Orwell", "Jonas Salk", "Nelson Mandela", "Rosalind Franklin", "James Baldwin", "Paul Newman", "Cesar Chavez", "Neil Armstrong", "Bob Dylan", "Aretha Franklin", "Barbra Streisand", "Martin Scorsese", "Aung San Suu Kyi", "Robin Williams", "Sandra Bullock", "Matt Damon", "Dwayne Johnson", "Dmitri Mendeleev", "Erwin Schrödinger", "Richard Feynman", "Katherine Johnson", "Hedy Lamarr", "Rembrandt van Rijn", "Johannes Vermeer", "Mary Cassatt", "Ezra Pound", "Henry James", "Isabel Allende", "Naguib Mahfouz", "Johann Sebastian Bach", "Buddy Holly", "Sun Yat-sen", "Willy Brandt", "Francois Mitterrand", "Boris Yeltsin", "Deng Xiaoping", "Gerald Ford", "Lyndon B. Johnson", "Ulysses S. Grant", "James Monroe", "Huey Newton", "Medgar Evers", "Ibn Battuta", "Al-Khwarizmi", "Jesse Owens", "Wayne Gretzky", "Usain Bolt", "Roger Federer", "Ingrid Bergman", "Grace Kelly", "Elizabeth Taylor"],
+    figures: ["Michelangelo", "Rembrandt", "Catherine the Great", "Ludwig van Beethoven", "Elizabeth Blackwell", "Harriet Tubman", "Andrew Carnegie", "Alexander Graham Bell", "Oscar Wilde", "Emmeline Pankhurst", "Rudyard Kipling", "Pablo Picasso", "Dorothy Day", "George Orwell", "Jonas Salk", "Nelson Mandela", "Rosalind Franklin", "James Baldwin", "Paul Newman", "Cesar Chavez", "Neil Armstrong", "Bob Dylan", "Aretha Franklin", "Barbra Streisand", "Martin Scorsese", "Aung San Suu Kyi", "Robin Williams", "Sandra Bullock", "Matt Damon", "Dwayne Johnson", "Dmitri Mendeleev", "Erwin Schrödinger", "Richard Feynman", "Katherine Johnson", "Hedy Lamarr", "Johannes Vermeer", "Mary Cassatt", "Ezra Pound", "Henry James", "Isabel Allende", "Naguib Mahfouz", "Johann Sebastian Bach", "Buddy Holly", "Sun Yat-sen", "Willy Brandt", "Francois Mitterrand", "Boris Yeltsin", "Deng Xiaoping", "Gerald Ford", "Lyndon B. Johnson", "Ulysses S. Grant", "James Monroe", "Huey Newton", "Medgar Evers", "Ibn Battuta", "Al-Khwarizmi", "Jesse Owens", "Wayne Gretzky", "Usain Bolt", "Roger Federer", "Ingrid Bergman", "Grace Kelly", "Elizabeth Taylor"],
     details: [
       "দাঁড়িপাল্লা প্রচেষ্টা আর ফলাফল মাপে, আর তুমি নিজের জীবনও সেইভাবেই বিচার করো — লক্ষ্য যত বড়, সেটা আসলে অর্জন করতে পারাটা তত বেশি অর্থপূর্ণ। অর্থ আর মর্যাদা তোমার প্রকৃত লক্ষ্য নয়, এটা বরং সেই রসিদ যা প্রমাণ করে কাজটা সম্পন্ন হয়েছে।",
       "যাকে তুমি সম্মান করো না তার নির্দেশ মানা তোমার কাছে প্রায় অসহ্য। নেতৃত্ব তোমার কাছে শ্বাস নেওয়ার মতো স্বাভাবিক, তাই কর্তৃত্বের বিরুদ্ধে ঠেলা দেওয়াটা প্রায় স্বয়ংক্রিয় — এমনকি যখন মেনে নিলে স্পষ্টতই কম খরচ হতো। ধীরে শেখার বিষয়টি হলো যে প্রতিটি সম্পর্ক, একজন বসের সাথেও, দেওয়া-নেওয়ার উপর চলে, শুধু তোমার পড়াটা সঠিক হওয়ার উপর নয়।",

@@ -41,6 +41,9 @@ window.I18N.strings.te = {
   personNotFound: "ఆ పేరుతో ఎవరూ ఇంకా చక్రంలో లేరు. స్పెల్లింగ్ తనిఖీ చేసి మళ్లీ ప్రయత్నించండి.",
   resultForPerson: "{name} జీవిత మార్గం",
 
+  tabByDate: "తేదీ ద్వారా",
+  tabByName: "పేరు ద్వారా",
+
   monthNames: ["జనవరి", "ఫిబ్రవరి", "మార్చి", "ఏప్రిల్", "మే", "జూన్", "జూలై", "ఆగస్టు", "సెప్టెంబర్", "అక్టోబర్", "నవంబర్", "డిసెంబర్"],
   weekdayShort: ["ఆ", "సో", "మం", "బు", "గు", "శు", "శ"]
 };
@@ -151,7 +154,7 @@ window.I18N.data.te = {
     strengths: ["వ్యూహాత్మక మహత్వాకాంక్ష", "వనరులపై మంచి నిర్ణయం", "సహజ కార్యనిర్వాహక ఉనికి", "వెనక్కి తగ్గడాల్లో స్థితిస్థాపకత"],
     challenges: ["స్వీయ-విలువను ఫలితాలతో ముడిపెడతారు", "వ్యక్తులకంటే పనికి ప్రాధాన్యం ఇవ్వవచ్చు", "అధికార పోరాటాలు"],
     compatible: [2, 4, 22],
-    figures: ["Michelangelo", "Rembrandt", "Catherine the Great", "Ludwig van Beethoven", "Elizabeth Blackwell", "Harriet Tubman", "Andrew Carnegie", "Alexander Graham Bell", "Oscar Wilde", "Emmeline Pankhurst", "Rudyard Kipling", "Pablo Picasso", "Dorothy Day", "George Orwell", "Jonas Salk", "Nelson Mandela", "Rosalind Franklin", "James Baldwin", "Paul Newman", "Cesar Chavez", "Neil Armstrong", "Bob Dylan", "Aretha Franklin", "Barbra Streisand", "Martin Scorsese", "Aung San Suu Kyi", "Robin Williams", "Sandra Bullock", "Matt Damon", "Dwayne Johnson", "Dmitri Mendeleev", "Erwin Schrödinger", "Richard Feynman", "Katherine Johnson", "Hedy Lamarr", "Rembrandt van Rijn", "Johannes Vermeer", "Mary Cassatt", "Ezra Pound", "Henry James", "Isabel Allende", "Naguib Mahfouz", "Johann Sebastian Bach", "Buddy Holly", "Sun Yat-sen", "Willy Brandt", "Francois Mitterrand", "Boris Yeltsin", "Deng Xiaoping", "Gerald Ford", "Lyndon B. Johnson", "Ulysses S. Grant", "James Monroe", "Huey Newton", "Medgar Evers", "Ibn Battuta", "Al-Khwarizmi", "Jesse Owens", "Wayne Gretzky", "Usain Bolt", "Roger Federer", "Ingrid Bergman", "Grace Kelly", "Elizabeth Taylor"],
+    figures: ["Michelangelo", "Rembrandt", "Catherine the Great", "Ludwig van Beethoven", "Elizabeth Blackwell", "Harriet Tubman", "Andrew Carnegie", "Alexander Graham Bell", "Oscar Wilde", "Emmeline Pankhurst", "Rudyard Kipling", "Pablo Picasso", "Dorothy Day", "George Orwell", "Jonas Salk", "Nelson Mandela", "Rosalind Franklin", "James Baldwin", "Paul Newman", "Cesar Chavez", "Neil Armstrong", "Bob Dylan", "Aretha Franklin", "Barbra Streisand", "Martin Scorsese", "Aung San Suu Kyi", "Robin Williams", "Sandra Bullock", "Matt Damon", "Dwayne Johnson", "Dmitri Mendeleev", "Erwin Schrödinger", "Richard Feynman", "Katherine Johnson", "Hedy Lamarr", "Johannes Vermeer", "Mary Cassatt", "Ezra Pound", "Henry James", "Isabel Allende", "Naguib Mahfouz", "Johann Sebastian Bach", "Buddy Holly", "Sun Yat-sen", "Willy Brandt", "Francois Mitterrand", "Boris Yeltsin", "Deng Xiaoping", "Gerald Ford", "Lyndon B. Johnson", "Ulysses S. Grant", "James Monroe", "Huey Newton", "Medgar Evers", "Ibn Battuta", "Al-Khwarizmi", "Jesse Owens", "Wayne Gretzky", "Usain Bolt", "Roger Federer", "Ingrid Bergman", "Grace Kelly", "Elizabeth Taylor"],
     details: [
       "త్రాసు ప్రయత్నాన్ని ఫలితంతో తూచుతుంది, మీరు కూడా మీ జీవితాన్ని అలాగే అంచనా వేస్తారు — లక్ష్యం ఎంత పెద్దదైతే, దాన్ని నిజంగా చేరుకోవడానికి అంత అర్థం. డబ్బు మరియు హోదా మీకు నిజంగా లక్ష్యం కాదు — అవి పని జరిగిందని నిరూపించే రసీదు మాత్రమే.",
       "మీరు గౌరవించని వ్యక్తి చెప్పింది వినడం మీకు దాదాపు సహించలేనిది. మీరు శ్వాసించినంత సహజంగా నాయకత్వం వహిస్తారు, కాబట్టి అధికారాన్ని వ్యతిరేకించడం మీకు దాదాపు స్వయంచాలకంగా జరుగుతుంది, అది స్పష్టంగా తక్కువ ఖర్చవుతుందని తెలిసినా. నెమ్మదిగా వచ్చే పాఠం ఏమిటంటే ప్రతి సంబంధం — బాస్ కూడా — ఇచ్చి పుచ్చుకోవడంపై నడుస్తుంది, కేవలం మీరు సరైనవారని అనిపించడంపై కాదు.",

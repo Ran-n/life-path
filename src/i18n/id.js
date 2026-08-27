@@ -41,6 +41,9 @@ window.I18N.strings.id = {
   personNotFound: "Belum ada nama itu di lingkaran. Periksa ejaan dan coba lagi.",
   resultForPerson: "Jalur Hidup {name}",
 
+  tabByDate: "Berdasarkan Tanggal",
+  tabByName: "Berdasarkan Nama",
+
   monthNames: ["Januari", "Februari", "Maret", "April", "Mei", "Juni", "Juli", "Agustus", "September", "Oktober", "November", "Desember"],
   weekdayShort: ["Min", "Sen", "Sel", "Rab", "Kam", "Jum", "Sab"]
 };
@@ -151,7 +154,7 @@ window.I18N.data.id = {
     strengths: ["Ambisi strategis", "Penilaian sumber daya yang tepat", "Kehadiran eksekutif alami", "Tangguh menghadapi kemunduran"],
     challenges: ["Mengikat harga diri pada hasil", "Bisa mendahulukan pekerjaan dari orang", "Perebutan kekuasaan"],
     compatible: [2, 4, 22],
-    figures: ["Michelangelo", "Rembrandt", "Catherine the Great", "Ludwig van Beethoven", "Elizabeth Blackwell", "Harriet Tubman", "Andrew Carnegie", "Alexander Graham Bell", "Oscar Wilde", "Emmeline Pankhurst", "Rudyard Kipling", "Pablo Picasso", "Dorothy Day", "George Orwell", "Jonas Salk", "Nelson Mandela", "Rosalind Franklin", "James Baldwin", "Paul Newman", "Cesar Chavez", "Neil Armstrong", "Bob Dylan", "Aretha Franklin", "Barbra Streisand", "Martin Scorsese", "Aung San Suu Kyi", "Robin Williams", "Sandra Bullock", "Matt Damon", "Dwayne Johnson", "Dmitri Mendeleev", "Erwin Schrödinger", "Richard Feynman", "Katherine Johnson", "Hedy Lamarr", "Rembrandt van Rijn", "Johannes Vermeer", "Mary Cassatt", "Ezra Pound", "Henry James", "Isabel Allende", "Naguib Mahfouz", "Johann Sebastian Bach", "Buddy Holly", "Sun Yat-sen", "Willy Brandt", "Francois Mitterrand", "Boris Yeltsin", "Deng Xiaoping", "Gerald Ford", "Lyndon B. Johnson", "Ulysses S. Grant", "James Monroe", "Huey Newton", "Medgar Evers", "Ibn Battuta", "Al-Khwarizmi", "Jesse Owens", "Wayne Gretzky", "Usain Bolt", "Roger Federer", "Ingrid Bergman", "Grace Kelly", "Elizabeth Taylor"],
+    figures: ["Michelangelo", "Rembrandt", "Catherine the Great", "Ludwig van Beethoven", "Elizabeth Blackwell", "Harriet Tubman", "Andrew Carnegie", "Alexander Graham Bell", "Oscar Wilde", "Emmeline Pankhurst", "Rudyard Kipling", "Pablo Picasso", "Dorothy Day", "George Orwell", "Jonas Salk", "Nelson Mandela", "Rosalind Franklin", "James Baldwin", "Paul Newman", "Cesar Chavez", "Neil Armstrong", "Bob Dylan", "Aretha Franklin", "Barbra Streisand", "Martin Scorsese", "Aung San Suu Kyi", "Robin Williams", "Sandra Bullock", "Matt Damon", "Dwayne Johnson", "Dmitri Mendeleev", "Erwin Schrödinger", "Richard Feynman", "Katherine Johnson", "Hedy Lamarr", "Johannes Vermeer", "Mary Cassatt", "Ezra Pound", "Henry James", "Isabel Allende", "Naguib Mahfouz", "Johann Sebastian Bach", "Buddy Holly", "Sun Yat-sen", "Willy Brandt", "Francois Mitterrand", "Boris Yeltsin", "Deng Xiaoping", "Gerald Ford", "Lyndon B. Johnson", "Ulysses S. Grant", "James Monroe", "Huey Newton", "Medgar Evers", "Ibn Battuta", "Al-Khwarizmi", "Jesse Owens", "Wayne Gretzky", "Usain Bolt", "Roger Federer", "Ingrid Bergman", "Grace Kelly", "Elizabeth Taylor"],
     details: [
       "Timbangan menimbang upaya terhadap hasil, dan kamu cenderung menilai hidupmu dengan cara yang sama — semakin besar targetnya, semakin bermakna ketika benar-benar mencapainya. Uang dan status sebenarnya bukan tujuan bagimu, melainkan kwitansi yang membuktikan pekerjaan telah selesai.",
       "Diperintah oleh seseorang yang tidak kamu hormati hampir tidak tertahankan. Kamu memimpin dengan semudah bernapas, jadi menentang otoritas hampir otomatis, bahkan ketika mengalah jelas-jelas lebih menghemat biaya. Pelajaran yang lebih lambat adalah bahwa setiap hubungan, termasuk dengan atasan, tetap berjalan pada memberi dan menerima, bukan hanya pada pendapatmu yang benar.",

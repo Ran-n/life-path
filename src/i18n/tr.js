@@ -41,6 +41,9 @@ window.I18N.strings.tr = {
   personNotFound: "Bu isimde henüz kimse kadranda yok. Yazımı kontrol edip tekrar deneyin.",
   resultForPerson: "{name}'in Yaşam Yolu",
 
+  tabByDate: "Tarihe Göre",
+  tabByName: "İsme Göre",
+
   monthNames: ["Ocak", "Şubat", "Mart", "Nisan", "Mayıs", "Haziran", "Temmuz", "Ağustos", "Eylül", "Ekim", "Kasım", "Aralık"],
   weekdayShort: ["Pz", "Pt", "Sa", "Ça", "Pe", "Cu", "Ct"]
 };
@@ -151,7 +154,7 @@ window.I18N.data.tr = {
     strengths: ["Stratejik hırs", "Kaynaklarda sağlam yargı", "Doğal liderlik duruşu", "Aksiliklere karşı dirençli"],
     challenges: ["Öz değerini sonuçlara bağlar", "İşi insanların önüne koyabilir", "Güç mücadeleleri"],
     compatible: [2, 4, 22],
-    figures: ["Michelangelo", "Rembrandt", "Catherine the Great", "Ludwig van Beethoven", "Elizabeth Blackwell", "Harriet Tubman", "Andrew Carnegie", "Alexander Graham Bell", "Oscar Wilde", "Emmeline Pankhurst", "Rudyard Kipling", "Pablo Picasso", "Dorothy Day", "George Orwell", "Jonas Salk", "Nelson Mandela", "Rosalind Franklin", "James Baldwin", "Paul Newman", "Cesar Chavez", "Neil Armstrong", "Bob Dylan", "Aretha Franklin", "Barbra Streisand", "Martin Scorsese", "Aung San Suu Kyi", "Robin Williams", "Sandra Bullock", "Matt Damon", "Dwayne Johnson", "Dmitri Mendeleev", "Erwin Schrödinger", "Richard Feynman", "Katherine Johnson", "Hedy Lamarr", "Rembrandt van Rijn", "Johannes Vermeer", "Mary Cassatt", "Ezra Pound", "Henry James", "Isabel Allende", "Naguib Mahfouz", "Johann Sebastian Bach", "Buddy Holly", "Sun Yat-sen", "Willy Brandt", "Francois Mitterrand", "Boris Yeltsin", "Deng Xiaoping", "Gerald Ford", "Lyndon B. Johnson", "Ulysses S. Grant", "James Monroe", "Huey Newton", "Medgar Evers", "Ibn Battuta", "Al-Khwarizmi", "Jesse Owens", "Wayne Gretzky", "Usain Bolt", "Roger Federer", "Ingrid Bergman", "Grace Kelly", "Elizabeth Taylor"],
+    figures: ["Michelangelo", "Rembrandt", "Catherine the Great", "Ludwig van Beethoven", "Elizabeth Blackwell", "Harriet Tubman", "Andrew Carnegie", "Alexander Graham Bell", "Oscar Wilde", "Emmeline Pankhurst", "Rudyard Kipling", "Pablo Picasso", "Dorothy Day", "George Orwell", "Jonas Salk", "Nelson Mandela", "Rosalind Franklin", "James Baldwin", "Paul Newman", "Cesar Chavez", "Neil Armstrong", "Bob Dylan", "Aretha Franklin", "Barbra Streisand", "Martin Scorsese", "Aung San Suu Kyi", "Robin Williams", "Sandra Bullock", "Matt Damon", "Dwayne Johnson", "Dmitri Mendeleev", "Erwin Schrödinger", "Richard Feynman", "Katherine Johnson", "Hedy Lamarr", "Johannes Vermeer", "Mary Cassatt", "Ezra Pound", "Henry James", "Isabel Allende", "Naguib Mahfouz", "Johann Sebastian Bach", "Buddy Holly", "Sun Yat-sen", "Willy Brandt", "Francois Mitterrand", "Boris Yeltsin", "Deng Xiaoping", "Gerald Ford", "Lyndon B. Johnson", "Ulysses S. Grant", "James Monroe", "Huey Newton", "Medgar Evers", "Ibn Battuta", "Al-Khwarizmi", "Jesse Owens", "Wayne Gretzky", "Usain Bolt", "Roger Federer", "Ingrid Bergman", "Grace Kelly", "Elizabeth Taylor"],
     details: [
       "Terazi çabayı sonuçla ölçer ve sen de kendi hayatını aynı şekilde değerlendirirsin — hedef ne kadar büyükse, gerçekten ulaşmak o kadar anlam taşır. Para ve statü senin için asıl amaç değil; işin yapıldığını kanıtlayan makbuz gibidir.",
       "Saymadığın birinin sana ne yapacağını söylemesi neredeyse dayanılmaz gelir. Liderlik senin için nefes almak kadar doğaldır, bu yüzden otoriteye karşı çıkmak neredeyse otomatik bir reflekstir — uymak açıkça daha az maliyetli olsa bile. Daha uzun sürede öğrenilen ders şudur: her ilişki, patron dahil, hâlâ karşılıklı vermek-almak üzerine kuruludur; sadece senin okumanın doğru olması üzerine değil.",

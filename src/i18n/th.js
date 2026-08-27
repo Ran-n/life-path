@@ -41,6 +41,9 @@ window.I18N.strings.th = {
   personNotFound: "ยังไม่มีชื่อนี้บนหน้าปัด ตรวจสอบการสะกดแล้วลองอีกครั้ง",
   resultForPerson: "เส้นทางชีวิตของ {name}",
 
+  tabByDate: "ตามวันที่",
+  tabByName: "ตามชื่อ",
+
   monthNames: ["มกราคม", "กุมภาพันธ์", "มีนาคม", "เมษายน", "พฤษภาคม", "มิถุนายน", "กรกฎาคม", "สิงหาคม", "กันยายน", "ตุลาคม", "พฤศจิกายน", "ธันวาคม"],
   weekdayShort: ["อา", "จ", "อ", "พ", "พฤ", "ศ", "ส"]
 };
@@ -151,7 +154,7 @@ window.I18N.data.th = {
     strengths: ["ความทะเยอทะยานเชิงกลยุทธ์", "การตัดสินใจที่ดีเกี่ยวกับทรัพยากร", "ความเป็นผู้นำโดยธรรมชาติ", "ฟื้นตัวได้ดีหลังความล้มเหลว"],
     challenges: ["ผูกคุณค่าตัวเองกับผลลัพธ์", "อาจให้งานมาก่อนคน", "การต่อสู้เพื่ออำนาจ"],
     compatible: [2, 4, 22],
-    figures: ["Michelangelo", "Rembrandt", "Catherine the Great", "Ludwig van Beethoven", "Elizabeth Blackwell", "Harriet Tubman", "Andrew Carnegie", "Alexander Graham Bell", "Oscar Wilde", "Emmeline Pankhurst", "Rudyard Kipling", "Pablo Picasso", "Dorothy Day", "George Orwell", "Jonas Salk", "Nelson Mandela", "Rosalind Franklin", "James Baldwin", "Paul Newman", "Cesar Chavez", "Neil Armstrong", "Bob Dylan", "Aretha Franklin", "Barbra Streisand", "Martin Scorsese", "Aung San Suu Kyi", "Robin Williams", "Sandra Bullock", "Matt Damon", "Dwayne Johnson", "Dmitri Mendeleev", "Erwin Schrödinger", "Richard Feynman", "Katherine Johnson", "Hedy Lamarr", "Rembrandt van Rijn", "Johannes Vermeer", "Mary Cassatt", "Ezra Pound", "Henry James", "Isabel Allende", "Naguib Mahfouz", "Johann Sebastian Bach", "Buddy Holly", "Sun Yat-sen", "Willy Brandt", "Francois Mitterrand", "Boris Yeltsin", "Deng Xiaoping", "Gerald Ford", "Lyndon B. Johnson", "Ulysses S. Grant", "James Monroe", "Huey Newton", "Medgar Evers", "Ibn Battuta", "Al-Khwarizmi", "Jesse Owens", "Wayne Gretzky", "Usain Bolt", "Roger Federer", "Ingrid Bergman", "Grace Kelly", "Elizabeth Taylor"],
+    figures: ["Michelangelo", "Rembrandt", "Catherine the Great", "Ludwig van Beethoven", "Elizabeth Blackwell", "Harriet Tubman", "Andrew Carnegie", "Alexander Graham Bell", "Oscar Wilde", "Emmeline Pankhurst", "Rudyard Kipling", "Pablo Picasso", "Dorothy Day", "George Orwell", "Jonas Salk", "Nelson Mandela", "Rosalind Franklin", "James Baldwin", "Paul Newman", "Cesar Chavez", "Neil Armstrong", "Bob Dylan", "Aretha Franklin", "Barbra Streisand", "Martin Scorsese", "Aung San Suu Kyi", "Robin Williams", "Sandra Bullock", "Matt Damon", "Dwayne Johnson", "Dmitri Mendeleev", "Erwin Schrödinger", "Richard Feynman", "Katherine Johnson", "Hedy Lamarr", "Johannes Vermeer", "Mary Cassatt", "Ezra Pound", "Henry James", "Isabel Allende", "Naguib Mahfouz", "Johann Sebastian Bach", "Buddy Holly", "Sun Yat-sen", "Willy Brandt", "Francois Mitterrand", "Boris Yeltsin", "Deng Xiaoping", "Gerald Ford", "Lyndon B. Johnson", "Ulysses S. Grant", "James Monroe", "Huey Newton", "Medgar Evers", "Ibn Battuta", "Al-Khwarizmi", "Jesse Owens", "Wayne Gretzky", "Usain Bolt", "Roger Federer", "Ingrid Bergman", "Grace Kelly", "Elizabeth Taylor"],
     details: [
       "ตาชั่งวัดความพยายามเทียบกับผลลัพธ์ และคุณมักให้คะแนนชีวิตตัวเองด้วยวิธีเดียวกัน เป้าหมายยิ่งใหญ่ขึ้น การบรรลุมันก็ยิ่งมีความหมายมากขึ้น เงินและสถานะไม่ใช่เป้าหมายที่แท้จริงสำหรับคุณมากเท่ากับเป็นใบเสร็จที่พิสูจน์ว่างานเกิดขึ้นแล้ว",
       "การถูกบอกให้ทำโดยคนที่คุณไม่เคารพนั้นแทบไม่อาจทน คุณเป็นผู้นำตามธรรมชาติเหมือนการหายใจ ดังนั้นการต่อต้านอำนาจจึงเกือบจะอัตโนมัติสำหรับคุณ แม้ว่าการทำตามจะเสียค่าน้อยกว่าอย่างชัดเจน บทเรียนที่ช้ากว่าคือความสัมพันธ์ทุกอย่าง รวมถึงเจ้านาย ยังคงดำเนินด้วยการให้และรับ ไม่ใช่แค่การอ่านของคุณที่ถูกต้อง",

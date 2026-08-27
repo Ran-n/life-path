@@ -41,6 +41,9 @@ window.I18N.strings.vi = {
   personNotFound: "Chưa có ai tên này trên vòng quay. Hãy kiểm tra chính tả và thử lại.",
   resultForPerson: "Con Đường Đời của {name}",
 
+  tabByDate: "Theo Ngày",
+  tabByName: "Theo Tên",
+
   monthNames: ["Tháng Một", "Tháng Hai", "Tháng Ba", "Tháng Tư", "Tháng Năm", "Tháng Sáu", "Tháng Bảy", "Tháng Tám", "Tháng Chín", "Tháng Mười", "Tháng Mười Một", "Tháng Mười Hai"],
   weekdayShort: ["CN", "T2", "T3", "T4", "T5", "T6", "T7"]
 };
@@ -151,7 +154,7 @@ window.I18N.data.vi = {
     strengths: ["Tham vọng chiến lược", "Phán đoán nguồn lực chính xác", "Sự hiện diện lãnh đạo tự nhiên", "Kiên cường trước thất bại"],
     challenges: ["Gắn giá trị bản thân với kết quả", "Có thể ưu tiên công việc hơn con người", "Tranh giành quyền lực"],
     compatible: [2, 4, 22],
-    figures: ["Michelangelo", "Rembrandt", "Catherine the Great", "Ludwig van Beethoven", "Elizabeth Blackwell", "Harriet Tubman", "Andrew Carnegie", "Alexander Graham Bell", "Oscar Wilde", "Emmeline Pankhurst", "Rudyard Kipling", "Pablo Picasso", "Dorothy Day", "George Orwell", "Jonas Salk", "Nelson Mandela", "Rosalind Franklin", "James Baldwin", "Paul Newman", "Cesar Chavez", "Neil Armstrong", "Bob Dylan", "Aretha Franklin", "Barbra Streisand", "Martin Scorsese", "Aung San Suu Kyi", "Robin Williams", "Sandra Bullock", "Matt Damon", "Dwayne Johnson", "Dmitri Mendeleev", "Erwin Schrödinger", "Richard Feynman", "Katherine Johnson", "Hedy Lamarr", "Rembrandt van Rijn", "Johannes Vermeer", "Mary Cassatt", "Ezra Pound", "Henry James", "Isabel Allende", "Naguib Mahfouz", "Johann Sebastian Bach", "Buddy Holly", "Sun Yat-sen", "Willy Brandt", "Francois Mitterrand", "Boris Yeltsin", "Deng Xiaoping", "Gerald Ford", "Lyndon B. Johnson", "Ulysses S. Grant", "James Monroe", "Huey Newton", "Medgar Evers", "Ibn Battuta", "Al-Khwarizmi", "Jesse Owens", "Wayne Gretzky", "Usain Bolt", "Roger Federer", "Ingrid Bergman", "Grace Kelly", "Elizabeth Taylor"],
+    figures: ["Michelangelo", "Rembrandt", "Catherine the Great", "Ludwig van Beethoven", "Elizabeth Blackwell", "Harriet Tubman", "Andrew Carnegie", "Alexander Graham Bell", "Oscar Wilde", "Emmeline Pankhurst", "Rudyard Kipling", "Pablo Picasso", "Dorothy Day", "George Orwell", "Jonas Salk", "Nelson Mandela", "Rosalind Franklin", "James Baldwin", "Paul Newman", "Cesar Chavez", "Neil Armstrong", "Bob Dylan", "Aretha Franklin", "Barbra Streisand", "Martin Scorsese", "Aung San Suu Kyi", "Robin Williams", "Sandra Bullock", "Matt Damon", "Dwayne Johnson", "Dmitri Mendeleev", "Erwin Schrödinger", "Richard Feynman", "Katherine Johnson", "Hedy Lamarr", "Johannes Vermeer", "Mary Cassatt", "Ezra Pound", "Henry James", "Isabel Allende", "Naguib Mahfouz", "Johann Sebastian Bach", "Buddy Holly", "Sun Yat-sen", "Willy Brandt", "Francois Mitterrand", "Boris Yeltsin", "Deng Xiaoping", "Gerald Ford", "Lyndon B. Johnson", "Ulysses S. Grant", "James Monroe", "Huey Newton", "Medgar Evers", "Ibn Battuta", "Al-Khwarizmi", "Jesse Owens", "Wayne Gretzky", "Usain Bolt", "Roger Federer", "Ingrid Bergman", "Grace Kelly", "Elizabeth Taylor"],
     details: [
       "Cán Cân cân bằng nỗ lực với kết quả, và bạn có xu hướng đánh giá cuộc sống của mình theo cách tương tự — mục tiêu càng lớn, việc thực sự đạt được nó càng có ý nghĩa. Tiền bạc và địa vị không thực sự là mục tiêu với bạn, mà giống như tờ biên lai chứng minh công việc đã hoàn thành.",
       "Bị một người mà bạn không tôn trọng sai bảo gần như là không thể chịu đựng được. Bạn dẫn dắt tự nhiên như hít thở, nên phản kháng lại quyền lực gần như là tự động với bạn, ngay cả khi thuận theo rõ ràng sẽ tốn ít hơn. Bài học chậm hơn là mọi mối quan hệ, kể cả với sếp, vẫn vận hành dựa trên sự cho và nhận, chứ không chỉ là bạn đúng.",

@@ -41,6 +41,9 @@ window.I18N.strings.ur = {
   personNotFound: "اس نام سے کوئی ابھی ڈائل پر نہیں ہے۔ ہجے جانچیں اور دوبارہ کوشش کریں۔",
   resultForPerson: "{name} کا زندگی کا راستہ",
 
+  tabByDate: "تاریخ سے",
+  tabByName: "نام سے",
+
   monthNames: ["جنوری", "فروری", "مارچ", "اپریل", "مئی", "جون", "جولائی", "اگست", "ستمبر", "اکتوبر", "نومبر", "دسمبر"],
   weekdayShort: ["ا", "پ", "م", "ب", "ج", "ج", "ہ"]
 };
@@ -151,7 +154,7 @@ window.I18N.data.ur = {
     strengths: ["حکمتِ عملی پر مبنی جاہ طلبی", "وسائل پر سلیم فیصلہ", "فطری ایگزیکٹو موجودگی", "ناکامیوں میں لچک دار"],
     challenges: ["اپنی قدر کو نتائج سے جوڑتا ہے", "لوگوں پر کام کو ترجیح دے سکتا ہے", "اقتدار کی کشمکش"],
     compatible: [2, 4, 22],
-    figures: ["Michelangelo", "Rembrandt", "Catherine the Great", "Ludwig van Beethoven", "Elizabeth Blackwell", "Harriet Tubman", "Andrew Carnegie", "Alexander Graham Bell", "Oscar Wilde", "Emmeline Pankhurst", "Rudyard Kipling", "Pablo Picasso", "Dorothy Day", "George Orwell", "Jonas Salk", "Nelson Mandela", "Rosalind Franklin", "James Baldwin", "Paul Newman", "Cesar Chavez", "Neil Armstrong", "Bob Dylan", "Aretha Franklin", "Barbra Streisand", "Martin Scorsese", "Aung San Suu Kyi", "Robin Williams", "Sandra Bullock", "Matt Damon", "Dwayne Johnson", "Dmitri Mendeleev", "Erwin Schrödinger", "Richard Feynman", "Katherine Johnson", "Hedy Lamarr", "Rembrandt van Rijn", "Johannes Vermeer", "Mary Cassatt", "Ezra Pound", "Henry James", "Isabel Allende", "Naguib Mahfouz", "Johann Sebastian Bach", "Buddy Holly", "Sun Yat-sen", "Willy Brandt", "Francois Mitterrand", "Boris Yeltsin", "Deng Xiaoping", "Gerald Ford", "Lyndon B. Johnson", "Ulysses S. Grant", "James Monroe", "Huey Newton", "Medgar Evers", "Ibn Battuta", "Al-Khwarizmi", "Jesse Owens", "Wayne Gretzky", "Usain Bolt", "Roger Federer", "Ingrid Bergman", "Grace Kelly", "Elizabeth Taylor"],
+    figures: ["Michelangelo", "Rembrandt", "Catherine the Great", "Ludwig van Beethoven", "Elizabeth Blackwell", "Harriet Tubman", "Andrew Carnegie", "Alexander Graham Bell", "Oscar Wilde", "Emmeline Pankhurst", "Rudyard Kipling", "Pablo Picasso", "Dorothy Day", "George Orwell", "Jonas Salk", "Nelson Mandela", "Rosalind Franklin", "James Baldwin", "Paul Newman", "Cesar Chavez", "Neil Armstrong", "Bob Dylan", "Aretha Franklin", "Barbra Streisand", "Martin Scorsese", "Aung San Suu Kyi", "Robin Williams", "Sandra Bullock", "Matt Damon", "Dwayne Johnson", "Dmitri Mendeleev", "Erwin Schrödinger", "Richard Feynman", "Katherine Johnson", "Hedy Lamarr", "Johannes Vermeer", "Mary Cassatt", "Ezra Pound", "Henry James", "Isabel Allende", "Naguib Mahfouz", "Johann Sebastian Bach", "Buddy Holly", "Sun Yat-sen", "Willy Brandt", "Francois Mitterrand", "Boris Yeltsin", "Deng Xiaoping", "Gerald Ford", "Lyndon B. Johnson", "Ulysses S. Grant", "James Monroe", "Huey Newton", "Medgar Evers", "Ibn Battuta", "Al-Khwarizmi", "Jesse Owens", "Wayne Gretzky", "Usain Bolt", "Roger Federer", "Ingrid Bergman", "Grace Kelly", "Elizabeth Taylor"],
     details: [
       "ترازو محنت کو نتیجے سے تولتا ہے، اور تم اپنی زندگی کو اسی طرح جانچتے ہو — ہدف جتنا بڑا، اسے چھونا اتنا زیادہ معنی خیز۔ پیسہ اور مرتبہ اصل مقصد نہیں بلکہ وہ رسید ہیں جو ثابت کرتی ہیں کہ کام ہوا۔",
       "کسی ایسے شخص سے احکامات ماننا جسے تم قابلِ احترام نہ سمجھو تقریباً ناقابلِ برداشت ہے۔ تم اتنی فطری روانی سے قیادت کرتے ہو جتنی سانس لیتے ہو، تو اقتدار کو چیلنج کرنا تقریباً خودبخود ہوتا ہے — یہاں تک کہ جب ماننا واضح طور پر کم قیمت ہو۔ سست درس یہ ہے کہ ہر رشتہ، باس کا بھی، دینے لینے پر چلتا ہے نہ صرف تمہارے موقف کے درست ہونے پر۔",

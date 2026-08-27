@@ -41,6 +41,9 @@ window.I18N.strings.sw = {
   personNotFound: "Hakuna mtu kwa jina hilo kwenye dial bado. Angalia tahajia na ujaribu tena.",
   resultForPerson: "Njia ya Maisha ya {name}",
 
+  tabByDate: "Kwa Tarehe",
+  tabByName: "Kwa Jina",
+
   monthNames: ["Januari", "Februari", "Machi", "Aprili", "Mei", "Juni", "Julai", "Agosti", "Septemba", "Oktoba", "Novemba", "Desemba"],
   weekdayShort: ["J", "J", "T", "A", "A", "I", "J"]
 };
@@ -151,7 +154,7 @@ window.I18N.data.sw = {
     strengths: ["Tamaa ya kimkakati", "Hukumu nzuri na rasilimali", "Uwepo wa kiutawala wa asili", "Thabiti mbele ya vikwazo"],
     challenges: ["Anaunganisha kujistahi na matokeo", "Anaweza kuweka kipaumbele cha kazi juu ya watu", "Ugomvi wa mamlaka"],
     compatible: [2, 4, 22],
-    figures: ["Michelangelo", "Rembrandt", "Catherine the Great", "Ludwig van Beethoven", "Elizabeth Blackwell", "Harriet Tubman", "Andrew Carnegie", "Alexander Graham Bell", "Oscar Wilde", "Emmeline Pankhurst", "Rudyard Kipling", "Pablo Picasso", "Dorothy Day", "George Orwell", "Jonas Salk", "Nelson Mandela", "Rosalind Franklin", "James Baldwin", "Paul Newman", "Cesar Chavez", "Neil Armstrong", "Bob Dylan", "Aretha Franklin", "Barbra Streisand", "Martin Scorsese", "Aung San Suu Kyi", "Robin Williams", "Sandra Bullock", "Matt Damon", "Dwayne Johnson", "Dmitri Mendeleev", "Erwin Schrödinger", "Richard Feynman", "Katherine Johnson", "Hedy Lamarr", "Rembrandt van Rijn", "Johannes Vermeer", "Mary Cassatt", "Ezra Pound", "Henry James", "Isabel Allende", "Naguib Mahfouz", "Johann Sebastian Bach", "Buddy Holly", "Sun Yat-sen", "Willy Brandt", "Francois Mitterrand", "Boris Yeltsin", "Deng Xiaoping", "Gerald Ford", "Lyndon B. Johnson", "Ulysses S. Grant", "James Monroe", "Huey Newton", "Medgar Evers", "Ibn Battuta", "Al-Khwarizmi", "Jesse Owens", "Wayne Gretzky", "Usain Bolt", "Roger Federer", "Ingrid Bergman", "Grace Kelly", "Elizabeth Taylor"],
+    figures: ["Michelangelo", "Rembrandt", "Catherine the Great", "Ludwig van Beethoven", "Elizabeth Blackwell", "Harriet Tubman", "Andrew Carnegie", "Alexander Graham Bell", "Oscar Wilde", "Emmeline Pankhurst", "Rudyard Kipling", "Pablo Picasso", "Dorothy Day", "George Orwell", "Jonas Salk", "Nelson Mandela", "Rosalind Franklin", "James Baldwin", "Paul Newman", "Cesar Chavez", "Neil Armstrong", "Bob Dylan", "Aretha Franklin", "Barbra Streisand", "Martin Scorsese", "Aung San Suu Kyi", "Robin Williams", "Sandra Bullock", "Matt Damon", "Dwayne Johnson", "Dmitri Mendeleev", "Erwin Schrödinger", "Richard Feynman", "Katherine Johnson", "Hedy Lamarr", "Johannes Vermeer", "Mary Cassatt", "Ezra Pound", "Henry James", "Isabel Allende", "Naguib Mahfouz", "Johann Sebastian Bach", "Buddy Holly", "Sun Yat-sen", "Willy Brandt", "Francois Mitterrand", "Boris Yeltsin", "Deng Xiaoping", "Gerald Ford", "Lyndon B. Johnson", "Ulysses S. Grant", "James Monroe", "Huey Newton", "Medgar Evers", "Ibn Battuta", "Al-Khwarizmi", "Jesse Owens", "Wayne Gretzky", "Usain Bolt", "Roger Federer", "Ingrid Bergman", "Grace Kelly", "Elizabeth Taylor"],
     details: [
       "Mizani hupima juhudi dhidi ya matokeo, nawe huwa unaishi maisha yako kwa njia hiyo hiyo — lengo kubwa zaidi, ndivyo inavyomaanisha zaidi kulifika kweli kweli. Pesa na hadhi si lengo lako halisi bali risiti inayothibitisha kazi ilifanyika.",
       "Kuambiwa unachofanya na mtu usiyemheshimu ni karibu na kutolivumilika. Unaongoza kwa urahisi kama unavyopumua, kwa hivyo kupinga mamlaka ni ya karibu ya otomatiki kwako, hata kukubali kwa wazi kungegharimu kidogo. Somo la polepole ni kwamba kila uhusiano, bosi ikiwemo, bado unafanya kazi kwa kutoa na kupokea, si tu kusoma kwako kuwa sahihi.",
