@@ -34,6 +34,8 @@ window.I18N.strings.zh = {
   hideFiguresLabel: "隐藏此路径的名人",
   readFullProfile: "阅读完整档案",
   hideFullProfile: "收起完整档案",
+  sameDayBadge: "同一天",
+  sharedBirthdayTooltip: "与 {names} 共享生日（{date}）",
 
   lookupLabel: "或查找已在命盘上的名人",
   lookupPlaceholder: "输入姓名…",

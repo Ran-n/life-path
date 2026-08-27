@@ -34,6 +34,8 @@ window.I18N.strings.bn = {
   hideFiguresLabel: "এই পথের ব্যক্তিদের লুকান",
   readFullProfile: "পূর্ণ প্রোফাইল পড়ুন",
   hideFullProfile: "পূর্ণ প্রোফাইল লুকান",
+  sameDayBadge: "একই দিন",
+  sharedBirthdayTooltip: "{names}-এর সাথে এই জন্মদিন ({date}) ভাগ করে নেয়",
 
   lookupLabel: "অথবা ডায়ালে থাকা কোনো নাম খুঁজুন",
   lookupPlaceholder: "নাম লিখুন…",

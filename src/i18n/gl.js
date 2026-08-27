@@ -34,6 +34,8 @@ window.I18N.strings.gl = {
   hideFiguresLabel: "Ocultar as figuras deste camiño",
   readFullProfile: "Ler o perfil completo",
   hideFullProfile: "Ocultar o perfil completo",
+  sameDayBadge: "Mesmo día",
+  sharedBirthdayTooltip: "Comparte este aniversario ({date}) con {names}",
 
   lookupLabel: "Ou busca un nome que xa está no dial",
   lookupPlaceholder: "Escribe un nome…",

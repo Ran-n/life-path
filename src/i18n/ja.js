@@ -34,6 +34,8 @@ window.I18N.strings.ja = {
   hideFiguresLabel: "このパスの人物を隠す",
   readFullProfile: "プロフィール全文を読む",
   hideFullProfile: "プロフィール全文を閉じる",
+  sameDayBadge: "同じ日",
+  sharedBirthdayTooltip: "{names}とこの誕生日（{date}）を共有",
 
   lookupLabel: "またはダイヤルに既にある名前を探す",
   lookupPlaceholder: "名前を入力…",

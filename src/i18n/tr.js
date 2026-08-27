@@ -34,6 +34,8 @@ window.I18N.strings.tr = {
   hideFiguresLabel: "Bu yolun isimlerini gizle",
   readFullProfile: "Tam profili oku",
   hideFullProfile: "Tam profili gizle",
+  sameDayBadge: "Aynı Gün",
+  sharedBirthdayTooltip: "Bu doğum gününü ({date}) {names} ile paylaşıyor",
 
   lookupLabel: "Ya da kadranda zaten bulunan bir ismi ara",
   lookupPlaceholder: "Bir isim yazın…",

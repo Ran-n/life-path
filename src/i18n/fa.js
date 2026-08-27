@@ -34,6 +34,8 @@ window.I18N.strings.fa = {
   hideFiguresLabel: "پنهان کردن چهره‌های این مسیر",
   readFullProfile: "پروفایل کامل را بخوان",
   hideFullProfile: "پنهان کردن پروفایل کامل",
+  sameDayBadge: "همان روز",
+  sharedBirthdayTooltip: "این تولد ({date}) را با {names} به اشتراک می‌گذارد",
 
   lookupLabel: "یا نامی را که از قبل روی صفحه هست جستجو کنید",
   lookupPlaceholder: "نامی تایپ کنید…",

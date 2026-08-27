@@ -34,6 +34,8 @@ window.I18N.strings.es = {
   hideFiguresLabel: "Ocultar las figuras de este camino",
   readFullProfile: "Leer el perfil completo",
   hideFullProfile: "Ocultar el perfil completo",
+  sameDayBadge: "Mismo día",
+  sharedBirthdayTooltip: "Comparte este cumpleaños ({date}) con {names}",
 
   lookupLabel: "O busca un nombre que ya está en el dial",
   lookupPlaceholder: "Escribe un nombre…",

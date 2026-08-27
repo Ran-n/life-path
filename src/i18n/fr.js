@@ -34,6 +34,8 @@ window.I18N.strings.fr = {
   hideFiguresLabel: "Masquer les personnalités de ce chemin",
   readFullProfile: "Lire le profil complet",
   hideFullProfile: "Masquer le profil complet",
+  sameDayBadge: "Même jour",
+  sharedBirthdayTooltip: "Partage cet anniversaire ({date}) avec {names}",
 
   lookupLabel: "Ou trouvez un nom déjà présent sur le cadran",
   lookupPlaceholder: "Tapez un nom…",

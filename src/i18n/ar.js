@@ -34,6 +34,8 @@ window.I18N.strings.ar = {
   hideFiguresLabel: "إخفاء شخصيات هذا المسار",
   readFullProfile: "اقرأ الملف الكامل",
   hideFullProfile: "أخفِ الملف الكامل",
+  sameDayBadge: "نفس اليوم",
+  sharedBirthdayTooltip: "يشارك في عيد الميلاد هذا ({date}) مع {names}",
 
   lookupLabel: "أو ابحث عن اسم موجود بالفعل على الدائرة",
   lookupPlaceholder: "اكتب اسمًا…",

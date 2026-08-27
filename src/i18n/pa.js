@@ -34,6 +34,8 @@ window.I18N.strings.pa = {
   hideFiguresLabel: "ਇਸ ਮਾਰਗ ਦੀਆਂ ਹਸਤੀਆਂ ਲੁਕਾਓ",
   readFullProfile: "ਪੂਰਾ ਪ੍ਰੋਫ਼ਾਈਲ ਪੜ੍ਹੋ",
   hideFullProfile: "ਪੂਰਾ ਪ੍ਰੋਫ਼ਾਈਲ ਲੁਕਾਓ",
+  sameDayBadge: "ਉਹੀ ਦਿਨ",
+  sharedBirthdayTooltip: "ਇਹ ਜਨਮਦਿਨ ({date}) {names} ਨਾਲ ਸਾਂਝਾ ਕਰਦਾ ਹੈ",
 
   lookupLabel: "ਜਾਂ ਚੱਕਰ ਉੱਤੇ ਪਹਿਲਾਂ ਤੋਂ ਮੌਜੂਦ ਕੋਈ ਨਾਮ ਲੱਭੋ",
   lookupPlaceholder: "ਨਾਮ ਲਿਖੋ…",

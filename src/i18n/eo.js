@@ -34,6 +34,8 @@ window.I18N.strings.eo = {
   hideFiguresLabel: "Kaŝi la figurojn de ĉi tiu vojo",
   readFullProfile: "Legi la plenan profilon",
   hideFullProfile: "Kaŝi la plenan profilon",
+  sameDayBadge: "Sama Tago",
+  sharedBirthdayTooltip: "Kunhavas ĉi tiun naskiĝtagon ({date}) kun {names}",
 
   lookupLabel: "Aŭ trovu nomon jam sur la ciferplato",
   lookupPlaceholder: "Tajpu nomon…",

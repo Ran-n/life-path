@@ -1302,6 +1302,16 @@ footer {
   transform: translateY(-1px);
 }
 
+.person-card-shared {
+  border-color: var(--brass);
+  background: var(--brass-soft);
+}
+
+.person-card-shared:hover,
+.person-card-shared:focus-visible {
+  border-color: var(--brass-bright);
+}
+
 .person-photo {
   width: 48px;
   height: 48px;
@@ -1346,6 +1356,21 @@ footer {
   font-size: 0.92rem;
   color: var(--parchment);
   line-height: 1.2;
+}
+
+.person-shared-badge {
+  display: inline-block;
+  margin-left: 7px;
+  padding: 1px 8px;
+  border: 1px solid var(--brass);
+  border-radius: 20px;
+  font-family: var(--font-mono);
+  font-size: 0.6rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--brass-bright);
+  vertical-align: middle;
+  cursor: help;
 }
 
 .person-extract {

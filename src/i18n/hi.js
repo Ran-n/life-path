@@ -34,6 +34,8 @@ window.I18N.strings.hi = {
   hideFiguresLabel: "इस पथ की हस्तियाँ छुपाएँ",
   readFullProfile: "पूरा प्रोफ़ाइल पढ़ें",
   hideFullProfile: "पूरा प्रोफ़ाइल छुपाएँ",
+  sameDayBadge: "वही दिन",
+  sharedBirthdayTooltip: "{date} को यह जन्मदिन {names} के साथ साझा करता है",
 
   lookupLabel: "या चक्र पर पहले से मौजूद किसी नाम को खोजें",
   lookupPlaceholder: "नाम लिखें…",

@@ -34,6 +34,8 @@ window.I18N.strings.ru = {
   hideFiguresLabel: "Скрыть личности этого пути",
   readFullProfile: "Читать полный профиль",
   hideFullProfile: "Скрыть полный профиль",
+  sameDayBadge: "Тот же день",
+  sharedBirthdayTooltip: "Разделяет этот день рождения ({date}) с {names}",
 
   lookupLabel: "Или найдите имя, уже указанное на циферблате",
   lookupPlaceholder: "Введите имя…",

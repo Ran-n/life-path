@@ -34,6 +34,8 @@ window.I18N.strings.ur = {
   hideFiguresLabel: "اس راستے کی شخصیات چھپائیں",
   readFullProfile: "پورا پروفائل پڑھیں",
   hideFullProfile: "پورا پروفائل چھپائیں",
+  sameDayBadge: "وہی دن",
+  sharedBirthdayTooltip: "یہ سالگرہ ({date}) {names} کے ساتھ مشترک ہے",
 
   lookupLabel: "یا ڈائل پر پہلے سے موجود کوئی نام تلاش کریں",
   lookupPlaceholder: "نام لکھیں…",

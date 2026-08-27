@@ -34,6 +34,8 @@ window.I18N.strings.de = {
   hideFiguresLabel: "Persönlichkeiten ausblenden",
   readFullProfile: "Vollständiges Profil lesen",
   hideFullProfile: "Vollständiges Profil ausblenden",
+  sameDayBadge: "Gleicher Tag",
+  sharedBirthdayTooltip: "Teilt diesen Geburtstag ({date}) mit {names}",
 
   lookupLabel: "Oder suche einen Namen, der schon auf dem Zifferblatt steht",
   lookupPlaceholder: "Namen eingeben…",

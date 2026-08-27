@@ -34,6 +34,8 @@ window.I18N.strings.id = {
   hideFiguresLabel: "Sembunyikan tokoh jalur ini",
   readFullProfile: "Baca profil lengkap",
   hideFullProfile: "Sembunyikan profil lengkap",
+  sameDayBadge: "Hari yang sama",
+  sharedBirthdayTooltip: "Berbagi hari ulang tahun ini ({date}) dengan {names}",
 
   lookupLabel: "Atau cari nama yang sudah ada di lingkaran",
   lookupPlaceholder: "Ketik nama…",

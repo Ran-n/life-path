@@ -34,6 +34,8 @@ window.I18N.strings.te = {
   hideFiguresLabel: "ఈ మార్గంలోని వ్యక్తులను దాచు",
   readFullProfile: "పూర్తి ప్రొఫైల్ చదవండి",
   hideFullProfile: "పూర్తి ప్రొఫైల్ దాచు",
+  sameDayBadge: "అదే రోజు",
+  sharedBirthdayTooltip: "{names}తో ఈ పుట్టినరోజు ({date}) పంచుకుంటారు",
 
   lookupLabel: "లేదా చక్రంలో ఇప్పటికే ఉన్న పేరును వెతకండి",
   lookupPlaceholder: "పేరు టైప్ చేయండి…",

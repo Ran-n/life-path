@@ -34,6 +34,8 @@ window.I18N.strings.vi = {
   hideFiguresLabel: "Ẩn nhân vật của con đường này",
   readFullProfile: "Đọc hồ sơ đầy đủ",
   hideFullProfile: "Ẩn hồ sơ đầy đủ",
+  sameDayBadge: "Cùng Ngày",
+  sharedBirthdayTooltip: "Chia sẻ ngày sinh này ({date}) với {names}",
 
   lookupLabel: "Hoặc tìm một cái tên đã có trên vòng quay",
   lookupPlaceholder: "Nhập tên…",

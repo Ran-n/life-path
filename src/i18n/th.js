@@ -34,6 +34,8 @@ window.I18N.strings.th = {
   hideFiguresLabel: "ซ่อนบุคคลของเส้นทางนี้",
   readFullProfile: "อ่านโปรไฟล์เต็ม",
   hideFullProfile: "ซ่อนโปรไฟล์เต็ม",
+  sameDayBadge: "วันเดียวกัน",
+  sharedBirthdayTooltip: "แชร์วันเกิดนี้ ({date}) กับ {names}",
 
   lookupLabel: "หรือค้นหาชื่อที่มีอยู่บนหน้าปัดแล้ว",
   lookupPlaceholder: "พิมพ์ชื่อ…",

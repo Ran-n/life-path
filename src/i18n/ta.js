@@ -34,6 +34,8 @@ window.I18N.strings.ta = {
   hideFiguresLabel: "இந்த பாதையின் நபர்களை மறை",
   readFullProfile: "முழு சுயவிவரத்தைப் படிக்கவும்",
   hideFullProfile: "முழு சுயவிவரத்தை மறை",
+  sameDayBadge: "அதே நாள்",
+  sharedBirthdayTooltip: "{names} உடன் இந்த பிறந்தநாளை ({date}) பகிர்ந்து கொள்கிறார்",
 
   lookupLabel: "அல்லது சக்கரத்தில் ஏற்கனவே உள்ள ஒரு பெயரைத் தேடுங்கள்",
   lookupPlaceholder: "பெயரை தட்டச்சு செய்யவும்…",

@@ -34,6 +34,8 @@ window.I18N.strings.ko = {
   hideFiguresLabel: "이 패스의 인물 숨기기",
   readFullProfile: "전체 프로필 읽기",
   hideFullProfile: "전체 프로필 접기",
+  sameDayBadge: "같은 날",
+  sharedBirthdayTooltip: "{names}와(과) 이 생일({date})을 공유합니다",
 
   lookupLabel: "또는 다이얼에 이미 있는 이름을 찾아보세요",
   lookupPlaceholder: "이름을 입력하세요…",

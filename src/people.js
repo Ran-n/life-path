@@ -38,6 +38,35 @@ function allFigureNames() {
   return Array.from(names).sort((a, b) => a.localeCompare(b));
 }
 
+// Maps each name in the currently-open list to { month, day, others } when
+// two or more people on the same path share an exact day and month.
+function computeSharedBirthdays(figures) {
+  const byDate = new Map();
+  figures.forEach(name => {
+    const md = window.PERSON_BIRTHDAYS && window.PERSON_BIRTHDAYS[name];
+    if (!md) return;
+    const key = md.join('-');
+    if (!byDate.has(key)) byDate.set(key, []);
+    byDate.get(key).push(name);
+  });
+
+  const shared = new Map();
+  byDate.forEach((names, key) => {
+    if (names.length < 2) return;
+    const [month, day] = key.split('-').map(Number);
+    names.forEach(name => {
+      shared.set(name, { month, day, others: names.filter(n => n !== name) });
+    });
+  });
+  return shared;
+}
+
+function formatSharedBirthdayTitle(sharedInfo) {
+  const months = I18N.t('monthNames');
+  const date = `${months[sharedInfo.month - 1]} ${sharedInfo.day}`;
+  return I18N.t('sharedBirthdayTooltip', { date, names: sharedInfo.others.join(', ') });
+}
+
 function initials(name) {
   return name
     .split(' ')
@@ -79,19 +108,23 @@ async function fetchPersonSummary(name) {
   return promise;
 }
 
-function buildPersonCard(name) {
+function buildPersonCard(name, sharedInfo) {
   const card = document.createElement('a');
-  card.className = 'person-card';
+  card.className = 'person-card' + (sharedInfo ? ' person-card-shared' : '');
   card.href = `https://en.wikipedia.org/wiki/${encodeURIComponent(name.replace(/ /g, '_'))}`;
   card.target = '_blank';
   card.rel = 'noopener noreferrer';
+
+  const badge = sharedInfo
+    ? `<span class="person-shared-badge" title="${formatSharedBirthdayTitle(sharedInfo).replace(/"/g, '&quot;')}">${I18N.t('sameDayBadge')}</span>`
+    : '';
 
   card.innerHTML = `
     <div class="person-photo person-photo-loading">
       <span class="person-initials">${initials(name)}</span>
     </div>
     <div class="person-info">
-      <div class="person-name">${name}</div>
+      <div class="person-name">${name}${badge}</div>
       <div class="person-extract"></div>
     </div>
   `;
@@ -158,6 +191,7 @@ function buildPeopleSection(figures) {
   panel.appendChild(pager);
 
   const totalPages = Math.ceil(figures.length / PEOPLE_PAGE_SIZE);
+  const sharedBirthdays = computeSharedBirthdays(figures);
   const cardCache = new Map();
   let page = 0;
 
@@ -165,7 +199,7 @@ function buildPeopleSection(figures) {
     cards.innerHTML = '';
     const start = page * PEOPLE_PAGE_SIZE;
     figures.slice(start, start + PEOPLE_PAGE_SIZE).forEach(name => {
-      if (!cardCache.has(name)) cardCache.set(name, buildPersonCard(name));
+      if (!cardCache.has(name)) cardCache.set(name, buildPersonCard(name, sharedBirthdays.get(name)));
       cards.appendChild(cardCache.get(name));
     });
     renderPager();

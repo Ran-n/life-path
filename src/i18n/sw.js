@@ -34,6 +34,8 @@ window.I18N.strings.sw = {
   hideFiguresLabel: "Ficha watu wa njia hii",
   readFullProfile: "Soma wasifu kamili",
   hideFullProfile: "Ficha wasifu kamili",
+  sameDayBadge: "Siku Ile Ile",
+  sharedBirthdayTooltip: "Anashiriki siku hii ya kuzaliwa ({date}) na {names}",
 
   lookupLabel: "Au tafuta jina lililo tayari kwenye dial",
   lookupPlaceholder: "Andika jina…",

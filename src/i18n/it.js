@@ -34,6 +34,8 @@ window.I18N.strings.it = {
   hideFiguresLabel: "Nascondi i personaggi di questo percorso",
   readFullProfile: "Leggi il profilo completo",
   hideFullProfile: "Nascondi il profilo completo",
+  sameDayBadge: "Stesso Giorno",
+  sharedBirthdayTooltip: "Condivide questo compleanno ({date}) con {names}",
 
   lookupLabel: "Oppure cerca un nome già presente sul quadrante",
   lookupPlaceholder: "Digita un nome…",
