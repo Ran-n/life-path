@@ -6,6 +6,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ## [Unreleased]
 
+### Changed
+
+- Rebalanced the "notable figures" lists for every life path number so each spans multiple eras instead of skewing toward recent celebrities/politicians; also corrected several numerology mismatches (e.g. Louis Armstrong was under path 1 instead of his actual 5, Mother Teresa under 33 instead of her actual 9)
+
 ### Added
 
 - GitLab Pages and Codeberg Pages as backup hosts alongside GitHub Pages, each publishing `src/` on push to `main`

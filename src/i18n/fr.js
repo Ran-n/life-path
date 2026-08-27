@@ -47,7 +47,7 @@ window.I18N.data.fr = {
     strengths: ["Capacité d'initiative", "Pensée originale", "Décisif sous pression", "Autorité naturelle"],
     challenges: ["Impatience face au rythme des autres", "Peut basculer dans l'entêtement", "Difficultés à déléguer"],
     compatible: [3, 5, 7],
-    figures: ["Steve Jobs", "Martin Luther King Jr.", "Walt Disney", "Nikola Tesla", "Lady Gaga", "Louis Armstrong", "Paul Newman", "LeBron James"],
+    figures: ["Elizabeth I", "Napoleon Bonaparte", "Susan B. Anthony", "Nikola Tesla", "Walt Disney", "Martin Luther King Jr.", "Maya Angelou", "Steve Jobs"],
     details: [
       "L'Étincelle n'attend pas la permission. C'est presque toujours vous qui levez la main en premier, qui livrez le brouillon avant qu'il soit parfait, ou qui entrez dans la salle inconnue sans que personne ne l'ait demandé — non par intrépidité, mais parce qu'avancer l'emporte toujours sur l'immobilisme pendant que vous décidez si vous avez peur.",
       "Les équipes et les relations vous demandent de ralentir pour vous caler sur le rythme d'autrui, et c'est là que le chemin frotte. Vous préférez prendre une décision seul plutôt que de la négocier, ce qui vous ouvre beaucoup de terrain rapidement, mais peut laisser votre entourage se sentir passager plutôt que co-pilote.",
@@ -61,7 +61,7 @@ window.I18N.data.fr = {
     strengths: ["Lit l'ambiance instantanément", "Médiateur patient", "D'une grande loyauté", "Attentif aux détails"],
     challenges: ["Fuit le conflit", "Se donne trop au détriment de soi", "Indécis seul"],
     compatible: [4, 6, 8],
-    figures: ["Barack Obama", "Kobe Bryant", "Joe Biden", "Madonna", "Jennifer Aniston", "Bill Clinton", "Antonio Banderas", "Demi Moore"],
+    figures: ["Claude Monet", "Amelia Earhart", "Ella Fitzgerald", "Joe Biden", "Madonna", "Barack Obama", "Kobe Bryant", "Jennifer Lopez"],
     details: [
       "Le Pont existe pour relier deux rives, et c'est ainsi que vous vivez — en soupesant presque chaque décision, d'un emploi à une amitié, selon qu'elle rapproche ou éloigne les gens. Une relation qui fonctionne harmonieusement compte plus pour vous qu'une relation qui gagne.",
       "L'usure s'installe discrètement. Vous ravallez une plainte plutôt que de risquer une tension, ou vous laissez une demande légitime sans la formuler parce que l'insister ressemblerait à chercher querelle. Sur la durée, cette habitude peut faire de vous le dernier sur la liste des personnes dont les besoins sont satisfaits — y compris votre propre liste.",
@@ -75,7 +75,7 @@ window.I18N.data.fr = {
     strengths: ["Communicant magnétique", "Esprit vif", "Optimisme naturel", "Instinct artistique"],
     challenges: ["Éparpille son attention sur trop de projets", "Esquive les émotions difficiles par l'humour", "Sujet aux sautes d'humeur"],
     compatible: [1, 5, 9],
-    figures: ["Audrey Hepburn", "David Bowie", "Frida Kahlo", "Jackie Chan", "Ariana Grande", "Chris Rock", "Alicia Keys", "Snoop Dogg"],
+    figures: ["Jane Austen", "Charles Dickens", "Queen Victoria", "Franz Kafka", "Frida Kahlo", "Audrey Hepburn", "David Bowie", "Jackie Chan"],
     details: [
       "La Muse transforme presque tout en matière première — une mauvaise journée devient une bonne histoire, une pensée fugace devient une formule qui vaut la peine d'être écrite. Les mots vous viennent facilement, ce qui explique pourquoi tant de personnes sur ce chemin se retrouvent sur scène, devant une caméra ou derrière une signature sans l'avoir vraiment prévu.",
       "Attirer les gens est la partie facile ; les garder proches est la plus difficile. Vous préférez qu'une conversation reste légère et vivante plutôt que de rester dans quelque chose de lourd, et un engagement long peut commencer à ressembler à une clôture qui barre encore toutes les autres possibilités qui restent à explorer.",
@@ -89,7 +89,7 @@ window.I18N.data.fr = {
     strengths: ["Éthique de travail inébranlable", "Fiable sous pression", "Planificateur méthodique", "Loyal envers ses engagements"],
     challenges: ["Rigide sur la méthode", "Résistant au changement soudain", "Peut s'épuiser à la tâche"],
     compatible: [2, 6, 8],
-    figures: ["Oprah Winfrey", "Leonardo da Vinci", "Marie Curie", "Bill Gates", "Barbra Streisand", "Clint Eastwood", "Katy Perry", "Jay-Z"],
+    figures: ["Leonardo da Vinci", "Sitting Bull", "Marie Curie", "Sigmund Freud", "Harvey Milk", "Clint Eastwood", "Oprah Winfrey", "Bill Gates"],
     details: [
       "Les Fondations portent un poids sans avoir besoin de l'annoncer. Vous êtes rarement la présence la plus bruyante dans une pièce, mais vous êtes souvent ce sur quoi tout le monde s'appuie discrètement, parce que vous traitez un revers de façon méthodique plutôt que dramatique, puis vous continuez simplement.",
       "Cette confiance dans la méthode, forgée au fil des années, est aussi là où se trouve le plafond. Une fois que vous avez décidé comment quelque chose doit être fait, une meilleure façon a du mal à passer la porte — la discipline qui vous rend fiable peut tout aussi bien vous rendre difficile à faire évoluer.",
@@ -103,7 +103,7 @@ window.I18N.data.fr = {
     strengths: ["S'adapte à la volée", "Curiosité magnétique", "Intrépide face au changement", "Éventail de compétences large"],
     challenges: ["L'engagement semble contraignant", "Agité, s'ennuie vite", "Décisions impulsives"],
     compatible: [1, 3, 7],
-    figures: ["Beyoncé", "J.K. Rowling", "Abraham Lincoln", "Mark Zuckerberg", "Angelina Jolie", "Vin Diesel", "David Beckham", "Eminem"],
+    figures: ["Thomas Jefferson", "Vincent van Gogh", "Helen Keller", "Franklin D. Roosevelt", "Louis Armstrong", "Malcolm X", "Steven Spielberg", "Beyoncé"],
     details: [
       "Le Vent ne s'installe pas longtemps dans une seule direction. Vous apprenez en faisant plutôt qu'en planifiant d'abord, et dès qu'une chose cesse de vous apprendre quelque chose de nouveau, une partie de vous est déjà en train de scruter la prochaine chose qui mérite d'être poursuivie.",
       "Cette même agitation rend les nouvelles rencontres faciles et les liens durables difficiles. Vous êtes généreux et pétillant au début d'une amitié ou d'une romance, mais l'envie de bouger peut surgir juste au moment où les choses sont sur le point de devenir profondes — et rester au-delà de ce point demande un effort réel et délibéré de votre part.",
@@ -117,7 +117,7 @@ window.I18N.data.fr = {
     strengths: ["Bienveillant de nature", "Fort sens de la justice", "Fédère les communautés", "Ancre solide"],
     challenges: ["Prend trop de responsabilités sur soi", "Peut devenir contrôlant 'pour leur bien'", "Néglige ses propres besoins"],
     compatible: [2, 4, 9],
-    figures: ["Albert Einstein", "John Lennon", "Thomas Edison", "Warren Buffett", "Hillary Clinton", "Stevie Wonder", "John Travolta", "Prince"],
+    figures: ["James Madison", "Eleanor Roosevelt", "Albert Einstein", "Thomas Edison", "Agatha Christie", "Duke Ellington", "John Lennon", "Stevie Wonder"],
     details: [
       "Le Foyer réchauffe une pièce rien qu'en y étant. Qui que ce soit face à vous — un inconnu, un ami proche, quelqu'un avec qui vous n'auriez a priori rien en commun — a tendance à recevoir le même traitement de votre part : de la patience, du respect et une aide sincère, ce qui explique pourquoi le conseil, l'enseignement et le mentorat trouvent si souvent les personnes sur ce chemin, et non l'inverse.",
       "Cet instinct dépasse votre cercle proche. Se mobiliser pour une cause, soutenir quelqu'un qu'on ignore, ou simplement être celui qui remarque qu'une personne a besoin d'aide vous semble moins de la générosité que la chose la plus naturelle à faire.",
@@ -131,7 +131,7 @@ window.I18N.data.fr = {
     strengths: ["Esprit analytique acéré", "À l'aise dans la solitude", "Étude approfondie et concentrée", "Fait confiance à son intuition"],
     challenges: ["Se retire des autres", "Réfléchit trop aux décisions", "Protège ses émotions"],
     compatible: [1, 5, 11],
-    figures: ["Elon Musk", "Stephen Hawking", "Taylor Swift", "John F. Kennedy", "Princess Diana", "Julia Roberts", "Leonardo DiCaprio", "Jim Carrey"],
+    figures: ["Voltaire", "Louis Pasteur", "Winston Churchill", "John F. Kennedy", "Marilyn Monroe", "Stephen Hawking", "Princess Diana", "Elon Musk"],
     details: [
       "La Lanterne sert à voir clair, pas à attirer la foule — vous avez tendance à retourner une question en privé bien plus longtemps qu'à en parler à voix haute. Ce qui rend cette habitude utile plutôt que simplement introvertie, c'est d'associer une analyse rigoureuse à un instinct généralement juste, de sorte que vous vous contentez rarement de la première explication venue.",
       "Vous plongez volontiers dans un sujet à votre propre rythme, mais un règlement qui ne plie pas face à de nouvelles preuves vous perd rapidement — aussi bien en matière de religion organisée que de politique d'entreprise. La solitude n'est pas un manque pour vous ; c'est la seule condition dans laquelle votre pensée se clarifie vraiment.",
@@ -145,7 +145,7 @@ window.I18N.data.fr = {
     strengths: ["Ambition stratégique", "Bon jugement sur les ressources", "Présence exécutive naturelle", "Résilient face aux revers"],
     challenges: ["Lie l'estime de soi aux résultats", "Peut privilégier le travail sur les personnes", "Conflits de pouvoir"],
     compatible: [2, 4, 22],
-    figures: ["Nelson Mandela", "Pablo Picasso", "Robin Williams", "Bob Dylan", "Sandra Bullock", "Matt Damon", "Martin Scorsese", "Kim Kardashian"],
+    figures: ["Michelangelo", "Catherine the Great", "Ludwig van Beethoven", "Alexander Graham Bell", "Pablo Picasso", "Nelson Mandela", "Paul Newman", "Aretha Franklin"],
     details: [
       "La Balance pèse l'effort face au résultat, et vous avez tendance à évaluer votre propre vie de la même façon — plus la cible est grande, plus l'atteindre compte vraiment. L'argent et le statut ne sont pas réellement votre but ; ils sont le reçu qui prouve que le travail a eu lieu.",
       "Recevoir des ordres de quelqu'un que vous ne respectez pas est presque insupportable. Vous menez aussi naturellement que vous respirez, si bien que contester l'autorité est presque un réflexe, même quand obéir coûterait clairement moins cher. La leçon la plus lente est que toute relation, patron inclus, fonctionne encore sur le donnant-donnant, et pas seulement sur le fait d'avoir raison.",
@@ -159,7 +159,7 @@ window.I18N.data.fr = {
     strengths: ["Empathie profonde", "Idéalisme à grande échelle", "Généreux en temps et en ressources", "Perspective sage"],
     challenges: ["Peine à lâcher prise", "Tendances au martyre", "Déçu par l'égoïsme des autres"],
     compatible: [3, 6, 33],
-    figures: ["Mahatma Gandhi", "Serena Williams", "Malala Yousafzai", "Elvis Presley", "Jim Morrison", "Bruce Lee", "Whitney Houston", "Bruno Mars"],
+    figures: ["Gustave Flaubert", "Mahatma Gandhi", "Carl Jung", "Virginia Woolf", "Mother Teresa", "Elvis Presley", "Bob Marley", "Malala Yousafzai"],
     details: [
       "L'Horizon se mérite en marchant vers lui, et c'est ainsi qu'est forgée votre sagesse particulière — moins une philosophie empruntée que le résidu d'avoir vraiment traversé quelque chose et d'en être sorti de l'autre côté. Les gens finissent par s'appuyer sur vous précisément pour cela, et vous les laissez faire, parce que ce que vous savez aide vraiment.",
       "Une attirance vers quelque chose de plus grand que vous — spirituelle, religieuse, ou simplement un fort pressentiment viscéral — court souvent sous la surface, moins comme une habitude que comme un lest. Quand la logique s'épuise au milieu d'une crise, c'est généralement ce qui vous stabilise.",
@@ -173,7 +173,7 @@ window.I18N.data.fr = {
     strengths: ["Intuition aiguisée", "Inspire par sa présence", "Perçoit des schémas que les autres ratent", "Empathie visionnaire"],
     challenges: ["Énergie nerveuse, sujet à l'anxiété", "Se fixe des standards impossibles", "Ressent les émotions des autres trop intensément"],
     compatible: [2, 7, 22],
-    figures: ["Michael Jordan", "Wolfgang Amadeus Mozart", "Rosa Parks", "Michelle Obama", "Aretha Franklin", "Novak Djokovic", "Jennifer Lopez", "Julius Caesar"],
+    figures: ["Julius Caesar", "Hans Christian Andersen", "Otto von Bismarck", "Jules Verne", "Booker T. Washington", "Beatrix Potter", "Coco Chanel", "Rosa Parks"],
     details: [
       "Le Miroir reflète ce qui est ordinairement invisible, et c'est ce que font vos instincts — une lecture des personnes et des situations qui va bien au-delà des simples pressentiments, plus proche de ce que d'autres appelleraient un sixième sens. Ce don n'a jamais eu pour but d'être simplement possédé ; il est fait pour être mis au service de quelqu'un d'autre que vous.",
       "Porter un Nombre Maître est une charge plus lourde qu'il n'y paraît, et le 11 ne fait pas exception — le doute de soi et une énergie tendue, nerveuse, ont tendance à accompagner ce chemin, rendant genuinement difficile de faire confiance à ce que vous percevez plutôt que de le remettre en question. L'essentiel du travail est cette confiance, pas la sensibilité elle-même, qui n'a jamais vraiment été en cause.",
@@ -187,7 +187,7 @@ window.I18N.data.fr = {
     strengths: ["Traduit la vision en structure", "Opère à très grande échelle", "Exécution disciplinée", "Idéalisme pragmatique"],
     challenges: ["Pression auto-imposée écrasante", "Peur de ne pas être à la hauteur de son potentiel", "Voit trop grand dans la portée"],
     compatible: [4, 8, 11],
-    figures: ["Paul McCartney", "Will Smith", "Dalai Lama", "Denzel Washington", "Bruce Springsteen", "Richard Branson", "Tony Robbins", "Dwayne Johnson"],
+    figures: ["Harriet Beecher Stowe", "Mark Twain", "Rachel Carson", "Anne Sexton", "Dalai Lama", "Paul McCartney", "Will Smith", "Richard Branson"],
     details: [
       "Le Plan ne vaut quelque chose qu'une fois construit, et c'est la norme à laquelle vous avez tendance à vous tenir — le nombre le plus capable de transformer un rêve flou en quelque chose à l'intérieur duquel vous pouvez réellement vous tenir. Il y a un vrai poids là-dedans aussi : on a parfois l'impression qu'un don vous a été confié et que vous devez désormais au monde quelque chose de bâti avec lui, même s'il faut des années pour comprendre quoi.",
       "Ce qui vous distingue des autres travailleurs acharnés, ce n'est pas l'effort, c'est l'échelle — vous gravissez rarement une échelle juste pour la grimper ; vous construisez vers quelque chose qui vous survivra. Ce même sens du devoir peut tourner en une peur aiguë de ne pas être à la hauteur, et apprendre à brûler cette peur comme carburant plutôt que de se figer sous son poids est l'essentiel du travail.",
@@ -201,7 +201,7 @@ window.I18N.data.fr = {
     strengths: ["Dévouement altruiste aux autres", "Présence guérisseuse et édifiante", "Sagesse émotionnelle rare", "Mène par l'exemple"],
     challenges: ["Sacrifice de soi extrême", "Demande rarement de l'aide", "Épuisement à force de porter les autres"],
     compatible: [6, 9, 11],
-    figures: ["Meryl Streep", "Mother Teresa", "Fred Rogers", "Florence Nightingale"],
+    figures: ["Wilbur Wright", "Vladimir Lenin", "Meryl Streep"],
     details: [
       "La Flamme est la marque la plus rare de tout le cadran — il faut un alignement inhabituel de chiffres de date de naissance pour y atterrir, et les personnes qui y parviennent sont appelées Maîtres Enseignants : des guérisseurs qui montrent aux autres le chemin vers leur propre cœur, principalement par l'exemple.",
       "L'altruisme traverse presque tout ce que vous faites. Vous écoutez sans attendre votre tour de parler, et vous offrez un type de soutien émotionnel genuinement difficile à trouver ailleurs — c'est précisément pourquoi ceux qui vous sont proches s'estiment chanceux. Le revers est que ce même instinct de donner en premier peut laisser vos propres besoins sans attention pendant des années.",

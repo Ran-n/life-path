@@ -47,7 +47,7 @@ window.I18N.data.eo = {
     strengths: ["Memstarta", "Originala pensado", "Decidema sub premo", "Natura aŭtoritato"],
     challenges: ["Malpacienco kun la ritmo de aliaj", "Povas gliti en obstinon", "Malfacile delegas"],
     compatible: [3, 5, 7],
-    figures: ["Steve Jobs", "Martin Luther King Jr.", "Walt Disney", "Nikola Tesla", "Lady Gaga", "Louis Armstrong", "Paul Newman", "LeBron James"],
+    figures: ["Elizabeth I", "Napoleon Bonaparte", "Susan B. Anthony", "Nikola Tesla", "Walt Disney", "Martin Luther King Jr.", "Maya Angelou", "Steve Jobs"],
     details: [
       "La Sparko ne atendas permeson. Plej ofte vi estas tiu kiu unue levas la manon, unue liveras la malfinan skizon, aŭ unue eniras la nekonatan ĉambron — ne ĉar vi estas sen timo, sed ĉar moviĝi superas staradi dum vi decidas ĉu vi timas.",
       "Teamoj kaj rilatoj petas vin malrapidigi laŭ la ritmo de iu alia, kaj tio estas la parto de ĉi tiu vojo kiu frotis. Vi preferas posedi decidon tute ol negoci ĝin, kio rapide konkeris multan grundon sed povas lasi la homojn ĉirkaŭ vi sentante sin pasaĝeroj anstataŭ kopilotoj.",
@@ -61,7 +61,7 @@ window.I18N.data.eo = {
     strengths: ["Tuj legas la aŭron de ĉambro", "Pacienca peranto", "Profunde lojala", "Atenta al detaloj"],
     challenges: ["Evitas konflikton", "Tro donas je sia propra kosto", "Nedecidema sola"],
     compatible: [4, 6, 8],
-    figures: ["Barack Obama", "Kobe Bryant", "Joe Biden", "Madonna", "Jennifer Aniston", "Bill Clinton", "Antonio Banderas", "Demi Moore"],
+    figures: ["Claude Monet", "Amelia Earhart", "Ella Fitzgerald", "Joe Biden", "Madonna", "Barack Obama", "Kobe Bryant", "Jennifer Lopez"],
     details: [
       "La Ponto ekzistas por konekti du flankojn, kaj tiel vi emas vivi — pesante preskaŭ ĉiun decidon, de laboro ĝis amikeco, laŭ ĉu ĝi alproksimigos homojn aŭ forigos ilin. Partnereco kiu funkcias glate gravas pli por vi ol tiu kiu simple venkas.",
       "La eluziĝo aperas trankvile. Vi glutas plendeton anstataŭ riski tension, aŭ lasas nedirita meritata peto ĉar peti ĝin ŝajnas ekbatali. Laŭ la jaroj, tiu kutimo povas signifi ke vi estas la lasta en la listo de homoj kies bezonoj estas kontentigataj — inkluzive via propra listo.",
@@ -75,7 +75,7 @@ window.I18N.data.eo = {
     strengths: ["Magneta komunikanto", "Rapida spriteco", "Optimisma perspektivo", "Arta instinkto"],
     challenges: ["Disĵetas fokuson trans projektojn", "Evitas malfacilajn emociojn per humuro", "Inklinas al humorsŝanĝoj"],
     compatible: [1, 5, 9],
-    figures: ["Audrey Hepburn", "David Bowie", "Frida Kahlo", "Jackie Chan", "Ariana Grande", "Chris Rock", "Alicia Keys", "Snoop Dogg"],
+    figures: ["Jane Austen", "Charles Dickens", "Queen Victoria", "Franz Kafka", "Frida Kahlo", "Audrey Hepburn", "David Bowie", "Jackie Chan"],
     details: [
       "La Muzo turnas preskaŭ ĉion en materialon — malbona tago iĝas bona rakonto, stranta penso iĝas frazo inda skribi. Vortoj venas facile al vi, kio estas kial tiom da homoj sur ĉi tiu vojo finas sur scenejo, antaŭ kameraon aŭ malantaŭ presnomo sen tion plani.",
       "Altiri homojn estas la facila parto; teni ilin proksimaj estas la pli malfacila. Vi preferas ke konversacio restu agrabla kaj flua anstataŭ sidi ene de io peza, kaj longa engaĝiĝo povas komenci sentiĝi kiel se ĝi fermis ĉiujn aliajn eblecojn ankoraŭ ekstere valorajn provi.",
@@ -89,7 +89,7 @@ window.I18N.data.eo = {
     strengths: ["Senĉesa labora etiko", "Fidinda sub premo", "Metoda planisto", "Lojala al engaĝiĝoj"],
     challenges: ["Rigida pri procezo", "Rezista al subita ŝanĝo", "Povas trabolabori ĝis elĉerpiĝo"],
     compatible: [2, 6, 8],
-    figures: ["Oprah Winfrey", "Leonardo da Vinci", "Marie Curie", "Bill Gates", "Barbra Streisand", "Clint Eastwood", "Katy Perry", "Jay-Z"],
+    figures: ["Leonardo da Vinci", "Sitting Bull", "Marie Curie", "Sigmund Freud", "Harvey Milk", "Clint Eastwood", "Oprah Winfrey", "Bill Gates"],
     details: [
       "La Fundamento subtenas pezon sen bezono sciigi pri ĝi. Vi malofte estas la laŭtplena ĉeesto en ĉambro, sed vi estas ofte la afero sur kiu ĉiuj aliaj trankvile apogas, ĉar vi pritraktas malsukceson metode anstataŭ dramece kaj poste simple daŭrigas.",
       "Tiu fido en metodo, konstruita dum jaroj, estas ankaŭ kie la plafono sidas. Post kiam vi decidis kiel io devus fariĝi, pli bona maniero malfacile trakuras la pordon — la disciplino kiu igas vin fidinda povas same bone igi vin malfacile ĝisdatigebla.",
@@ -103,7 +103,7 @@ window.I18N.data.eo = {
     strengths: ["Adaptiĝas dumfluge", "Magneta scivolemo", "Sentime alfrontas ŝanĝon", "Larĝa lertotalento"],
     challenges: ["Engaĝiĝo sentas sin ĝena", "Maltrankvilas, facile tedas", "Impulsaj decidoj"],
     compatible: [1, 3, 7],
-    figures: ["Beyoncé", "J.K. Rowling", "Abraham Lincoln", "Mark Zuckerberg", "Angelina Jolie", "Vin Diesel", "David Beckham", "Eminem"],
+    figures: ["Thomas Jefferson", "Vincent van Gogh", "Helen Keller", "Franklin D. Roosevelt", "Louis Armstrong", "Malcolm X", "Steven Spielberg", "Beyoncé"],
     details: [
       "La Vento ne setlas en unu direkton longe. Vi lernas per faro anstataŭ per antaŭa planado, kaj la momento kiam io ĉesas instrui al vi ion novan, iu parto de vi jam skanas por la sekva afero inda poste.",
       "Tiu sama maltrankvileco faras ke novaj homoj estas facilaj por renkonti kaj malfacilaj por teni. Vi estas generoza kaj ekscita en la komenco de amikeco aŭ romantiko, sed la tiro por moviĝi povas frapi ĝuste dum aferoj estas preskaŭ profundiĝontaj — kaj resti preter tiu punkto postulas realan, sincedan penadon de vi.",
@@ -117,7 +117,7 @@ window.I18N.data.eo = {
     strengths: ["Natura prizorganto", "Forta senco de justeco", "Konstruas komunumon", "Fidinda ankro"],
     challenges: ["Prenas tro multan respondecon", "Povas esti regema 'por ilia bono'", "Neglektas proprajn bezonojn"],
     compatible: [2, 4, 9],
-    figures: ["Albert Einstein", "John Lennon", "Thomas Edison", "Warren Buffett", "Hillary Clinton", "Stevie Wonder", "John Travolta", "Prince"],
+    figures: ["James Madison", "Eleanor Roosevelt", "Albert Einstein", "Thomas Edison", "Agatha Christie", "Duke Ellington", "John Lennon", "Stevie Wonder"],
     details: [
       "La Kameno varmigas ĉambron nur per esti en ĝi. Kiu ajn staras antaŭ vi — fremdulo, proksima amiko, iu kun kiu normale vi havus nenion komunan — emas ricevi de vi la saman traktadon: paciencon, respekton kaj genuinan oferton de helpo, kio estas kial konsilado, instruado kaj mentoreco tiom ofte trovas homojn sur ĉi tiu vojo anstataŭ la alia direkto.",
       "Tiu instinkto etendiĝas preter via propra rondo. Aperi por kaŭzo, subteni iun kiu estas preteratentata, aŭ simple esti tiu kiu rimarkas kiam persono bezonas helpon sentas malpli kiel generozeco kaj pli kiel la evidenta afero por fari.",
@@ -131,7 +131,7 @@ window.I18N.data.eo = {
     strengths: ["Akra analiza menso", "Komforte sola", "Profunda, fokusita studo", "Fidas intuicion"],
     challenges: ["Retiriĝas de aliaj", "Tropensas decidojn", "Gardas emociojn proksime"],
     compatible: [1, 5, 11],
-    figures: ["Elon Musk", "Stephen Hawking", "Taylor Swift", "John F. Kennedy", "Princess Diana", "Julia Roberts", "Leonardo DiCaprio", "Jim Carrey"],
+    figures: ["Voltaire", "Louis Pasteur", "Winston Churchill", "John F. Kennedy", "Marilyn Monroe", "Stephen Hawking", "Princess Diana", "Elon Musk"],
     details: [
       "La Lanterno estas por vidi per ĝi, ne por amasoj — vi emas pasi pli da tempo turnante demandon privatmaniere ol parolante ĝin laŭte. Kio faras tiun kutimon utila anstataŭ simple introvertita estas kombini severan analizon kun intuicio kiu ordinare pravas, do vi malofte kontentiĝas je la unua klarigo kiu venas.",
       "Vi emas profunde iri en temon laŭ viaj propraj kondiĉoj, sed regularo kiu ne povas fleksi kiam nova indico aperas perdas vin rapide — tio aplikas al organizita religio same kiel al oficeja politiko. Sola tempo ne estas deficito por vi; ĝi estas la sola kondiĉo sub kiu via pensado efektive klariĝas.",
@@ -145,7 +145,7 @@ window.I18N.data.eo = {
     strengths: ["Strategia ambicio", "Sana juĝo pri rimedoj", "Natura plenuma ĉeesto", "Eltenema ĉe retropasoj"],
     challenges: ["Ligas memvaloron al rezultoj", "Povas prioritati laboron super homojn", "Povo-luktoj"],
     compatible: [2, 4, 22],
-    figures: ["Nelson Mandela", "Pablo Picasso", "Robin Williams", "Bob Dylan", "Sandra Bullock", "Matt Damon", "Martin Scorsese", "Kim Kardashian"],
+    figures: ["Michelangelo", "Catherine the Great", "Ludwig van Beethoven", "Alexander Graham Bell", "Pablo Picasso", "Nelson Mandela", "Paul Newman", "Aretha Franklin"],
     details: [
       "La Pesilo pezas penon kontraŭ rezulto, kaj vi emas taksi vian propran vivon same — ju pli granda la celo, des pli ĝi signifas efektive atingi ĝin. Mono kaj statuso ne estas vere la celo por vi, sed la kvitanco pruvanta ke la laboro okazis.",
       "Esti dirata kion fari de iu kiun vi ne respektas estas preskaŭ neeltenebla. Vi gvidas same nature kiel vi spiras, do kontraŭstari aŭtoritaton estas preskaŭ aŭtomata por vi, eĉ kiam cedi klare kostus malpli. La pli malrapida leciono estas ke ĉiu rilato, inkluzive estron, ankoraŭ funkcias per doni-kaj-ricevi, ne nur per via interpretado esti prava.",
@@ -159,7 +159,7 @@ window.I18N.data.eo = {
     strengths: ["Profunda empatio", "Ampleksa idealismo", "Generoza per tempo kaj rimedoj", "Saĝa perspektivo"],
     challenges: ["Malfacile liberigi sin", "Martirekaj tendencoj", "Malkontentita de la memintereso de aliaj"],
     compatible: [3, 6, 33],
-    figures: ["Mahatma Gandhi", "Serena Williams", "Malala Yousafzai", "Elvis Presley", "Jim Morrison", "Bruce Lee", "Whitney Houston", "Bruno Mars"],
+    figures: ["Gustave Flaubert", "Mahatma Gandhi", "Carl Jung", "Virginia Woolf", "Mother Teresa", "Elvis Presley", "Bob Marley", "Malala Yousafzai"],
     details: [
       "La Horizonto estas gajnita per iradi al ĝi, kaj same estas via specifa speco de saĝo — malpli pruntita filozofio, pli la sedimento de efektive trapasi ion kaj eliri de la alia flanko. Homoj finas apogiĝante sur vi ĝuste pro tio, kaj vi emas lasi ilin, ĉar kion vi scias genuie helpas.",
       "Tiro al io pli granda ol vi mem — spirita, religia aŭ simple forta instinkto — ofte kuras sub la surfaco ĉi tie, malpli kiel kutimo ol kiel balasto. Kiam logiko elĉerpiĝas meze de krizo, tio estas kio kutime stabiligas vin.",
@@ -173,7 +173,7 @@ window.I18N.data.eo = {
     strengths: ["Pliigita intuicio", "Inspiras per ĉeesto", "Vidas ŝablonojn kiujn aliaj maltravas", "Visionara empatio"],
     challenges: ["Nerva energio, inklina al angoro", "Fiksas neeblajn altajn normojn", "Sentas la emociojn de aliaj troe intense"],
     compatible: [2, 7, 22],
-    figures: ["Michael Jordan", "Wolfgang Amadeus Mozart", "Rosa Parks", "Michelle Obama", "Aretha Franklin", "Novak Djokovic", "Jennifer Lopez", "Julius Caesar"],
+    figures: ["Julius Caesar", "Hans Christian Andersen", "Otto von Bismarck", "Jules Verne", "Booker T. Washington", "Beatrix Potter", "Coco Chanel", "Rosa Parks"],
     details: [
       "La Spegulo reflektas tion kio kutime estas nevidebla, kaj tio estas proksima al kion faras viaj instinktoj — legado de homoj kaj situacioj kiu kuras bone preter ordinaraj antaŭsentoj, pli proksima al kion aliaj povus nomi sesa senso. La punkto de tiu dono neniam estis nur havi ĝin; ĝi estas celita esti uzata por iu alia ol vi mem.",
       "Porti Majstran Nombron estas pli peza ŝarĝo ol ĝi ŝajnas, kaj 11 ne estas escepto — memirigado kaj streĉa, nerva energio emas ombri ĉi tiun vojon, farante genuie malfacile fidi al kion vi perceptas anstataŭ ĝin pridubi. La plimulto de la laboro ĉi tie estas tiu fido, ne la sentemo mem, kiu neniam estis vere en demando.",
@@ -187,7 +187,7 @@ window.I18N.data.eo = {
     strengths: ["Turnas vidiĝon en strukturon", "Funkcias je vasta skalo", "Disciplinita ekzekuto", "Praktika idealismo"],
     challenges: ["Dispremanta mem-trudita premo", "Timo de ne elstari laŭ potencialo", "Troetendiĝas sur skopo"],
     compatible: [4, 8, 11],
-    figures: ["Paul McCartney", "Will Smith", "Dalai Lama", "Denzel Washington", "Bruce Springsteen", "Richard Branson", "Tony Robbins", "Dwayne Johnson"],
+    figures: ["Harriet Beecher Stowe", "Mark Twain", "Rachel Carson", "Anne Sexton", "Dalai Lama", "Paul McCartney", "Will Smith", "Richard Branson"],
     details: [
       "La Skizo nur valoras ion post kiam ĝi estas konstruita, kaj tio estas la normo al kiu vi emas teni vin mem — la nombro plej kapabla turni malklaran sonĝon en ion ene de kiu vi povas efektive stari. Estas reala pezo en ĝi ankaŭ: ĝi povas sentiĝi kiel se vi estis donacita dono kun kiu vi nun ŝuldas al la mondo ion konstruita kun ĝi, eĉ se necesas jaroj por ekkompreni kion.",
       "Kio apartigas vin de aliaj laboremaj homoj ne estas peno, sed skopo — vi malofte grimpas ŝtuparon simple por grimpi ĝin; vi konstruas al io kiu superas vin. Tiu sama senco de devo povas acidiĝi en akutan timon de manki, kaj lerni bruli tiun timon kiel brulaĵon anstataŭ frosti sub ĝi estas la plimulto de la laboro.",
@@ -201,7 +201,7 @@ window.I18N.data.eo = {
     strengths: ["Memoferdona devoteco al aliaj", "Saniga, levanta ĉeesto", "Malofta emocia saĝo", "Gvidas per ekzemplo"],
     challenges: ["Ekstrema memofero", "Malofte petas helpon", "Elĉerpiĝo de porti aliajn"],
     compatible: [6, 9, 11],
-    figures: ["Meryl Streep", "Mother Teresa", "Fred Rogers", "Florence Nightingale"],
+    figures: ["Wilbur Wright", "Vladimir Lenin", "Meryl Streep"],
     details: [
       "La Flamo estas la plej rara marko sur la tuta ciferplato — necesas nekutima aranĝo de naskiĝ-datnombroj por aterigi ĉi tie, kaj homoj kiuj tion faras estas nomataj Majstraj Instruistoj: sanigistoj kiuj montras al aliaj la vojon reen al sia propra koro, plejparte per ekzemplo.",
       "Memofero trairas preskaŭ ĉion kion vi faras. Vi aŭskultas sen atendi vian vicon por paroli, kaj vi ofertas specon de emocia subteno kiu estas genuie malfacile troveble aliloke — kio estas ĝuste kial homoj proksimaj al vi konsideras sin feliĉaj. La alia flanko estas ke tiu sama instinkto unue doni povas lasi viajn proprajn bezonojn sidsidi neatendataj dum jaroj sinsekvaj.",

@@ -47,7 +47,7 @@ window.I18N.data.id = {
     strengths: ["Berinisiatif sendiri", "Berpikir orisinal", "Tegas di bawah tekanan", "Otoritas alami"],
     challenges: ["Tidak sabar dengan tempo orang lain", "Mudah bergeser ke keras kepala", "Sulit mendelegasikan"],
     compatible: [3, 5, 7],
-    figures: ["Steve Jobs", "Martin Luther King Jr.", "Walt Disney", "Nikola Tesla", "Lady Gaga", "Louis Armstrong", "Paul Newman", "LeBron James"],
+    figures: ["Elizabeth I", "Napoleon Bonaparte", "Susan B. Anthony", "Nikola Tesla", "Walt Disney", "Martin Luther King Jr.", "Maya Angelou", "Steve Jobs"],
     details: [
       "Percikan Api tidak menunggu izin. Kamu biasanya yang pertama mengangkat tangan, pertama menyerahkan draf kasar, atau pertama melangkah masuk ke ruangan yang asing — bukan karena kamu tanpa rasa takut, tapi karena bergerak selalu lebih baik daripada berdiri diam sambil mencari tahu apakah kamu takut.",
       "Tim dan hubungan memintamu memperlambat langkah mengikuti orang lain, dan itulah bagian dari jalur ini yang paling mengganjal. Kamu lebih suka memutuskan sendiri daripada bernegosiasi, yang membawamu melaju cepat tapi kadang membuat orang-orang di sekitarmu merasa seperti penumpang, bukan ko-pilot.",
@@ -61,7 +61,7 @@ window.I18N.data.id = {
     strengths: ["Langsung membaca suasana", "Mediator yang sabar", "Sangat setia", "Penuh perhatian pada detail"],
     challenges: ["Menghindari konflik", "Memberi terlalu banyak hingga merugikan diri sendiri", "Ragu-ragu bila sendirian"],
     compatible: [4, 6, 8],
-    figures: ["Barack Obama", "Kobe Bryant", "Joe Biden", "Madonna", "Jennifer Aniston", "Bill Clinton", "Antonio Banderas", "Demi Moore"],
+    figures: ["Claude Monet", "Amelia Earhart", "Ella Fitzgerald", "Joe Biden", "Madonna", "Barack Obama", "Kobe Bryant", "Jennifer Lopez"],
     details: [
       "Jembatan ada untuk menghubungkan dua sisi, dan begitulah caramu menjalani hidup — menimbang hampir setiap pilihan, dari pekerjaan hingga persahabatan, dengan ukuran apakah itu mendekatkan atau menjauhkan orang. Kemitraan yang berjalan mulus lebih berharga bagimu daripada kemitraan yang menang.",
       "Kelelahan datang secara diam-diam. Kamu akan menelan keluhan daripada berisiko menciptakan ketegangan, atau membiarkan permintaan yang wajar tak terucap karena menyuarakannya terasa seperti mencari pertengkaran. Bertahun-tahun menjalani kebiasaan itu bisa berarti namamu ada paling akhir dalam daftar orang yang kebutuhannya terpenuhi — termasuk dalam daftarmu sendiri.",
@@ -75,7 +75,7 @@ window.I18N.data.id = {
     strengths: ["Komunikator yang memukau", "Kecerdasan tajam", "Pandangan optimistis", "Naluri artistik"],
     challenges: ["Fokus tersebar ke banyak proyek", "Menghindari emosi berat dengan humor", "Mudah berubah suasana hati"],
     compatible: [1, 5, 9],
-    figures: ["Audrey Hepburn", "David Bowie", "Frida Kahlo", "Jackie Chan", "Ariana Grande", "Chris Rock", "Alicia Keys", "Snoop Dogg"],
+    figures: ["Jane Austen", "Charles Dickens", "Queen Victoria", "Franz Kafka", "Frida Kahlo", "Audrey Hepburn", "David Bowie", "Jackie Chan"],
     details: [
       "Muse mengubah hampir segalanya menjadi bahan — hari yang buruk menjadi cerita yang bagus, pikiran acak menjadi tulisan yang layak dibuat. Kata-kata mengalir mudah bagimu, itulah mengapa begitu banyak orang di jalur ini akhirnya naik panggung, di depan kamera, atau punya nama di bawah artikel tanpa benar-benar merencanakannya.",
       "Menarik orang adalah bagian yang mudah; mempertahankan mereka adalah yang lebih sulit. Kamu lebih suka percakapan yang tetap menyenangkan dan mengalir daripada duduk di dalam sesuatu yang berat, dan komitmen panjang bisa mulai terasa seperti memagari semua kemungkinan lain yang masih layak dicoba.",
@@ -89,7 +89,7 @@ window.I18N.data.id = {
     strengths: ["Etos kerja tanpa henti", "Andal di bawah tekanan", "Perencana yang metodis", "Setia pada komitmen"],
     challenges: ["Kaku soal proses", "Menolak perubahan mendadak", "Bisa bekerja sampai kelelahan"],
     compatible: [2, 6, 8],
-    figures: ["Oprah Winfrey", "Leonardo da Vinci", "Marie Curie", "Bill Gates", "Barbra Streisand", "Clint Eastwood", "Katy Perry", "Jay-Z"],
+    figures: ["Leonardo da Vinci", "Sitting Bull", "Marie Curie", "Sigmund Freud", "Harvey Milk", "Clint Eastwood", "Oprah Winfrey", "Bill Gates"],
     details: [
       "Fondasi menopang beban tanpa perlu mengumumkannya. Kamu jarang yang paling berisik di ruangan, tapi seringkali kamu yang diam-diam diandalkan semua orang — karena kamu menghadapi kemunduran secara metodis, bukan dramatis, lalu terus melangkah.",
       "Kepercayaan pada metode yang dibangun selama bertahun-tahun juga adalah tempat langit-langit berada. Begitu kamu memutuskan bagaimana sesuatu seharusnya dilakukan, cara yang lebih baik akan sulit menembus pintu — disiplin yang membuatmu andal bisa sama mudahnya membuatmu sulit diperbarui.",
@@ -103,7 +103,7 @@ window.I18N.data.id = {
     strengths: ["Beradaptasi dengan cepat", "Rasa ingin tahu yang menular", "Berani menghadapi perubahan", "Kemampuan luas"],
     challenges: ["Komitmen terasa membelenggu", "Gelisah, mudah bosan", "Keputusan impulsif"],
     compatible: [1, 3, 7],
-    figures: ["Beyoncé", "J.K. Rowling", "Abraham Lincoln", "Mark Zuckerberg", "Angelina Jolie", "Vin Diesel", "David Beckham", "Eminem"],
+    figures: ["Thomas Jefferson", "Vincent van Gogh", "Helen Keller", "Franklin D. Roosevelt", "Louis Armstrong", "Malcolm X", "Steven Spielberg", "Beyoncé"],
     details: [
       "Angin tidak menetap lama di satu arah. Kamu belajar dengan melakukan, bukan dengan merencanakan terlebih dahulu, dan begitu sesuatu berhenti mengajarimu hal baru, sebagian dari dirimu sudah mulai memindai hal berikutnya yang layak dikejar.",
       "Kegelisahan yang sama membuat orang baru mudah ditemui tapi sulit dipertahankan. Kamu murah hati dan mengasyikkan di awal sebuah persahabatan atau romansa, tapi dorongan untuk pindah bisa datang tepat saat segalanya akan semakin dalam — dan tetap tinggal melewati titik itu butuh usaha sungguh-sungguh darimu.",
@@ -117,7 +117,7 @@ window.I18N.data.id = {
     strengths: ["Pengasuh alami", "Rasa keadilan yang kuat", "Membangun komunitas", "Sandaran yang bisa diandalkan"],
     challenges: ["Mengambil terlalu banyak tanggung jawab", "Bisa mengontrol 'demi kebaikan mereka'", "Mengabaikan kebutuhan sendiri"],
     compatible: [2, 4, 9],
-    figures: ["Albert Einstein", "John Lennon", "Thomas Edison", "Warren Buffett", "Hillary Clinton", "Stevie Wonder", "John Travolta", "Prince"],
+    figures: ["James Madison", "Eleanor Roosevelt", "Albert Einstein", "Thomas Edison", "Agatha Christie", "Duke Ellington", "John Lennon", "Stevie Wonder"],
     details: [
       "Perapian menghangatkan ruangan hanya dengan berada di sana. Siapapun yang ada di depanmu — orang asing, sahabat dekat, seseorang yang biasanya tidak ada persamaan denganmu — cenderung mendapat perlakuan yang sama: kesabaran, rasa hormat, dan tawaran bantuan yang tulus, itulah mengapa konseling, pengajaran, dan pembimbingan seringkali menemukan orang-orang di jalur ini, bukan sebaliknya.",
       "Naluri itu melampaui lingkaranmu sendiri. Mendukung suatu tujuan, membela seseorang yang diabaikan, atau sekadar menjadi orang yang memperhatikan ketika seseorang butuh bantuan — bagimu itu terasa bukan seperti kemurahan hati, melainkan hal yang semestinya dilakukan.",
@@ -131,7 +131,7 @@ window.I18N.data.id = {
     strengths: ["Pikiran analitis yang tajam", "Nyaman sendirian", "Studi mendalam dan terfokus", "Percaya pada intuisi"],
     challenges: ["Menarik diri dari orang lain", "Terlalu banyak memikirkan keputusan", "Menjaga emosi dengan ketat"],
     compatible: [1, 5, 11],
-    figures: ["Elon Musk", "Stephen Hawking", "Taylor Swift", "John F. Kennedy", "Princess Diana", "Julia Roberts", "Leonardo DiCaprio", "Jim Carrey"],
+    figures: ["Voltaire", "Louis Pasteur", "Winston Churchill", "John F. Kennedy", "Marilyn Monroe", "Stephen Hawking", "Princess Diana", "Elon Musk"],
     details: [
       "Lentera bukan untuk keramaian — ia digunakan untuk menerangi jalan. Kamu cenderung menghabiskan lebih banyak waktu membalik-balik pertanyaan secara pribadi daripada membicarakannya dengan lantang. Yang membuat kebiasaan itu berguna, bukan sekadar introvert, adalah memadukan analisis keras dengan naluri yang biasanya tepat, sehingga kamu jarang puas dengan penjelasan pertama yang muncul.",
       "Kamu dengan senang hati menyelami suatu topik sesuai ketentuanmu sendiri, tapi buku aturan yang tidak bisa lentur ketika bukti baru muncul cepat membuatmu kehilangan minat — itu berlaku untuk agama terorganisir maupun kebijakan kantor. Waktu sendirian bukan kekurangan bagimu; itu adalah satu-satunya kondisi di mana pikiranmu benar-benar menjadi jernih.",
@@ -145,7 +145,7 @@ window.I18N.data.id = {
     strengths: ["Ambisi strategis", "Penilaian sumber daya yang tepat", "Kehadiran eksekutif alami", "Tangguh menghadapi kemunduran"],
     challenges: ["Mengikat harga diri pada hasil", "Bisa mendahulukan pekerjaan dari orang", "Perebutan kekuasaan"],
     compatible: [2, 4, 22],
-    figures: ["Nelson Mandela", "Pablo Picasso", "Robin Williams", "Bob Dylan", "Sandra Bullock", "Matt Damon", "Martin Scorsese", "Kim Kardashian"],
+    figures: ["Michelangelo", "Catherine the Great", "Ludwig van Beethoven", "Alexander Graham Bell", "Pablo Picasso", "Nelson Mandela", "Paul Newman", "Aretha Franklin"],
     details: [
       "Timbangan menimbang upaya terhadap hasil, dan kamu cenderung menilai hidupmu dengan cara yang sama — semakin besar targetnya, semakin bermakna ketika benar-benar mencapainya. Uang dan status sebenarnya bukan tujuan bagimu, melainkan kwitansi yang membuktikan pekerjaan telah selesai.",
       "Diperintah oleh seseorang yang tidak kamu hormati hampir tidak tertahankan. Kamu memimpin dengan semudah bernapas, jadi menentang otoritas hampir otomatis, bahkan ketika mengalah jelas-jelas lebih menghemat biaya. Pelajaran yang lebih lambat adalah bahwa setiap hubungan, termasuk dengan atasan, tetap berjalan pada memberi dan menerima, bukan hanya pada pendapatmu yang benar.",
@@ -159,7 +159,7 @@ window.I18N.data.id = {
     strengths: ["Empati yang dalam", "Idealisme berpandangan luas", "Murah hati dengan waktu dan sumber daya", "Perspektif yang bijak"],
     challenges: ["Sulit melepaskan", "Kecenderungan sebagai martir", "Kecewa dengan kepentingan diri orang lain"],
     compatible: [3, 6, 33],
-    figures: ["Mahatma Gandhi", "Serena Williams", "Malala Yousafzai", "Elvis Presley", "Jim Morrison", "Bruce Lee", "Whitney Houston", "Bruno Mars"],
+    figures: ["Gustave Flaubert", "Mahatma Gandhi", "Carl Jung", "Virginia Woolf", "Mother Teresa", "Elvis Presley", "Bob Marley", "Malala Yousafzai"],
     details: [
       "Cakrawala diraih dengan berjalan menuju ke sana, dan begitu pula kebijaksanaan khasmu — bukan filsafat pinjaman, melainkan endapan dari benar-benar telah melewati sesuatu dan keluar di sisi lain. Orang-orang bersandar padamu karena alasan itu, dan kamu cenderung membiarkan mereka, karena apa yang kamu ketahui benar-benar membantu.",
       "Tarikan menuju sesuatu yang lebih besar dari dirimu — spiritual, religius, atau sekadar naluri batin yang kuat — seringkali mengalir di bawah permukaan di sini, bukan sebagai kebiasaan melainkan sebagai pemberat. Ketika logika habis di tengah krisis, itulah yang biasanya menstabilkanmu.",
@@ -173,7 +173,7 @@ window.I18N.data.id = {
     strengths: ["Intuisi yang tinggi", "Menginspirasi lewat kehadiran", "Melihat pola yang luput dari orang lain", "Empati visioner"],
     challenges: ["Energi gelisah, rentan kecemasan", "Menetapkan standar yang mustahil", "Terlalu kuat merasakan emosi orang lain"],
     compatible: [2, 7, 22],
-    figures: ["Michael Jordan", "Wolfgang Amadeus Mozart", "Rosa Parks", "Michelle Obama", "Aretha Franklin", "Novak Djokovic", "Jennifer Lopez", "Julius Caesar"],
+    figures: ["Julius Caesar", "Hans Christian Andersen", "Otto von Bismarck", "Jules Verne", "Booker T. Washington", "Beatrix Potter", "Coco Chanel", "Rosa Parks"],
     details: [
       "Cermin memantulkan yang biasanya tidak terlihat, dan itulah yang hampir dilakukan oleh intuisimu — pembacaan orang dan situasi yang jauh melampaui firasat biasa, lebih dekat ke apa yang orang lain sebut indera keenam. Tujuan dari karunia itu bukan sekadar memilikinya; ia dimaksudkan untuk digunakan bagi seseorang selain dirimu sendiri.",
       "Membawa Angka Utama adalah beban yang lebih berat dari kelihatannya, dan 11 bukan pengecualian — keraguan diri dan energi yang tegang dan cemas cenderung menaungi jalur ini, membuat sulit untuk benar-benar mempercayai apa yang kamu rasakan daripada meragukannya lagi. Sebagian besar pekerjaan di sini adalah kepercayaan itu, bukan sensitivitasnya sendiri, yang sebenarnya tidak pernah dipertanyakan.",
@@ -187,7 +187,7 @@ window.I18N.data.id = {
     strengths: ["Mengubah visi menjadi struktur", "Beroperasi dalam skala besar", "Pelaksanaan yang disiplin", "Idealisme praktis"],
     challenges: ["Tekanan besar yang diberlakukan sendiri", "Takut tidak memenuhi potensi", "Terlalu jauh memperluas cakupan"],
     compatible: [4, 8, 11],
-    figures: ["Paul McCartney", "Will Smith", "Dalai Lama", "Denzel Washington", "Bruce Springsteen", "Richard Branson", "Tony Robbins", "Dwayne Johnson"],
+    figures: ["Harriet Beecher Stowe", "Mark Twain", "Rachel Carson", "Anne Sexton", "Dalai Lama", "Paul McCartney", "Will Smith", "Richard Branson"],
     details: [
       "Cetak biru hanya bernilai setelah dibangun, dan itulah standar yang cenderung kamu pegang untuk dirimu sendiri — angka yang paling mampu mengubah mimpi kabur menjadi sesuatu yang benar-benar bisa kamu berdiri di dalamnya. Ada bobot nyata di sana juga: bisa terasa seperti kamu diberi karunia yang kini harus kamu bangun sesuatu dengannya untuk dunia, bahkan jika butuh bertahun-tahun untuk mengetahui apa itu.",
       "Yang membedakanmu dari pekerja keras lainnya bukan upaya, melainkan skala — kamu jarang mendaki tangga hanya untuk mendakinya, kamu membangun menuju sesuatu yang melampaui dirimu. Rasa kewajiban yang sama bisa mengental menjadi ketakutan tajam akan kegagalan memenuhi standar, dan belajar membakar ketakutan itu sebagai bahan bakar daripada membeku di bawahnya adalah sebagian besar pekerjaan.",
@@ -201,7 +201,7 @@ window.I18N.data.id = {
     strengths: ["Pengabdian tanpa pamrih kepada orang lain", "Kehadiran yang menyembuhkan dan mengangkat", "Kebijaksanaan emosional yang langka", "Memimpin dengan teladan"],
     challenges: ["Pengorbanan diri yang ekstrem", "Jarang meminta bantuan", "Kelelahan karena menanggung orang lain"],
     compatible: [6, 9, 11],
-    figures: ["Meryl Streep", "Mother Teresa", "Fred Rogers", "Florence Nightingale"],
+    figures: ["Wilbur Wright", "Vladimir Lenin", "Meryl Streep"],
     details: [
       "Nyala Api adalah tanda paling langka di seluruh lingkaran — dibutuhkan keselarasan yang tidak biasa dari angka-angka tanggal lahir untuk bisa mendarat di sini, dan orang-orang yang mendarat disebut Guru Utama: penyembuh yang menunjukkan jalan kembali ke hati orang lain, terutama melalui teladan.",
       "Tanpa pamrih mengalir melalui hampir semua yang kamu lakukan. Kamu mendengarkan tanpa menunggu giliranmu berbicara, dan kamu menawarkan jenis dukungan emosional yang benar-benar sulit ditemukan di tempat lain — itulah tepatnya mengapa orang-orang yang dekat denganmu menganggap diri mereka beruntung. Sisi lainnya adalah naluri untuk memberi lebih dulu yang sama bisa berarti kebutuhanmu sendiri tidak terpenuhi selama bertahun-tahun.",

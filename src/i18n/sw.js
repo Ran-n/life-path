@@ -47,7 +47,7 @@ window.I18N.data.sw = {
     strengths: ["Anajianzishia mwenyewe", "Mawazo asilia", "Maamuzi thabiti chini ya shinikizo", "Mamlaka ya asili"],
     challenges: ["Kukosa uvumilivu na kasi ya wengine", "Anaweza kugeuka kuwa mkaidi", "Anasumbuka kukabidhi kazi"],
     compatible: [3, 5, 7],
-    figures: ["Steve Jobs", "Martin Luther King Jr.", "Walt Disney", "Nikola Tesla", "Lady Gaga", "Louis Armstrong", "Paul Newman", "LeBron James"],
+    figures: ["Elizabeth I", "Napoleon Bonaparte", "Susan B. Anthony", "Nikola Tesla", "Walt Disney", "Martin Luther King Jr.", "Maya Angelou", "Steve Jobs"],
     details: [
       "Cheche haisubiri ruhusa. Mara nyingi wewe ndiye unayeinua mkono kwanza, unayetoa rasimu kabla haijapika, au unayeingia kwenye chumba kisichojulikana bila mtu kukuomba — si kwa sababu huna hofu, bali kwa sababu kusonga mbele daima kushinda kusimama ukisubiri kujua kama unaogopa.",
       "Timu na mahusiano yanakuomba upunguze kasi yako ilingane na ya mtu mwingine, na hapo ndipo njia hii inapokuchafua. Unapendelea kumiliki uamuzi peke yako kuliko kuujadiliana, ambayo inakupisha ardhi nyingi haraka lakini inaweza kuwacha watu wanaokuzunguka wakihisi kama abiria badala ya marubani wenza.",
@@ -61,7 +61,7 @@ window.I18N.data.sw = {
     strengths: ["Anasoma hali ya chumba papo hapo", "Mpatanishi mwenye uvumilivu", "Mwaminifu sana", "Makini kwa maelezo"],
     challenges: ["Anaepuka migogoro", "Anajitoa kupita kiasi kwa gharama yake mwenyewe", "Anashindwa kufanya maamuzi peke yake"],
     compatible: [4, 6, 8],
-    figures: ["Barack Obama", "Kobe Bryant", "Joe Biden", "Madonna", "Jennifer Aniston", "Bill Clinton", "Antonio Banderas", "Demi Moore"],
+    figures: ["Claude Monet", "Amelia Earhart", "Ella Fitzgerald", "Joe Biden", "Madonna", "Barack Obama", "Kobe Bryant", "Jennifer Lopez"],
     details: [
       "Daraja lipo ili kuunganisha pande mbili, na hivyo ndivyo unavyoelekea kuishi — ukipima karibu kila uamuzi, kuanzia kazi hadi urafiki, kwa kuona kama unawakaribisha watu pamoja au kuwafarakisha. Ushirikiano unaofanya kazi vizuri una thamani zaidi kwako kuliko ule unaoshinda tu.",
       "Uchovu huonekana kimya kimya. Utameza malalamiko badala ya kuhatarisha mvutano, au utaacha ombi linalostahiliwa lisemwe kwa sababu kulilazimisha kunahisi kama kutafuta ugomvi. Kwa miaka, tabia hiyo inaweza kukufanya kuwa wa mwisho kwenye orodha ya watu ambao mahitaji yao yanashughulikiwa — ikiwemo orodha yako mwenyewe.",
@@ -75,7 +75,7 @@ window.I18N.data.sw = {
     strengths: ["Mwasiliani wa kuvutia", "Akili ya haraka", "Mtazamo wa matumaini", "Silika ya kisanaa"],
     challenges: ["Anasambaza umakini katika miradi mingi", "Anatumia ucheshi kuepuka hisia ngumu", "Anabadilika kwa haraka kihisia"],
     compatible: [1, 5, 9],
-    figures: ["Audrey Hepburn", "David Bowie", "Frida Kahlo", "Jackie Chan", "Ariana Grande", "Chris Rock", "Alicia Keys", "Snoop Dogg"],
+    figures: ["Jane Austen", "Charles Dickens", "Queen Victoria", "Franz Kafka", "Frida Kahlo", "Audrey Hepburn", "David Bowie", "Jackie Chan"],
     details: [
       "Msisimko hubadilisha karibu kitu chochote kuwa nyenzo — siku mbaya inakuwa hadithi nzuri, wazo la nasibu linakuwa maneno yanayostahili kuandikwa. Maneno yanakujia kwa urahisi, ndiyo maana watu wengi kwenye njia hii wanajikuta jukwaani, mbele ya kamera, au nyuma ya kalaamu bila kukusudia.",
       "Kuvutia watu ni sehemu rahisi; kuwakeepa karibu ndiyo ngumu. Unapendelea mazungumzo kuwa ya kufurahisha na yanayosogea kuliko kukaa ndani ya kitu kizito, na ahadi ndefu inaweza kuanza kuhisi kama inafunga fursa zingine zote bado zinazostahili kujaribu.",
@@ -89,7 +89,7 @@ window.I18N.data.sw = {
     strengths: ["Maadili ya kazi yasiyochoka", "Mwaminifu chini ya shinikizo", "Mpangaji wa kimbinu", "Mwaminifu kwa ahadi"],
     challenges: ["Mgumu kuhusu mchakato", "Anapinga mabadiliko ya ghafla", "Anaweza kufanya kazi kupita kiasi hadi kuchoka"],
     compatible: [2, 6, 8],
-    figures: ["Oprah Winfrey", "Leonardo da Vinci", "Marie Curie", "Bill Gates", "Barbra Streisand", "Clint Eastwood", "Katy Perry", "Jay-Z"],
+    figures: ["Leonardo da Vinci", "Sitting Bull", "Marie Curie", "Sigmund Freud", "Harvey Milk", "Clint Eastwood", "Oprah Winfrey", "Bill Gates"],
     details: [
       "Msingi unabeba uzito bila kuhitaji kutangaza. Mara chache wewe ndiye unaosikika zaidi kwenye chumba, lakini mara nyingi wewe ndiye kitu ambacho wengine wote wanategemea kimya kimya, kwa sababu unashughulikia kikwazo kwa njia ya kimbinu badala ya ya kuigiza kisha unaendelea tu.",
       "Imani hiyo katika mbinu, iliyojengwa kwa miaka, pia ndiyo mahali ambapo dari linakaa. Mara tu umefanya uamuzi jinsi kitu kinavyopaswa kufanywa, njia bora inaweza kushindwa kupita mlangoni — nidhamu inayokufanya mwaminifu inaweza pia kukufanya ugumu kubadilishwa.",
@@ -103,7 +103,7 @@ window.I18N.data.sw = {
     strengths: ["Anabadilika haraka", "Udadisi wa kuvutia", "Hana hofu na mabadiliko", "Ujuzi mpana"],
     challenges: ["Kujitolea kunahisi kufungwa", "Ana wasiwasi, anachoka haraka", "Maamuzi ya haraka haraka"],
     compatible: [1, 3, 7],
-    figures: ["Beyoncé", "J.K. Rowling", "Abraham Lincoln", "Mark Zuckerberg", "Angelina Jolie", "Vin Diesel", "David Beckham", "Eminem"],
+    figures: ["Thomas Jefferson", "Vincent van Gogh", "Helen Keller", "Franklin D. Roosevelt", "Louis Armstrong", "Malcolm X", "Steven Spielberg", "Beyoncé"],
     details: [
       "Upepo haushikamani mwelekeo mmoja kwa muda mrefu. Unajifunza kwa kufanya badala ya kupanga kwanza, na mara kitu kinacha kukufundisha kitu kipya, sehemu fulani yako tayari inachunguza kitu kingine kinachostahili kufuatiwa.",
       "Wasiwasi huo huo unafanya kukutana na watu wapya iwe rahisi na kuwakeepa iwe ngumu. Wewe ni mkarimu na wa kusisimua katika sehemu ya mapema ya urafiki au mapenzi, lakini mvuto wa kuendelea unaweza kukuja hasa vitu vinapoanza kupata uzito — na kubaki zaidi ya hatua hiyo kunahitaji juhudi ya kweli na ya makusudi kwako.",
@@ -117,7 +117,7 @@ window.I18N.data.sw = {
     strengths: ["Mlezi wa asili", "Hisia kali ya haki", "Anajenga jamii", "Nanga ya kuaminika"],
     challenges: ["Anachukua wajibu mwingi kupita kiasi", "Anaweza kuwa mkali 'kwa ajili yao wenyewe'", "Anapuuza mahitaji yake mwenyewe"],
     compatible: [2, 4, 9],
-    figures: ["Albert Einstein", "John Lennon", "Thomas Edison", "Warren Buffett", "Hillary Clinton", "Stevie Wonder", "John Travolta", "Prince"],
+    figures: ["James Madison", "Eleanor Roosevelt", "Albert Einstein", "Thomas Edison", "Agatha Christie", "Duke Ellington", "John Lennon", "Stevie Wonder"],
     details: [
       "Makao yanajaza chumba joto kwa kuwepo tu. Yeyote aliye mbele yako — mgeni, rafiki wa karibu, mtu ambaye kawaida hungekuwa na kitu chochote cha pamoja naye — anapata matibabu sawa kutoka kwako: uvumilivu, heshima, na ofa ya kweli ya msaada, ndiyo maana ushauri, ufundishaji, na ushauri wa kiakili mara nyingi huwapata watu kwenye njia hii badala ya kinyume chake.",
       "Silika hiyo inaendelea zaidi ya duara lako mwenyewe. Kuonekana kwa sababu, kusaidia mtu anayepuuzwa, au tu kuwa yule anayegundua mtu anahitaji msaada unahisi kama jambo dhahiri zaidi kuliko ukarimu kwako.",
@@ -131,7 +131,7 @@ window.I18N.data.sw = {
     strengths: ["Akili kali ya uchambuzi", "Yastarehe peke yake", "Mafunzo ya kina na ya makini", "Anaamini intuition yake"],
     challenges: ["Anajitenga na wengine", "Anafikiria kupita kiasi kuhusu maamuzi", "Analinda hisia zake kwa makini"],
     compatible: [1, 5, 11],
-    figures: ["Elon Musk", "Stephen Hawking", "Taylor Swift", "John F. Kennedy", "Princess Diana", "Julia Roberts", "Leonardo DiCaprio", "Jim Carrey"],
+    figures: ["Voltaire", "Louis Pasteur", "Winston Churchill", "John F. Kennedy", "Marilyn Monroe", "Stephen Hawking", "Princess Diana", "Elon Musk"],
     details: [
       "Taa ni kwa ajili ya kuona, si kwa makundi — unajielekeza kutumia muda mrefu ukigeuza swali kimya kimya kuliko kulizungumza kwa sauti. Kinachofanya tabia hiyo kuwa muhimu badala ya kuwa introvert tu ni kuchanganya uchambuzi wa kina na hisia ya tumbo inayokuwa sahihi mara nyingi, kwa hivyo mara chache unaridhika na maelezo ya kwanza yanayokuja.",
       "Utafurahi kwenda kina katika somo kwa masharti yako mwenyewe, lakini kitabu cha sheria kisichoweza kuinama mbele ya ushahidi mpya hukipotezi haraka — hiyo inahusu dini iliyopangwa kama inahusu sera ya ofisi. Wakati peke yako si upungufu kwako; ni hali pekee ambayo chini yake fikira zako zinaelewa kweli.",
@@ -145,7 +145,7 @@ window.I18N.data.sw = {
     strengths: ["Tamaa ya kimkakati", "Hukumu nzuri na rasilimali", "Uwepo wa kiutawala wa asili", "Thabiti mbele ya vikwazo"],
     challenges: ["Anaunganisha kujistahi na matokeo", "Anaweza kuweka kipaumbele cha kazi juu ya watu", "Ugomvi wa mamlaka"],
     compatible: [2, 4, 22],
-    figures: ["Nelson Mandela", "Pablo Picasso", "Robin Williams", "Bob Dylan", "Sandra Bullock", "Matt Damon", "Martin Scorsese", "Kim Kardashian"],
+    figures: ["Michelangelo", "Catherine the Great", "Ludwig van Beethoven", "Alexander Graham Bell", "Pablo Picasso", "Nelson Mandela", "Paul Newman", "Aretha Franklin"],
     details: [
       "Mizani hupima juhudi dhidi ya matokeo, nawe huwa unaishi maisha yako kwa njia hiyo hiyo — lengo kubwa zaidi, ndivyo inavyomaanisha zaidi kulifika kweli kweli. Pesa na hadhi si lengo lako halisi bali risiti inayothibitisha kazi ilifanyika.",
       "Kuambiwa unachofanya na mtu usiyemheshimu ni karibu na kutolivumilika. Unaongoza kwa urahisi kama unavyopumua, kwa hivyo kupinga mamlaka ni ya karibu ya otomatiki kwako, hata kukubali kwa wazi kungegharimu kidogo. Somo la polepole ni kwamba kila uhusiano, bosi ikiwemo, bado unafanya kazi kwa kutoa na kupokea, si tu kusoma kwako kuwa sahihi.",
@@ -159,7 +159,7 @@ window.I18N.data.sw = {
     strengths: ["Huruma ya kina", "Udhanifu wa picha kubwa", "Mkarimu na wakati na rasilimali", "Mtazamo wa busara"],
     challenges: ["Anashindwa kuacha", "Tabia za kishahidi", "Amekatishwa tamaa na ubinafsi wa wengine"],
     compatible: [3, 6, 33],
-    figures: ["Mahatma Gandhi", "Serena Williams", "Malala Yousafzai", "Elvis Presley", "Jim Morrison", "Bruce Lee", "Whitney Houston", "Bruno Mars"],
+    figures: ["Gustave Flaubert", "Mahatma Gandhi", "Carl Jung", "Virginia Woolf", "Mother Teresa", "Elvis Presley", "Bob Marley", "Malala Yousafzai"],
     details: [
       "Upeo wa Macho unaopatikana kwa kutembea kwake, na hivyo ndivyo hekima yako ya aina yake inavyopatikana — si falsafa iliyokopwa kidogo, bali mabaki ya kupita kweli kweli kitu na kutoka upande wa pili. Watu wanakutegemea kwa sababu hiyo hasa, nawe huwa unawaacha, kwa sababu unachojua husaidia kweli kweli.",
       "Mvuto kuelekea kitu kikubwa zaidi ya wewe mwenyewe — cha kiroho, cha kidini, au hisia kali tu ya tumbo — mara nyingi hutiririka chini ya uso hapa, si kama tabia bali kama mzigo wa usawa. Wakati mantiki inaisha katikati ya msukosuko, hiyo ndiyo kawaida inayokusimamisha.",
@@ -173,7 +173,7 @@ window.I18N.data.sw = {
     strengths: ["Intuition iliyoongezeka", "Inahamasisha kwa uwepo", "Inaona mifumo ambayo wengine hawakosi", "Huruma ya mwonaji"],
     challenges: ["Nishati ya wasiwasi, inayoelekea wasiwasi", "Inaweka viwango visivyowezekana", "Anahisi hisia za wengine kwa nguvu sana"],
     compatible: [2, 7, 22],
-    figures: ["Michael Jordan", "Wolfgang Amadeus Mozart", "Rosa Parks", "Michelle Obama", "Aretha Franklin", "Novak Djokovic", "Jennifer Lopez", "Julius Caesar"],
+    figures: ["Julius Caesar", "Hans Christian Andersen", "Otto von Bismarck", "Jules Verne", "Booker T. Washington", "Beatrix Potter", "Coco Chanel", "Rosa Parks"],
     details: [
       "Kioo kinaonyesha kinachokuwa kisichoonekana kawaida, na hiyo ndiyo karibu na kile intuition yako inafanya — usomaji wa watu na hali ambao unaendelea mbali zaidi ya hisia za kawaida, karibu na kile wengine wangeweza kuita hisi ya sita. Lengo la kipawa hicho halikuwa kukiwa nacho tu; kikusudiwa kutumika kwa mtu zaidi yako mwenyewe.",
       "Kubeba Nambari Kuu ni mzigo mzito zaidi ya unavyoonekana, na 11 si tofauti — mashaka ya nafsi na nishati ya wasiwasi yenye nguvu huwa yanafuatana na njia hii, ikifanya iwe ngumu kweli kweli kuamini unachogundua badala ya kushuku. Sehemu kubwa ya kazi hapa ni imani hiyo, si unyeti yenyewe, ambao haukuwahi kweli kuwa katika maswali.",
@@ -187,7 +187,7 @@ window.I18N.data.sw = {
     strengths: ["Anaigeuza maono kuwa muundo", "Anafanya kazi kwa kiwango kikubwa", "Utekelezaji wenye nidhamu", "Udhanifu wa vitendo"],
     challenges: ["Shinikizo zito la kujilazimisha", "Hofu ya kutotimia uwezo", "Anazidi mipaka ya wigo"],
     compatible: [4, 8, 11],
-    figures: ["Paul McCartney", "Will Smith", "Dalai Lama", "Denzel Washington", "Bruce Springsteen", "Richard Branson", "Tony Robbins", "Dwayne Johnson"],
+    figures: ["Harriet Beecher Stowe", "Mark Twain", "Rachel Carson", "Anne Sexton", "Dalai Lama", "Paul McCartney", "Will Smith", "Richard Branson"],
     details: [
       "Mpango una thamani tu ukisha kujengwa, na hiyo ndiyo kiwango ambacho huwa unajiweka — nambari inayoweza zaidi kuigeuza ndoto isiyowazi kuwa kitu unachoweza kweli kusimama ndani yake. Kuna uzito wa kweli pia: inaweza kuhisi kama umepewa kipawa ambacho sasa unadaiwa dunia kitu kilichojengwa nacho, hata kama inachukua miaka kugundua ni nini.",
       "Kinachokutofautisha na wafanyakazi wengine wa bidii si juhudi, ni wigo — mara chache unapanda ngazi tu kwa kupanda; unajenga kuelekea kitu kinachokusalia. Hisia hiyo hiyo ya wajibu inaweza kugeuka kuwa hofu kali ya kutoshinda, na kujifunza kuchoma hofu hiyo kama mafuta badala ya kuganda chini yake ndiyo sehemu kubwa ya kazi.",
@@ -201,7 +201,7 @@ window.I18N.data.sw = {
     strengths: ["Ibada ya kujisahau kwa wengine", "Uwepo wa kupona na kuinua", "Hekima ya kihisia ya nadra", "Anaongoza kwa mfano"],
     challenges: ["Kujitoa muhanga kupita kiasi", "Haulizi msaada mara chache", "Kuchoka kwa kubeba wengine"],
     compatible: [6, 9, 11],
-    figures: ["Meryl Streep", "Mother Teresa", "Fred Rogers", "Florence Nightingale"],
+    figures: ["Wilbur Wright", "Vladimir Lenin", "Meryl Streep"],
     details: [
       "Mwali ni alama ya nadra zaidi kwenye dial nzima — inachukua mfumo usio wa kawaida wa nambari za tarehe ya kuzaliwa kufikia hapa, na wanaofika hupewa jina la Walimu Wakuu: waponya wanaoonyesha wengine njia ya kurudi moyoni mwao wenyewe, hasa kwa mfano.",
       "Kujisahau kunatiririka kupitia karibu kila unachofanya. Unasikia bila kusubiri zamu yako ya kuzungumza, na unatoa aina ya msaada wa kihisia ambao ni ngumu kweli kweli kupata mahali pengine — ndiyo maana watu walio karibu nawe wanajihisi wafupi. Upande mwingine ni kwamba silika hiyo hiyo ya kutoa kwanza inaweza kuacha mahitaji yako mwenyewe bila kushughulikiwa kwa miaka mfululizo.",
