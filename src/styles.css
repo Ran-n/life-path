@@ -1153,25 +1153,32 @@ footer {
 }
 
 .people-page-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
   width: 32px;
   height: 32px;
+  padding: 0;
   border-radius: 50%;
   border: 1px solid var(--line);
   background: transparent;
-  color: var(--parchment);
-  font-family: var(--font-mono);
-  font-size: 1rem;
+  color: var(--muted);
   cursor: pointer;
-  transition: border-color 0.2s ease, color 0.2s ease;
+  transition: border-color 0.2s ease, color 0.2s ease, background 0.2s ease;
+}
+
+.people-page-btn svg {
+  display: block;
 }
 
 .people-page-btn:hover:not(:disabled) {
   border-color: var(--brass);
+  background: var(--brass-soft);
   color: var(--brass-bright);
 }
 
 .people-page-btn:disabled {
-  opacity: 0.35;
+  opacity: 0.3;
   cursor: default;
 }
 

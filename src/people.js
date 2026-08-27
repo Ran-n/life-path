@@ -146,10 +146,18 @@ function buildPeopleSection(figures) {
     pager.innerHTML = '';
     if (totalPages <= 1) return;
 
+    const chevron = direction => `
+      <svg viewBox="0 0 24 24" width="16" height="16" fill="none" aria-hidden="true">
+        <path d="${direction === 'prev' ? 'M15 6l-6 6 6 6' : 'M9 6l6 6-6 6'}"
+          stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    `;
+
     const prevBtn = document.createElement('button');
     prevBtn.type = 'button';
     prevBtn.className = 'people-page-btn';
-    prevBtn.textContent = '‹';
+    prevBtn.innerHTML = chevron('prev');
+    prevBtn.setAttribute('aria-label', 'Previous page');
     prevBtn.disabled = page === 0;
     prevBtn.addEventListener('click', () => { page -= 1; renderPage(); });
 
@@ -160,7 +168,8 @@ function buildPeopleSection(figures) {
     const nextBtn = document.createElement('button');
     nextBtn.type = 'button';
     nextBtn.className = 'people-page-btn';
-    nextBtn.textContent = '›';
+    nextBtn.innerHTML = chevron('next');
+    nextBtn.setAttribute('aria-label', 'Next page');
     nextBtn.disabled = page === totalPages - 1;
     nextBtn.addEventListener('click', () => { page += 1; renderPage(); });
 
