@@ -47,7 +47,7 @@ window.I18N.data.ta = {
     strengths: ["தன்னிச்சையாகத் தொடங்குவர்", "மூல சிந்தனை", "அழுத்தத்தில் உறுதியான முடிவுகள்", "இயல்பான அதிகாரம்"],
     challenges: ["மற்றவர்களின் வேகத்தில் பொறுமையின்மை", "பிடிவாதமாக மாறும் வாய்ப்பு", "பொறுப்புகளை ஒப்படைக்க சிரமம்"],
     compatible: [3, 5, 7],
-    figures: ["Elizabeth I", "Napoleon Bonaparte", "Susan B. Anthony", "Nikola Tesla", "Walt Disney", "Martin Luther King Jr.", "Maya Angelou", "Steve Jobs"],
+    figures: ["Elizabeth I", "William Shakespeare", "Isaac Newton", "George Washington", "Napoleon Bonaparte", "Ada Lovelace", "Emily Brontë", "Karl Marx", "Herman Melville", "Walt Whitman", "Florence Nightingale", "Susan B. Anthony", "Leo Tolstoy", "Alfred Nobel", "Nikola Tesla", "Rabindranath Tagore", "Charlie Chaplin", "Ernest Hemingway", "Walt Disney", "Grace Hopper", "Maya Angelou", "Martin Luther King Jr.", "Wangari Maathai", "Jim Morrison", "Bruce Springsteen", "Steve Jobs", "Eminem", "LeBron James", "Lady Gaga"],
     details: [
       "தீப்பொறி அனுமதிக்காக காத்திருப்பதில்லை. பெரும்பாலும் முதலில் கை உயர்த்துவது நீங்களாக இருப்பீர்கள், முதலில் வரைவை அனுப்புவதும், அறிமுகமில்லாத அறைக்கு முதலில் நடப்பதும் நீங்களே — நீங்கள் பயமற்றவர் என்பதால் அல்ல, நகர்வது என்னவென்று தெரியாமல் நிற்பதை விட எப்போதும் சிறந்தது என்று உணர்வதால்.",
       "குழுக்களும் உறவுகளும் உங்கள் வேகத்தை வேறொருவரின் வேகத்திற்கு ஏற்றவாறு மாற்றும்படி கேட்கின்றன — அதுதான் இந்த பாதையில் மிகவும் உரசும் பகுதி. ஒரு முடிவை பேரம் பேசுவதைக் காட்டிலும் முழுமையாக உங்களிடம் வைத்திருக்க விரும்புவீர்கள் — இது விரைவாக நிறைய இடம் வெல்கிறது, ஆனால் சுற்றியிருப்பவர்களை சக-வழிகாட்டிகளாக இல்லாமல் பயணிகளாக உணரச் செய்யலாம்.",
@@ -61,7 +61,7 @@ window.I18N.data.ta = {
     strengths: ["அறையின் சூழலை உடனே புரிந்துகொள்வர்", "பொறுமையான மத்தியஸ்தர்", "ஆழமான விசுவாசம்", "விவரங்களில் கவனம்"],
     challenges: ["மோதலை தவிர்க்கும் போக்கு", "தங்களுக்கு இழப்பில் அதிகமாக கொடுப்பர்", "தனியே இருக்கும்போது முடிவின்மை"],
     compatible: [4, 6, 8],
-    figures: ["Claude Monet", "Amelia Earhart", "Ella Fitzgerald", "Joe Biden", "Madonna", "Barack Obama", "Kobe Bryant", "Jennifer Lopez"],
+    figures: ["Elizabeth Cady Stanton", "Claude Monet", "Amelia Earhart", "Ella Fitzgerald", "Joe Biden", "Madonna", "Tony Robbins", "Barack Obama", "Jennifer Aniston", "Jennifer Lopez", "Kobe Bryant"],
     details: [
       "பாலம் இரு கரைகளையும் இணைக்க அமைந்திருக்கிறது, நீங்களும் அப்படித்தான் வாழ்கிறீர்கள் — வேலையோ நட்போ என்று கிட்டதட்ட ஒவ்வொரு தேர்வையும் அது மக்களை நெருக்கமாக்குகிறதா அல்லது விலக்குகிறதா என்று அளவிடுகிறீர்கள். நேர்த்தியாக இயங்கும் உறவு உங்களுக்கு வெற்றியில் முடிவடைவதை விட மிகவும் அதிகமாக முக்கியம்.",
       "தேய்மானம் அமைதியாக நடக்கிறது. பதட்டத்தை தூண்டிவிடுவோமோ என்று ஒரு புகாரை விழுங்கிவிடுவீர்கள், அல்லது தகுதியான ஒரு கோரிக்கையை கேட்காமல் விட்டுவிடுவீர்கள், ஏனென்றால் கேட்பது சண்டை வருவது போல தோன்றுகிறது. ஆண்டுகளாக இந்த பழக்கம் யாருடைய தேவைகள் நிறைவேற்றப்படுகின்றன என்ற பட்டியலில் உங்கள் பெயர் கடைசியாக இருக்கும் என்பதை அர்த்தப்படுத்தலாம் — உங்கள் சொந்த பட்டியலிலும் உட்பட.",
@@ -75,7 +75,7 @@ window.I18N.data.ta = {
     strengths: ["கவர்ச்சிகரமான தொடர்பாளர்", "விரைவான நகைச்சுவை", "நம்பிக்கையான பார்வை", "கலை உள்ளுணர்வு"],
     challenges: ["பல திட்டங்களில் கவனம் சிதறுகிறது", "கடினமான உணர்ச்சிகளை நகைச்சுவையால் தவிர்ப்பர்", "மனநிலை மாற்றங்களுக்கு ஆளாவர்"],
     compatible: [1, 5, 9],
-    figures: ["Jane Austen", "Charles Dickens", "Queen Victoria", "Franz Kafka", "Frida Kahlo", "Audrey Hepburn", "David Bowie", "Jackie Chan"],
+    figures: ["Andrew Jackson", "John Quincy Adams", "Jane Austen", "Charles Dickens", "Queen Victoria", "Anne Sullivan", "W.E.B. Du Bois", "Franz Kafka", "Frida Kahlo", "Indira Gandhi", "Shirley Chisholm", "Fidel Castro", "Thich Nhat Hanh", "Anne Frank", "Audrey Hepburn", "Wilma Mankiller", "David Bowie", "Hillary Clinton", "Jackie Chan", "John Travolta", "Chris Rock", "Vin Diesel", "Snoop Dogg", "Katy Perry"],
     details: [
       "இசை நாயகி கிட்டதட்ட எதையும் மூலப்பொருளாக மாற்றுகிறாள் — ஒரு கெட்ட நாள் நல்ல கதையாகிறது, ஒரு தற்செயல் எண்ணம் எழுதத்தக்க வரியாகிறது. வார்த்தைகள் உங்களுக்கு எளிதாக வருகின்றன, அதனால்தான் இந்த பாதையில் இருக்கும் பலர் முன்கூட்டி திட்டமிடாமலேயே மேடையில், கேமராவுக்கு முன்னால், அல்லது ஒரு கட்டுரையின் பெயரின் பின்னால் தங்களை கண்டுபிடிக்கிறார்கள்.",
       "மக்களை ஈர்ப்பது எளிதான பகுதி; அவர்களை அருகில் வைத்திருப்பது கடினமான பகுதி. ஒரு உரையாடலை வேடிக்கையாகவும் நகர்வாகவும் வைத்திருக்க விரும்புவீர்கள் பாரமான எதிலும் உட்கார்ந்திருப்பதை விட, நீண்ட அர்ப்பணிப்பு இன்னும் முயற்சிக்கத் தக்க வேறு ஒவ்வொரு சாத்தியத்தையும் வேலியிட்டுப் போடுவதைப் போல் தோன்றத் தொடங்கலாம்.",
@@ -89,7 +89,7 @@ window.I18N.data.ta = {
     strengths: ["அசைக்க முடியாத உழைப்பு நெறி", "அழுத்தத்தில் நம்பகமானவர்", "முறையான திட்டமிடல்", "அர்ப்பணிப்புகளில் விசுவாசம்"],
     challenges: ["செயல்முறையில் கடினம்", "திடீர் மாற்றங்களை எதிர்க்கும் போக்கு", "அதிக வேலையால் சோர்வு"],
     compatible: [2, 6, 8],
-    figures: ["Leonardo da Vinci", "Sitting Bull", "Marie Curie", "Sigmund Freud", "Harvey Milk", "Clint Eastwood", "Oprah Winfrey", "Bill Gates"],
+    figures: ["Leonardo da Vinci", "Sarah Josepha Hale", "Sitting Bull", "Sigmund Freud", "Marie Curie", "Guglielmo Marconi", "Frances Perkins", "Che Guevara", "Clint Eastwood", "Harvey Milk", "Oprah Winfrey", "Bill Gates", "Demi Moore", "Kim Kardashian"],
     details: [
       "அடித்தளம் அறிவிக்காமல் பாரத்தைத் தாங்குகிறது. நீங்கள் அரிதாகவே அறையில் மிகவும் சத்தமான குரலாக இருப்பீர்கள், ஆனால் மற்றவர்கள் அனைவரும் அமைதியாக சாய்ந்திருக்கும் ஒன்றாக இருப்பீர்கள் — ஏனென்றால் நீங்கள் ஒரு தடையை நாடகமாக இல்லாமல் முறையாக கையாண்டு பிறகு தொடர்கிறீர்கள்.",
       "ஆண்டுகளாக உருவான முறையில் நம்பிக்கை அதுவே உச்சவரம்பும் இருக்கும் இடம். ஒரு விஷயம் எப்படி செய்யப்படவேண்டும் என்று நீங்கள் ஒருமுறை முடிவுசெய்துவிட்டால், சிறந்த ஒரு வழி கதவைத் தாண்டுவது கடினமாகிவிடலாம் — உங்களை நம்பகமானவராக செய்யும் ஒழுக்கமே உங்களை புதுப்பிப்பது கடினமாக்கலாம்.",
@@ -103,7 +103,7 @@ window.I18N.data.ta = {
     strengths: ["உடனடியாக தகவமைப்புகொள்வர்", "கவர்ச்சிகரமான ஆர்வம்", "மாற்றத்தில் அச்சமற்றவர்", "பரந்த திறன் வரம்பு"],
     challenges: ["அர்ப்பணிப்பு கட்டுப்பாடாக தோன்றுகிறது", "அமைதியற்றவர், எளிதில் சலிப்படைவர்", "தாற்காலிக முடிவுகள்"],
     compatible: [1, 3, 7],
-    figures: ["Thomas Jefferson", "Vincent van Gogh", "Helen Keller", "Franklin D. Roosevelt", "Louis Armstrong", "Malcolm X", "Steven Spielberg", "Beyoncé"],
+    figures: ["Benjamin Franklin", "Thomas Jefferson", "Simón Bolívar", "Abraham Lincoln", "Charles Darwin", "Frédéric Chopin", "Søren Kierkegaard", "James Clerk Maxwell", "Vincent van Gogh", "Helen Keller", "Franklin D. Roosevelt", "Georgia O'Keeffe", "Clark Gable", "Louis Armstrong", "Malcolm X", "Steven Spielberg", "Denzel Washington", "J.K. Rowling", "Jay-Z", "Angelina Jolie", "Beyoncé", "Mark Zuckerberg", "Bruno Mars"],
     details: [
       "காற்று ஒரே திசையில் நீண்டகாலம் தங்குவதில்லை. முதலில் திட்டமிடாமல் செய்வதன் மூலம் கற்றுக்கொள்கிறீர்கள், ஒரு விஷயம் உங்களுக்கு புதிதாக எதுவும் கற்பிப்பதை நிறுத்திவிட்ட நிமிடத்திலேயே, உங்களில் ஒரு பகுதி ஏற்கனவே அடுத்த தொடரத்தக்கது என்னவென்று தேடத் தொடங்கிவிடுகிறது.",
       "அதே அமைதியின்மை புதிய மக்களை சந்திப்பதை எளிதாகவும் நெருக்கமாக வைத்திருப்பதை கடினமாகவும் செய்கிறது. நட்பு அல்லது காதலில் ஆரம்பகட்டத்தில் நீங்கள் தாராளமாகவும் உற்சாகமாகவும் இருப்பீர்கள், ஆனால் முன்னேறும் இழுப்பு சரியாக விஷயங்கள் ஆழமாக போகும் தருணத்தில் வரும் — அந்த புள்ளிக்கு அப்பால் தங்குவது உங்களுக்கு உண்மையான, நேர்மையான முயற்சியை தேவைப்படுத்துகிறது.",
@@ -117,7 +117,7 @@ window.I18N.data.ta = {
     strengths: ["இயல்பான பரிபாலகர்", "வலுவான நீதி உணர்வு", "சமூகம் கட்டுவர்", "நம்பகமான தூண்"],
     challenges: ["அதிகப்படியான பொறுப்பை ஏற்கிறார்", "'அவர்களுக்காக' கட்டுப்படுத்தும் போக்கு", "சொந்த தேவைகளை புறக்கணிக்கிறார்"],
     compatible: [2, 4, 9],
-    figures: ["James Madison", "Eleanor Roosevelt", "Albert Einstein", "Thomas Edison", "Agatha Christie", "Duke Ellington", "John Lennon", "Stevie Wonder"],
+    figures: ["Joan of Arc", "Galileo Galilei", "James Madison", "Elizabeth Fry", "Lucretia Mott", "Thomas Edison", "Albert Einstein", "Eleanor Roosevelt", "D. H. Lawrence", "Agatha Christie", "Charles de Gaulle", "Dwight D. Eisenhower", "Ho Chi Minh", "Duke Ellington", "Alan Turing", "Bayard Rustin", "Warren Buffett", "Jane Goodall", "Barbara Jordan", "John Lennon", "Neil Young", "Stevie Wonder"],
     details: [
       "அடுப்பு அங்கிருப்பதால் மட்டுமே அறையை அரவணைக்கிறது. உங்கள் முன்னால் யார் இருந்தாலும் — அந்நியர், நெருங்கிய நண்பர், பொதுவாக ஒன்றும் பொதுவில்லாத ஒருவர் — நீங்கள் அவர்களுக்கு ஏறக்குறைய ஒரே மாதிரி நடத்துகிறீர்கள்: பொறுமை, மரியாதை, உண்மையான உதவியின் சலுகை. அதனால்தான் ஆலோசனை, கல்வி, வழிகாட்டல் ஆகியவை அடிக்கடி இந்த பாதையில் உள்ளவர்களைத் தாமாகவே தேடி வருகின்றன.",
       "இந்த உள்ளுணர்வு உங்கள் சொந்த வட்டத்தைக் கடந்தும் பரவுகிறது. ஒரு காரணத்திற்காக நிற்பது, கவனிக்கப்படாமல் இருப்பவரை ஆதரிப்பது, அல்லது ஒருவருக்கு உதவி தேவை என்று கவனிப்பது — இது உங்களுக்கு தாராள்யமாக தோன்றவில்லை, தெளிவான விஷயம் அது.",
@@ -131,7 +131,7 @@ window.I18N.data.ta = {
     strengths: ["கூர்மையான பகுப்பாய்வு மனம்", "தனிமையில் வசதியானவர்", "ஆழமான, கவனமான படிப்பு", "உள்ளுணர்வை நம்புவர்"],
     challenges: ["மற்றவர்களிடமிருந்து விலகுகிறார்", "முடிவுகளை அதிகமாக சிந்திக்கிறார்", "உணர்ச்சிகளை நெருக்கமாக காக்கிறார்"],
     compatible: [1, 5, 11],
-    figures: ["Voltaire", "Louis Pasteur", "Winston Churchill", "John F. Kennedy", "Marilyn Monroe", "Stephen Hawking", "Princess Diana", "Elon Musk"],
+    figures: ["Voltaire", "Frederick Douglass", "Louis Pasteur", "Emily Dickinson", "Pyotr Tchaikovsky", "Marcel Proust", "Winston Churchill", "Golda Meir", "Barbara McClintock", "Josephine Baker", "Katharine Hepburn", "Fannie Lou Hamer", "John F. Kennedy", "Marilyn Monroe", "Fred Rogers", "Toni Morrison", "Ruth Bader Ginsburg", "Bruce Lee", "Muhammad Ali", "Stephen Hawking", "Freddie Mercury", "Antonio Banderas", "Princess Diana", "Julia Roberts", "Elon Musk", "Leonardo DiCaprio", "Novak Djokovic", "Taylor Swift"],
     details: [
       "விளக்கு பார்ப்பதற்காக, கூட்டத்திற்காக அல்ல — நீங்கள் ஒரு கேள்வியை தனியாக உள்ளுக்கள் திருப்பி திருப்பி பார்க்கும் நேரத்தை வெளியே சத்தமாக பேசி தீர்ப்பதை விட அதிகமாக செலவிடுவீர்கள். இந்த பழக்கத்தை வெறும் உள்ளடங்கியதல்லாமல் பயனுள்ளதாக்குவது கடினமான பகுப்பாய்வை சரியாக வரும் ஒரு உள்ளுணர்வுடன் இணைப்பது — எனவே நீங்கள் கிடைக்கும் முதல் விளக்கத்தில் ஒருபோதும் நிறுத்திக்கொள்வதில்லை.",
       "உங்கள் விதிமுறைகளில் ஒரு பாடத்தில் ஆழமாக போக விரும்புவீர்கள், ஆனால் புதிய சான்றுகள் தோன்றும்போது வளைக்க முடியாத ஒரு நடைமுறை நூல் உங்களை விரைவில் இழந்துவிடும் — அலுவலக கொள்கையைப் போலவே ஒழுங்கமைக்கப்பட்ட மதத்திலும். தனிமையான நேரம் உங்களுக்கு குறைபாடு அல்ல; உங்கள் சிந்தனை உண்மையில் தெளிவாகும் ஒரே நிலை அது.",
@@ -145,7 +145,7 @@ window.I18N.data.ta = {
     strengths: ["மூலோபாய லட்சியம்", "வளங்களில் சரியான தீர்ப்பு", "இயல்பான நிர்வாக ஆளுமை", "தோல்விகளில் விடாமுயற்சி"],
     challenges: ["சுயமரியாதையை முடிவுகளுடன் இணைக்கிறார்", "மக்களை விட வேலைக்கு முன்னுரிமை கொடுக்கலாம்", "அதிகார மோதல்கள்"],
     compatible: [2, 4, 22],
-    figures: ["Michelangelo", "Catherine the Great", "Ludwig van Beethoven", "Alexander Graham Bell", "Pablo Picasso", "Nelson Mandela", "Paul Newman", "Aretha Franklin"],
+    figures: ["Michelangelo", "Rembrandt", "Catherine the Great", "Ludwig van Beethoven", "Elizabeth Blackwell", "Harriet Tubman", "Andrew Carnegie", "Alexander Graham Bell", "Oscar Wilde", "Emmeline Pankhurst", "Rudyard Kipling", "Pablo Picasso", "Dorothy Day", "George Orwell", "Jonas Salk", "Nelson Mandela", "Rosalind Franklin", "James Baldwin", "Paul Newman", "Cesar Chavez", "Neil Armstrong", "Bob Dylan", "Aretha Franklin", "Barbra Streisand", "Martin Scorsese", "Aung San Suu Kyi", "Robin Williams", "Sandra Bullock", "Matt Damon", "Dwayne Johnson"],
     details: [
       "தராசு முயற்சியையும் முடிவையும் எடை போடுகிறது, நீங்களும் உங்கள் சொந்த வாழ்க்கையை அதேவிதமாக மதிப்பிடுகிறீர்கள் — இலக்கு பெரியது இருந்தால், அதை உண்மையிலேயே தாக்குவது அதிகம் அர்த்தம் கொள்கிறது. பணமும் அந்தஸ்தும் உண்மையிலேயே உங்கள் இலக்கு அல்ல, அவை வேலை நடந்தது என்பதை நிரூபிக்கும் ரசீது மட்டுமே.",
       "மரியாதைப்படுத்தாத ஒருவர் சொல்வதை கேட்பது உங்களுக்கு கிட்டதட்ட தாங்க முடியாதது. தலைமை தாங்குவது சுவாசிப்பது போல இயல்பாக வருகிறது, எனவே அதிகாரத்தை எதிர்ப்பது கிட்டதட்ட தானாக நடக்கிறது, அவ்வாறு செல்வது தெளிவாக குறைவான விலை கொடுக்கும்போதும். மெதுவான பாடம் என்னவென்றால் ஒவ்வொரு உறவும் — ஒரு முதலாளியும் உட்பட — கொடுத்தல் வாங்கலில் இயங்குகிறது, உங்கள் படிப்பு சரியாக இருப்பதில் மட்டுமல்ல.",
@@ -159,7 +159,7 @@ window.I18N.data.ta = {
     strengths: ["ஆழமான அனுதாபம்", "பெரிய படத்தின் இலட்சியவாதம்", "நேரம் மற்றும் வளங்களில் தாராளம்", "முதிர்ந்த கண்ணோட்டம்"],
     challenges: ["விடுவிக்க சிரமம்", "தியாகி போக்கு", "மற்றவர்களின் சுயநலத்தால் ஏமாற்றம்"],
     compatible: [3, 6, 33],
-    figures: ["Gustave Flaubert", "Mahatma Gandhi", "Carl Jung", "Virginia Woolf", "Mother Teresa", "Elvis Presley", "Bob Marley", "Malala Yousafzai"],
+    figures: ["Sojourner Truth", "Henry David Thoreau", "Maria Mitchell", "Gustave Flaubert", "Louisa May Alcott", "John Muir", "John D. Rockefeller", "Anton Chekhov", "Mahatma Gandhi", "Albert Schweitzer", "Carl Jung", "Virginia Woolf", "Khalil Gibran", "Zora Neale Hurston", "Marian Anderson", "Mother Teresa", "Jimmy Carter", "Elvis Presley", "Jimi Hendrix", "Bob Marley", "Prince", "Jim Carrey", "Whitney Houston", "Alicia Keys", "Serena Williams", "Ariana Grande", "Malala Yousafzai"],
     details: [
       "அடிவானம் அதை நோக்கி நடப்பதால் கிடைக்கிறது, உங்கள் குறிப்பிட்ட வகையான ஞானமும் அப்படித்தான் — கடன் வாங்கிய தத்துவம் அல்ல, உண்மையிலேயே ஏதோவொன்றை அனுபவித்து மறுபுறம் வந்த பிறகு தங்குவது. மக்கள் சரியாக அந்த காரணத்திற்காக உங்களை நம்புகிறார்கள், நீங்களும் அவர்களை நம்மட்டும் விட்டுவிடுகிறீர்கள், ஏனென்றால் நீங்கள் அறிவது உண்மையிலேயே உதவுகிறது.",
       "உங்களை விட பெரியது என்று ஒன்றை நோக்கி ஒரு இழுப்பு — ஆன்மீகம், மதம், அல்லது வலுவான ஆழ்மன உணர்வு — பெரும்பாலும் இந்த பாதையின் மேற்பரப்பின் கீழ் ஓடுகிறது, பழக்கமாக அல்ல, சமநிலைத் தாங்கியாக. நெருக்கடியின் நடுவில் தர்க்கம் தோல்வியடையும்போது, அது பொதுவாக உங்களை நிலைப்படுத்துவது.",
@@ -173,7 +173,7 @@ window.I18N.data.ta = {
     strengths: ["மேம்பட்ட உள்ளுணர்வு", "இருப்பினால் உத்வேகம் தருவர்", "மற்றவர்கள் தவறவிட்ட வடிவங்களை காண்பர்", "தொலைநோக்கு அனுதாபம்"],
     challenges: ["நரம்பு சக்தி, கவலை போக்கு", "சாத்தியமற்ற உயர் தரநிலைகள்", "மற்றவர்களின் உணர்ச்சிகளை மிகவும் தீவிரமாக உணர்கிறார்"],
     compatible: [2, 7, 22],
-    figures: ["Julius Caesar", "Hans Christian Andersen", "Otto von Bismarck", "Jules Verne", "Booker T. Washington", "Beatrix Potter", "Coco Chanel", "Rosa Parks"],
+    figures: ["Julius Caesar", "Wolfgang Amadeus Mozart", "Hans Christian Andersen", "Otto von Bismarck", "Jules Verne", "Booker T. Washington", "Beatrix Potter", "Mary McLeod Bethune", "Coco Chanel", "Rosa Parks", "Bill Clinton", "Michael Jordan", "Michelle Obama", "David Beckham"],
     details: [
       "கண்ணாடி பொதுவாக கண்ணுக்கு தெரியாதவற்றை பிரதிபலிக்கிறது, உங்கள் உள்ளுணர்வுகளும் அதுவே செய்கின்றன — மக்கள் மற்றும் சூழ்நிலைகளை பற்றிய ஒரு படிப்பு சாதாரண உள்ளுணர்வை கடந்து, மற்றவர்கள் ஆறாம் அறிவு என்று சொல்வதற்கு நெருக்கமாக உள்ளது. இந்த கொடையின் நோக்கம் எப்போதும் அதை வைத்திருப்பது மட்டுமல்ல — அது உங்களைத் தவிர வேறொருவருக்கு பயன்பட வேண்டும்.",
       "ஒரு முதன்மை எண்ணை சுமப்பது வெளியில் தெரிவதை விட கனமான சுமை, 11 இதில் விதிவிலக்கல்ல — சுயசந்தேகமும் கம்பி போல்வான கலக்கமான சக்தியும் இந்த பாதையை நிழலிக்கிறது, நீங்கள் அனுபவிப்பதை நம்புவதை — சந்தேகிப்பதற்கு பதிலாக — உண்மையிலேயே கடினமாக்குகிறது. இங்கே பெரும்பாலான வேலை அந்த நம்பிக்கை, உணர்திறன் அல்ல — அது எப்போதும் கேள்வியிலேயே இல்லை.",
@@ -187,7 +187,7 @@ window.I18N.data.ta = {
     strengths: ["கனவை கட்டமைப்பாக மாற்றுவர்", "மிகப்பெரிய அளவில் செயல்படுவர்", "ஒழுங்கான செயல்படுத்தல்", "நடைமுறை இலட்சியவாதம்"],
     challenges: ["சுயமாக திணிக்கும் கனமான அழுத்தம்", "திறனை பூர்த்தி செய்யாமல் போய்விடுவோமோ என்ற அச்சம்", "நோக்கத்தில் அதிகமாக நீட்டிக்கிறார்"],
     compatible: [4, 8, 11],
-    figures: ["Harriet Beecher Stowe", "Mark Twain", "Rachel Carson", "Anne Sexton", "Dalai Lama", "Paul McCartney", "Will Smith", "Richard Branson"],
+    figures: ["Harriet Beecher Stowe", "Mark Twain", "Ida B. Wells", "Rachel Carson", "Anne Sexton", "Dalai Lama", "Paul McCartney", "Richard Branson", "Will Smith"],
     details: [
       "வரைபடம் கட்டப்படும்போது மட்டுமே மதிப்புடையது, அது உங்களை நீங்களே வைத்திருக்கும் தரம் — ஒரு மங்கலான கனவை உண்மையிலேயே உள்ளே நிற்கக்கூடிய ஒன்றாக மாற்ற மிகவும் திறன் கொண்ட எண். இதில் உண்மையான எடையும் இருக்கிறது: உங்களுக்கு ஒரு கொடை கொடுக்கப்பட்டிருக்கிறது, இப்போது நீங்கள் உலகுக்கு ஏதோவொன்று கட்டவேண்டும் என்ற கடன் இருப்பதாக தோன்றலாம், அது என்னவென்று கண்டுபிடிக்க ஆண்டுகள் ஆனாலும்.",
       "மற்ற கடின உழைப்பாளிகளிடமிருந்து உங்களை வேறுபடுத்துவது முயற்சி அல்ல, நோக்கம் — நீங்கள் அரிதாகவே ஒரு ஏணியை ஏறுவதற்காக ஏறுகிறீர்கள், உங்களை விட நீடிக்கும் ஒன்றை நோக்கி கட்டுகிறீர்கள். அதே கடமை உணர்வு தவறிவிடுவோமோ என்ற கூர்மையான அச்சமாக தயிராகலாம், அந்த அச்சத்தை உறைவதற்கு பதிலாக எரிபொருளாக எரிக்க கற்றுக்கொள்வது இந்த வேலையின் பெரும்பகுதி.",

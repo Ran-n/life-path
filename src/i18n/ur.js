@@ -47,7 +47,7 @@ window.I18N.data.ur = {
     strengths: ["خود آغاز", "اصیل سوچ", "دباؤ میں فیصلہ کن", "فطری اقتدار"],
     challenges: ["دوسروں کی رفتار سے بے صبری", "ضد کی طرف مائل ہو جانا", "ذمے داری سونپنے میں دشواری"],
     compatible: [3, 5, 7],
-    figures: ["Elizabeth I", "Napoleon Bonaparte", "Susan B. Anthony", "Nikola Tesla", "Walt Disney", "Martin Luther King Jr.", "Maya Angelou", "Steve Jobs"],
+    figures: ["Elizabeth I", "William Shakespeare", "Isaac Newton", "George Washington", "Napoleon Bonaparte", "Ada Lovelace", "Emily Brontë", "Karl Marx", "Herman Melville", "Walt Whitman", "Florence Nightingale", "Susan B. Anthony", "Leo Tolstoy", "Alfred Nobel", "Nikola Tesla", "Rabindranath Tagore", "Charlie Chaplin", "Ernest Hemingway", "Walt Disney", "Grace Hopper", "Maya Angelou", "Martin Luther King Jr.", "Wangari Maathai", "Jim Morrison", "Bruce Springsteen", "Steve Jobs", "Eminem", "LeBron James", "Lady Gaga"],
     details: [
       "چنگاری کسی سے اجازت نہیں مانگتی۔ تم وہی ہوتے ہو جو سب سے پہلے ہاتھ اٹھاتا ہے، خام مسودہ پہلے بھیجتا ہے، انجان کمرے میں پہلے داخل ہوتا ہے — اس لیے نہیں کہ تم نڈر ہو، بلکہ اس لیے کہ چلنا یہ ٹھہر کر سوچنے سے بہتر ہے کہ ڈر لگ رہا ہے یا نہیں۔",
       "ٹیمیں اور رشتے چاہتے ہیں کہ تم اپنی رفتار دوسروں کے ساتھ ہم آہنگ کرو، اور یہی اس راستے پر سب سے زیادہ چبھتا ہے۔ تم کسی فیصلے کو مکمل طور پر اپنے ہاتھ میں رکھنا پسند کرتے ہو بجائے اس کے کہ اس پر بات چیت کی جائے — جو تمہیں تیزی سے بہت کچھ دلاتا ہے مگر اردگرد کے لوگوں کو ہم سفر کے بجائے مسافر جیسا محسوس کرا سکتا ہے۔",
@@ -61,7 +61,7 @@ window.I18N.data.ur = {
     strengths: ["فوری ماحول شناس", "صبوری والا ثالث", "گہرا وفادار", "تفصیل کا شعور"],
     challenges: ["تنازعے سے گریزاں", "اپنی قیمت پر دوسروں کو زیادہ دیتا ہے", "اکیلے فیصلے میں متذبذب"],
     compatible: [4, 6, 8],
-    figures: ["Claude Monet", "Amelia Earhart", "Ella Fitzgerald", "Joe Biden", "Madonna", "Barack Obama", "Kobe Bryant", "Jennifer Lopez"],
+    figures: ["Elizabeth Cady Stanton", "Claude Monet", "Amelia Earhart", "Ella Fitzgerald", "Joe Biden", "Madonna", "Tony Robbins", "Barack Obama", "Jennifer Aniston", "Jennifer Lopez", "Kobe Bryant"],
     details: [
       "پُل دو کناروں کو جوڑنے کے لیے ہوتا ہے، اور تم کچھ اسی طرح جیتے ہو — تقریباً ہر انتخاب، نوکری سے لے کر دوستی تک، اس پیمانے پر پرکھتے ہو کہ یہ لوگوں کو قریب لاتا ہے یا دور کرتا ہے۔ ایک رشتہ جو آسانی سے چلتا ہو تمہارے لیے اس سے زیادہ اہم ہے جو جیتتا ہو۔",
       "گھاٹا خاموشی سے لگتا ہے۔ تنازعے کے خطرے سے بچنے کے لیے شکایت نگل جاتے ہو، یا کوئی جائز مطالبہ ان کہا چھوڑ دیتے ہو کیونکہ اس پر اصرار کسی سے الجھنے جیسا لگتا ہے۔ برسوں میں اس عادت کا مطلب یہ ہو سکتا ہے کہ تم آخری ہو جن کی ضروریات پوری ہوتی ہیں — یہاں تک کہ اپنی خود کی فہرست میں بھی۔",
@@ -75,7 +75,7 @@ window.I18N.data.ur = {
     strengths: ["مقناطیسی ابلاغ کار", "تیز طرار ذہنیت", "پُرامید نظریہ", "فنی جبلت"],
     challenges: ["کئی منصوبوں میں توجہ بکھرتی ہے", "مزاح سے بھاری جذبوں سے بچتا ہے", "مزاج کی تبدیلیوں کا رجحان"],
     compatible: [1, 5, 9],
-    figures: ["Jane Austen", "Charles Dickens", "Queen Victoria", "Franz Kafka", "Frida Kahlo", "Audrey Hepburn", "David Bowie", "Jackie Chan"],
+    figures: ["Andrew Jackson", "John Quincy Adams", "Jane Austen", "Charles Dickens", "Queen Victoria", "Anne Sullivan", "W.E.B. Du Bois", "Franz Kafka", "Frida Kahlo", "Indira Gandhi", "Shirley Chisholm", "Fidel Castro", "Thich Nhat Hanh", "Anne Frank", "Audrey Hepburn", "Wilma Mankiller", "David Bowie", "Hillary Clinton", "Jackie Chan", "John Travolta", "Chris Rock", "Vin Diesel", "Snoop Dogg", "Katy Perry"],
     details: [
       "الہام کسی بھی چیز کو مواد بنا دیتا ہے — برا دن ایک اچھی کہانی بن جاتا ہے، ذہن میں آنے والا خیال ایک قابلِ لکھنے سطر۔ الفاظ تم پر آسانی سے آتے ہیں، اسی لیے اس راستے پر بہت سے لوگ بغیر کسی منصوبے کے اسٹیج پر، کیمرے کے سامنے یا قلم کے پیچھے پہنچ جاتے ہیں۔",
       "لوگوں کو اپنی طرف کھینچنا آسان حصہ ہے؛ انہیں قریب رکھنا مشکل۔ تم گفتگو کو ہلکی اور رواں رکھنا پسند کرتے ہو بجائے کسی بھاری چیز کے اندر بیٹھنے کے، اور طویل وابستگی کبھی کبھی ایسی لگنے لگتی ہے جیسے باقی تمام امکانات بند ہو رہے ہوں جو ابھی آزمانے کے قابل ہیں۔",
@@ -89,7 +89,7 @@ window.I18N.data.ur = {
     strengths: ["انتھک محنتی", "دباؤ میں قابلِ اعتماد", "منظم منصوبہ ساز", "عہد کا پابند"],
     challenges: ["طریقہ کار میں اکڑ", "اچانک تبدیلی کے خلاف مزاحم", "تھکن تک زیادہ کام کرنے کا رجحان"],
     compatible: [2, 6, 8],
-    figures: ["Leonardo da Vinci", "Sitting Bull", "Marie Curie", "Sigmund Freud", "Harvey Milk", "Clint Eastwood", "Oprah Winfrey", "Bill Gates"],
+    figures: ["Leonardo da Vinci", "Sarah Josepha Hale", "Sitting Bull", "Sigmund Freud", "Marie Curie", "Guglielmo Marconi", "Frances Perkins", "Che Guevara", "Clint Eastwood", "Harvey Milk", "Oprah Winfrey", "Bill Gates", "Demi Moore", "Kim Kardashian"],
     details: [
       "بنیاد بوجھ اٹھاتی ہے اعلان کیے بغیر۔ تم شاید کمرے میں سب سے اونچی آواز نہ ہو، مگر اکثر وہی ہوتے ہو جس پر باقی سب خاموشی سے انحصار کرتے ہیں، کیونکہ تم کسی ناکامی کو ڈرامے کے بجائے منظم انداز سے سنبھالتے ہو اور پھر آگے بڑھتے رہتے ہو۔",
       "طریقے پر یہ بھروسہ، جو برسوں میں جمع ہوا ہے، وہیں چھت بھی ہے۔ جب ایک بار تم یہ طے کر لو کہ کوئی کام کس طرح ہونا چاہیے، تو ایک بہتر طریقے کا داخل ہونا مشکل ہو جاتا ہے — وہی ضبط جو تمہیں قابلِ اعتماد بناتا ہے وہی تمہیں بدلنا مشکل بھی کر دیتا ہے۔",
@@ -103,7 +103,7 @@ window.I18N.data.ur = {
     strengths: ["لمحے میں ڈھل جاتا ہے", "مقناطیسی تجسس", "تبدیلی سے بے خوف", "ہنر مندیوں کی وسیع رینج"],
     challenges: ["وابستگی قید جیسی لگتی ہے", "بے چین، آسانی سے اکتا جاتا ہے", "جذباتی فیصلے"],
     compatible: [1, 3, 7],
-    figures: ["Thomas Jefferson", "Vincent van Gogh", "Helen Keller", "Franklin D. Roosevelt", "Louis Armstrong", "Malcolm X", "Steven Spielberg", "Beyoncé"],
+    figures: ["Benjamin Franklin", "Thomas Jefferson", "Simón Bolívar", "Abraham Lincoln", "Charles Darwin", "Frédéric Chopin", "Søren Kierkegaard", "James Clerk Maxwell", "Vincent van Gogh", "Helen Keller", "Franklin D. Roosevelt", "Georgia O'Keeffe", "Clark Gable", "Louis Armstrong", "Malcolm X", "Steven Spielberg", "Denzel Washington", "J.K. Rowling", "Jay-Z", "Angelina Jolie", "Beyoncé", "Mark Zuckerberg", "Bruno Mars"],
     details: [
       "ہوا زیادہ دیر ایک سمت میں نہیں رہتی۔ تم پہلے منصوبہ بنانے کے بجائے کرتے ہوئے سیکھتے ہو، اور جونہی کوئی چیز تمہیں کچھ نیا سکھانا بند کرے، تمہارا کوئی حصہ پہلے سے اگلی قابلِ تعاقب چیز تلاش کر رہا ہوتا ہے۔",
       "یہی بے چینی نئے لوگوں سے ملنا آسان اور انہیں قریب رکھنا مشکل بناتی ہے۔ کسی دوستی یا رومانس کے ابتدائی دور میں تم فیاض اور دلچسپ ہوتے ہو، مگر آگے بڑھنے کی کشش ٹھیک اس وقت آتی ہے جب چیزیں گہری ہونے والی ہوتی ہیں — اور اس نقطے سے آگے ٹھہرنا تمہارے لیے حقیقی اور شعوری کوشش مانگتا ہے۔",
@@ -117,7 +117,7 @@ window.I18N.data.ur = {
     strengths: ["فطری دیکھ بھال کرنے والا", "انصاف کا مضبوط احساس", "برادری بناتا ہے", "قابلِ اعتماد لنگر"],
     challenges: ["ضرورت سے زیادہ ذمے داری اٹھا لیتا ہے", "'ان کی بھلائی کے لیے' قابو کرنے کا رجحان", "اپنی ضروریات نظرانداز کرتا ہے"],
     compatible: [2, 4, 9],
-    figures: ["James Madison", "Eleanor Roosevelt", "Albert Einstein", "Thomas Edison", "Agatha Christie", "Duke Ellington", "John Lennon", "Stevie Wonder"],
+    figures: ["Joan of Arc", "Galileo Galilei", "James Madison", "Elizabeth Fry", "Lucretia Mott", "Thomas Edison", "Albert Einstein", "Eleanor Roosevelt", "D. H. Lawrence", "Agatha Christie", "Charles de Gaulle", "Dwight D. Eisenhower", "Ho Chi Minh", "Duke Ellington", "Alan Turing", "Bayard Rustin", "Warren Buffett", "Jane Goodall", "Barbara Jordan", "John Lennon", "Neil Young", "Stevie Wonder"],
     details: [
       "چولہا کمرے میں موجود ہو کر ہی گرماہٹ دیتا ہے۔ تمہارے سامنے جو بھی ہو — اجنبی، گہرا دوست، یا وہ جس سے تمہارا ظاہراً کچھ مشترک نہ ہو — اسے ایک جیسا برتاؤ ملتا ہے: صبر، احترام اور مدد کی حقیقی پیشکش۔ اسی لیے مشاورت، تعلیم اور رہنمائی اکثر اس راستے کے لوگوں کو خود ڈھونڈ لیتے ہیں۔",
       "یہ جبلت تمہارے اپنے حلقے سے آگے جاتی ہے۔ کسی کام کے لیے کھڑے ہونا، کسی نظرانداز کیے جانے والے کی مدد کرنا، یا بس وہ بننا جو محسوس کرے کہ کسی کو مدد چاہیے — یہ تمہیں سخاوت سے کم اور بدیہی کام سے زیادہ لگتا ہے۔",
@@ -131,7 +131,7 @@ window.I18N.data.ur = {
     strengths: ["تیز تجزیاتی ذہن", "تنہائی میں آرام دہ", "گہرا، مرکوز مطالعہ", "وجدان پر بھروسہ"],
     challenges: ["دوسروں سے کنارہ کش", "فیصلوں پر حد سے زیادہ سوچ", "جذبات سختی سے چھپاتا ہے"],
     compatible: [1, 5, 11],
-    figures: ["Voltaire", "Louis Pasteur", "Winston Churchill", "John F. Kennedy", "Marilyn Monroe", "Stephen Hawking", "Princess Diana", "Elon Musk"],
+    figures: ["Voltaire", "Frederick Douglass", "Louis Pasteur", "Emily Dickinson", "Pyotr Tchaikovsky", "Marcel Proust", "Winston Churchill", "Golda Meir", "Barbara McClintock", "Josephine Baker", "Katharine Hepburn", "Fannie Lou Hamer", "John F. Kennedy", "Marilyn Monroe", "Fred Rogers", "Toni Morrison", "Ruth Bader Ginsburg", "Bruce Lee", "Muhammad Ali", "Stephen Hawking", "Freddie Mercury", "Antonio Banderas", "Princess Diana", "Julia Roberts", "Elon Musk", "Leonardo DiCaprio", "Novak Djokovic", "Taylor Swift"],
     details: [
       "لالٹین دیکھنے کے لیے ہے، بھیڑ کے لیے نہیں — تم کوئی سوال اکیلے ذہن میں الٹاتے پلٹاتے ہو بجائے اسے اونچی آواز میں زیرِ بحث لانے کے۔ جو چیز اس عادت کو صرف انزوا پسندی سے زیادہ مفید بناتی ہے وہ یہ ہے کہ تم گہرے تجزیے کو ایک ایسے وجدان سے جوڑتے ہو جو اکثر درست نکلتا ہے، اس لیے پہلی ملنے والی تشریح پر شاذ ہی مطمئن ہوتے ہو۔",
       "کسی موضوع میں اپنی شرائط پر خوشی سے ڈوب جاتے ہو، مگر وہ اصول جو نئی شہادت سامنے آنے پر بھی نہ موڑے تمہیں جلد کھو دیتا ہے — چاہے وہ منظم مذہب ہو یا دفتری پالیسی۔ تنہا وقت تمہارے لیے کوئی کمی نہیں؛ یہ وہ واحد حالت ہے جس میں تمہاری سوچ واقعی صاف ہوتی ہے۔",
@@ -145,7 +145,7 @@ window.I18N.data.ur = {
     strengths: ["حکمتِ عملی پر مبنی جاہ طلبی", "وسائل پر سلیم فیصلہ", "فطری ایگزیکٹو موجودگی", "ناکامیوں میں لچک دار"],
     challenges: ["اپنی قدر کو نتائج سے جوڑتا ہے", "لوگوں پر کام کو ترجیح دے سکتا ہے", "اقتدار کی کشمکش"],
     compatible: [2, 4, 22],
-    figures: ["Michelangelo", "Catherine the Great", "Ludwig van Beethoven", "Alexander Graham Bell", "Pablo Picasso", "Nelson Mandela", "Paul Newman", "Aretha Franklin"],
+    figures: ["Michelangelo", "Rembrandt", "Catherine the Great", "Ludwig van Beethoven", "Elizabeth Blackwell", "Harriet Tubman", "Andrew Carnegie", "Alexander Graham Bell", "Oscar Wilde", "Emmeline Pankhurst", "Rudyard Kipling", "Pablo Picasso", "Dorothy Day", "George Orwell", "Jonas Salk", "Nelson Mandela", "Rosalind Franklin", "James Baldwin", "Paul Newman", "Cesar Chavez", "Neil Armstrong", "Bob Dylan", "Aretha Franklin", "Barbra Streisand", "Martin Scorsese", "Aung San Suu Kyi", "Robin Williams", "Sandra Bullock", "Matt Damon", "Dwayne Johnson"],
     details: [
       "ترازو محنت کو نتیجے سے تولتا ہے، اور تم اپنی زندگی کو اسی طرح جانچتے ہو — ہدف جتنا بڑا، اسے چھونا اتنا زیادہ معنی خیز۔ پیسہ اور مرتبہ اصل مقصد نہیں بلکہ وہ رسید ہیں جو ثابت کرتی ہیں کہ کام ہوا۔",
       "کسی ایسے شخص سے احکامات ماننا جسے تم قابلِ احترام نہ سمجھو تقریباً ناقابلِ برداشت ہے۔ تم اتنی فطری روانی سے قیادت کرتے ہو جتنی سانس لیتے ہو، تو اقتدار کو چیلنج کرنا تقریباً خودبخود ہوتا ہے — یہاں تک کہ جب ماننا واضح طور پر کم قیمت ہو۔ سست درس یہ ہے کہ ہر رشتہ، باس کا بھی، دینے لینے پر چلتا ہے نہ صرف تمہارے موقف کے درست ہونے پر۔",
@@ -159,7 +159,7 @@ window.I18N.data.ur = {
     strengths: ["گہری ہمدردی", "وسیع النظر آدرشوادیت", "وقت اور وسائل کا سخاوت مند", "حکیمانہ نظریہ"],
     challenges: ["چھوڑنا مشکل ہوتا ہے", "شہادت کا رجحان", "دوسروں کی خودغرضی سے مایوسی"],
     compatible: [3, 6, 33],
-    figures: ["Gustave Flaubert", "Mahatma Gandhi", "Carl Jung", "Virginia Woolf", "Mother Teresa", "Elvis Presley", "Bob Marley", "Malala Yousafzai"],
+    figures: ["Sojourner Truth", "Henry David Thoreau", "Maria Mitchell", "Gustave Flaubert", "Louisa May Alcott", "John Muir", "John D. Rockefeller", "Anton Chekhov", "Mahatma Gandhi", "Albert Schweitzer", "Carl Jung", "Virginia Woolf", "Khalil Gibran", "Zora Neale Hurston", "Marian Anderson", "Mother Teresa", "Jimmy Carter", "Elvis Presley", "Jimi Hendrix", "Bob Marley", "Prince", "Jim Carrey", "Whitney Houston", "Alicia Keys", "Serena Williams", "Ariana Grande", "Malala Yousafzai"],
     details: [
       "افق اس کی طرف چل کر پایا جاتا ہے، اور تمہاری حکمت کا یہی حال ہے — ادھار لی ہوئی فلسفے سے نہیں، بلکہ واقعی کسی تجربے سے گزر کر دوسری طرف نکل آنے کی تلچھٹ۔ لوگ اسی لیے تم پر ٹیک لگاتے ہیں، اور تم انہیں لگانے دیتے ہو، کیونکہ جو تم جانتے ہو وہ واقعی مدد کرتا ہے۔",
       "کسی بڑی چیز کی طرف کشش — روحانی، مذہبی، یا بس گہرے اندر سے آنے والا ایک مضبوط احساس — اکثر سطح کے نیچے بہتی ہے، عادت سے کم، توازن دہندہ سے زیادہ۔ جب کسی بحران کے وسط میں منطق ختم ہو جائے، تو عموماً یہی چیز تمہیں ثابت قدم رکھتی ہے۔",
@@ -173,7 +173,7 @@ window.I18N.data.ur = {
     strengths: ["بڑھا ہوا وجدان", "موجودگی سے الہام دیتا ہے", "وہ نمونے دیکھتا ہے جو دوسرے نہیں دیکھتے", "دوراندیش ہمدردی"],
     challenges: ["اعصابی توانائی، اضطراب کا شکار", "ناممکن حد تک اونچے معیار مقرر کرتا ہے", "دوسروں کے جذبات کو بہت شدت سے محسوس کرتا ہے"],
     compatible: [2, 7, 22],
-    figures: ["Julius Caesar", "Hans Christian Andersen", "Otto von Bismarck", "Jules Verne", "Booker T. Washington", "Beatrix Potter", "Coco Chanel", "Rosa Parks"],
+    figures: ["Julius Caesar", "Wolfgang Amadeus Mozart", "Hans Christian Andersen", "Otto von Bismarck", "Jules Verne", "Booker T. Washington", "Beatrix Potter", "Mary McLeod Bethune", "Coco Chanel", "Rosa Parks", "Bill Clinton", "Michael Jordan", "Michelle Obama", "David Beckham"],
     details: [
       "آئینہ عام طور پر اوجھل چیز کو عکس کرتا ہے، اور تمہارے وجدان کا یہی کام ہے — لوگوں اور حالات پر ایک قرأت جو عام اندازوں سے بہت آگے جاتی ہے، قریب اس چیز کے جسے دوسرے چھٹی حس کہتے ہیں۔ اس ہبے کا مقصد کبھی صرف اسے رکھنا نہیں تھا؛ یہ اپنے علاوہ کسی اور کے لیے استعمال کرنے کے لیے ہے۔",
       "اعلیٰ عدد اٹھانا اس سے بھاری ہے جتنا دکھتا ہے، اور گیارہ اس سے مستثنیٰ نہیں — خودشکی اور ایک تار تار بے چین توانائی اس راستے پر سایہ بنی رہتی ہے، جو محسوس ہو اس پر بھروسہ کرنے کی بجائے اس پر شک کرنا آسان بنا دیتی ہے۔ یہاں کا زیادہ تر کام وہ بھروسہ ہے، نہ وہ حساسیت جو کبھی مشکوک نہیں تھی۔",
@@ -187,7 +187,7 @@ window.I18N.data.ur = {
     strengths: ["خواب کو ڈھانچے میں بدلتا ہے", "بہت بڑے پیمانے پر کام کرتا ہے", "ضبط سے عملدرآمد", "عملی آدرشوادیت"],
     challenges: ["خود لگایا ہوا کچلنے والا دباؤ", "صلاحیت پر پورا نہ اترنے کا خوف", "دائرہ کار میں بہت زیادہ پھیل جانا"],
     compatible: [4, 8, 11],
-    figures: ["Harriet Beecher Stowe", "Mark Twain", "Rachel Carson", "Anne Sexton", "Dalai Lama", "Paul McCartney", "Will Smith", "Richard Branson"],
+    figures: ["Harriet Beecher Stowe", "Mark Twain", "Ida B. Wells", "Rachel Carson", "Anne Sexton", "Dalai Lama", "Paul McCartney", "Richard Branson", "Will Smith"],
     details: [
       "نقشے کی قدر صرف تعمیر کے بعد ہوتی ہے، اور یہی وہ معیار ہے جس پر تم خود کو پرکھتے ہو — ان اعداد میں سب سے زیادہ قادر جو ایک دھندلے خواب کو ایسی چیز بنا سکے جس کے اندر واقعی کھڑا ہوا جا سکے۔ اس میں حقیقی وزن بھی ہے: ایسا لگ سکتا ہے جیسے تمہیں ایک ہبہ دیا گیا اور اب تم دنیا کے مقروض ہو اس سے کچھ بنانے کے — چاہے یہ معلوم کرنے میں سال لگیں کہ وہ کیا ہے۔",
       "جو چیز تمہیں دوسرے محنتی لوگوں سے الگ کرتی ہے وہ کوشش نہیں، پیمانہ ہے — تم شاذ ہی صرف چڑھنے کے لیے سیڑھی چڑھتے ہو، تم کسی ایسی چیز کی طرف تعمیر کرتے ہو جو تم سے آگے رہے۔ یہی فرض کا احساس کبھی کبھی ناکامی کے تیز خوف میں بدل سکتا ہے، اور اس خوف کو اس کے نیچے جم جانے کی بجائے ایندھن کی طرح جلانا سیکھنا ہی اکثر اصل کام ہوتا ہے۔",

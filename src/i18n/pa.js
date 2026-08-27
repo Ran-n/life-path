@@ -47,7 +47,7 @@ window.I18N.data.pa = {
     strengths: ["ਆਪ-ਚੱਲਣ ਵਾਲੇ", "ਮੌਲਿਕ ਸੋਚ", "ਦਬਾਅ ਵਿੱਚ ਫ਼ੈਸਲਾਕੁਨ", "ਕੁਦਰਤੀ ਅਧਿਕਾਰ"],
     challenges: ["ਦੂਜਿਆਂ ਦੀ ਰਫ਼ਤਾਰ ਤੋਂ ਬੇਸਬਰੀ", "ਜ਼ਿੱਦ ਵੱਲ ਝੁਕਾਅ", "ਕੰਮ ਸੌਂਪਣ ਵਿੱਚ ਔਖਿਆਈ"],
     compatible: [3, 5, 7],
-    figures: ["Elizabeth I", "Napoleon Bonaparte", "Susan B. Anthony", "Nikola Tesla", "Walt Disney", "Martin Luther King Jr.", "Maya Angelou", "Steve Jobs"],
+    figures: ["Elizabeth I", "William Shakespeare", "Isaac Newton", "George Washington", "Napoleon Bonaparte", "Ada Lovelace", "Emily Brontë", "Karl Marx", "Herman Melville", "Walt Whitman", "Florence Nightingale", "Susan B. Anthony", "Leo Tolstoy", "Alfred Nobel", "Nikola Tesla", "Rabindranath Tagore", "Charlie Chaplin", "Ernest Hemingway", "Walt Disney", "Grace Hopper", "Maya Angelou", "Martin Luther King Jr.", "Wangari Maathai", "Jim Morrison", "Bruce Springsteen", "Steve Jobs", "Eminem", "LeBron James", "Lady Gaga"],
     details: [
       "ਚਿਣਗ ਕਦੇ ਇਜਾਜ਼ਤ ਦੀ ਉਡੀਕ ਨਹੀਂ ਕਰਦੀ। ਜ਼ਿਆਦਾਤਰ ਤੁਸੀਂ ਹੀ ਉਹ ਹੁੰਦੇ ਹੋ ਜੋ ਪਹਿਲਾਂ ਹੱਥ ਚੁੱਕਦੇ ਹੋ, ਪਹਿਲਾਂ ਕੱਚਾ ਖਰੜਾ ਅੱਗੇ ਰੱਖਦੇ ਹੋ, ਜਾਂ ਪਹਿਲਾਂ ਕਿਸੇ ਅਜਨਬੀ ਕਮਰੇ ਵਿੱਚ ਕਦਮ ਧਰਦੇ ਹੋ — ਇਸ ਲਈ ਨਹੀਂ ਕਿ ਤੁਸੀਂ ਨਿਡਰ ਹੋ, ਸਗੋਂ ਇਸ ਲਈ ਕਿ ਹਿੱਲਦੇ ਰਹਿਣਾ ਉੱਥੇ ਖੜ੍ਹੇ ਰਹਿਣ ਨਾਲੋਂ ਬਿਹਤਰ ਹੈ ਜਿੱਥੇ ਤੁਸੀਂ ਤੈਅ ਕਰਦੇ ਰਹੋ ਕਿ ਡਰਦੇ ਹੋ ਜਾਂ ਨਹੀਂ।",
       "ਟੀਮਾਂ ਅਤੇ ਰਿਸ਼ਤੇ ਤੁਹਾਡੇ ਤੋਂ ਮੰਗਦੇ ਹਨ ਕਿ ਤੁਸੀਂ ਕਿਸੇ ਹੋਰ ਦੀ ਰਫ਼ਤਾਰ ਮੁਤਾਬਕ ਚੱਲੋ, ਅਤੇ ਇਹੀ ਇਸ ਮਾਰਗ ਉੱਤੇ ਸਭ ਤੋਂ ਵੱਧ ਰਗੜਨ ਵਾਲੀ ਗੱਲ ਹੈ। ਤੁਸੀਂ ਕਿਸੇ ਫ਼ੈਸਲੇ ਨੂੰ ਸਿੱਧਾ ਆਪਣੇ ਹੱਥਾਂ ਵਿੱਚ ਰੱਖਣਾ ਪਸੰਦ ਕਰਦੇ ਹੋ, ਬਜਾਏ ਇਸ ਨੂੰ ਬਹਿਸ ਵਿੱਚ ਘਸੁਣ ਦੇ — ਇਹ ਤੁਹਾਨੂੰ ਤੇਜ਼ੀ ਨਾਲ ਜ਼ਮੀਨ ਦਿਵਾਉਂਦਾ ਹੈ, ਪਰ ਆਲੇ-ਦੁਆਲੇ ਦੇ ਲੋਕ ਆਪਣੇ ਆਪ ਨੂੰ ਸਹਿ-ਚਾਲਕ ਦੀ ਬਜਾਏ ਮੁਸਾਫ਼ਰ ਮਹਿਸੂਸ ਕਰ ਸਕਦੇ ਹਨ।",
@@ -61,7 +61,7 @@ window.I18N.data.pa = {
     strengths: ["ਕਮਰੇ ਦਾ ਮਿਜ਼ਾਜ਼ ਤੁਰੰਤ ਭਾਂਪ ਲੈਂਦੇ ਹੋ", "ਸਬਰੀ ਵਿਚੋਲੇ", "ਡੂੰਘੀ ਵਫ਼ਾਦਾਰੀ", "ਵੇਰਵੇ ਉੱਤੇ ਧਿਆਨ"],
     challenges: ["ਟਕਰਾਅ ਤੋਂ ਬਚਦੇ ਹਨ", "ਆਪਣੀ ਕੀਮਤ ਉੱਤੇ ਬਹੁਤ ਜ਼ਿਆਦਾ ਦਿੰਦੇ ਹਨ", "ਇਕੱਲੇ ਫ਼ੈਸਲੇ ਵਿੱਚ ਝਿਜਕਦੇ ਹਨ"],
     compatible: [4, 6, 8],
-    figures: ["Claude Monet", "Amelia Earhart", "Ella Fitzgerald", "Joe Biden", "Madonna", "Barack Obama", "Kobe Bryant", "Jennifer Lopez"],
+    figures: ["Elizabeth Cady Stanton", "Claude Monet", "Amelia Earhart", "Ella Fitzgerald", "Joe Biden", "Madonna", "Tony Robbins", "Barack Obama", "Jennifer Aniston", "Jennifer Lopez", "Kobe Bryant"],
     details: [
       "ਪੁਲ ਦੋ ਕੰਢਿਆਂ ਨੂੰ ਜੋੜਨ ਲਈ ਬਣਿਆ ਹੁੰਦਾ ਹੈ, ਅਤੇ ਤੁਸੀਂ ਵੀ ਕੁਝ ਇਸੇ ਤਰ੍ਹਾਂ ਜਿਉਂਦੇ ਹੋ — ਲਗਭਗ ਹਰ ਚੋਣ, ਨੌਕਰੀ ਹੋਵੇ ਜਾਂ ਦੋਸਤੀ, ਇਸ ਕਸੌਟੀ ਉੱਤੇ ਤੋਲਦੇ ਹੋ ਕਿ ਉਹ ਲੋਕਾਂ ਨੂੰ ਨੇੜੇ ਲਿਆਉਂਦੀ ਹੈ ਜਾਂ ਦੂਰ ਕਰਦੀ ਹੈ। ਇੱਕ ਰਿਸ਼ਤਾ ਜੋ ਸੁਚੱਜਾ ਚੱਲੇ, ਤੁਹਾਡੇ ਲਈ ਉਸ ਤੋਂ ਕਿਤੇ ਵੱਧ ਮਾਅਨੇ ਰੱਖਦਾ ਹੈ ਜੋ ਜਿੱਤ ਨਾਲ ਖ਼ਤਮ ਹੋਵੇ।",
       "ਘਸਾਅ ਚੁੱਪਚਾਪ ਹੁੰਦਾ ਹੈ। ਤੁਸੀਂ ਤਣਾਅ ਦੇ ਡਰ ਤੋਂ ਕੋਈ ਸ਼ਿਕਾਇਤ ਨਿਗਲ ਜਾਓਗੇ, ਜਾਂ ਕੋਈ ਜਾਇਜ਼ ਮੰਗ ਅਣਕਹੀ ਛੱਡ ਦਿਓਗੇ ਕਿਉਂਕਿ ਉਸ ਨੂੰ ਕਹਿਣਾ ਲੜਾਈ ਮੁੱਲ ਲੈਣ ਵਰਗਾ ਲੱਗਦਾ ਹੈ। ਸਾਲਾਂ ਤੱਕ ਇਸ ਆਦਤ ਦਾ ਮਤਲਬ ਇਹ ਹੋ ਸਕਦਾ ਹੈ ਕਿ ਜਿਨ੍ਹਾਂ ਲੋਕਾਂ ਦੀਆਂ ਲੋੜਾਂ ਪੂਰੀਆਂ ਹੁੰਦੀਆਂ ਹਨ, ਉਸ ਸੂਚੀ ਵਿੱਚ ਤੁਹਾਡਾ ਨਾਂ ਸਭ ਤੋਂ ਆਖਰ ਵਿੱਚ ਹੈ — ਤੁਹਾਡੀ ਆਪਣੀ ਸੂਚੀ ਵਿੱਚ ਵੀ।",
@@ -75,7 +75,7 @@ window.I18N.data.pa = {
     strengths: ["ਆਕਰਸ਼ਕ ਸੰਚਾਰਕ", "ਤਿੱਖੀ ਬੁੱਧੀ", "ਆਸ਼ਾਵਾਦੀ ਨਜ਼ਰੀਆ", "ਕਲਾਤਮਕ ਸੂਝ"],
     challenges: ["ਕਈ ਪ੍ਰਾਜੈਕਟਾਂ ਵਿੱਚ ਧਿਆਨ ਖਿੰਡਦਾ ਹੈ", "ਹਾਸੇ ਨਾਲ ਭਾਰੀਆਂ ਭਾਵਨਾਵਾਂ ਤੋਂ ਬਚਦੇ ਹਨ", "ਮਿਜ਼ਾਜ਼ ਵਿੱਚ ਉਤਾਰ-ਚੜ੍ਹਾਅ"],
     compatible: [1, 5, 9],
-    figures: ["Jane Austen", "Charles Dickens", "Queen Victoria", "Franz Kafka", "Frida Kahlo", "Audrey Hepburn", "David Bowie", "Jackie Chan"],
+    figures: ["Andrew Jackson", "John Quincy Adams", "Jane Austen", "Charles Dickens", "Queen Victoria", "Anne Sullivan", "W.E.B. Du Bois", "Franz Kafka", "Frida Kahlo", "Indira Gandhi", "Shirley Chisholm", "Fidel Castro", "Thich Nhat Hanh", "Anne Frank", "Audrey Hepburn", "Wilma Mankiller", "David Bowie", "Hillary Clinton", "Jackie Chan", "John Travolta", "Chris Rock", "Vin Diesel", "Snoop Dogg", "Katy Perry"],
     details: [
       "ਮੂਸ਼ ਲਗਭਗ ਹਰ ਚੀਜ਼ ਨੂੰ ਸਮੱਗਰੀ ਵਿੱਚ ਬਦਲ ਲੈਂਦੀ ਹੈ — ਬੁਰਾ ਦਿਨ ਇੱਕ ਚੰਗੀ ਕਹਾਣੀ ਬਣ ਜਾਂਦਾ ਹੈ, ਇੱਕ ਅਵਾਰਾ ਵਿਚਾਰ ਲਿਖਣਯੋਗ ਸਤਰ ਬਣ ਜਾਂਦਾ ਹੈ। ਸ਼ਬਦ ਤੁਹਾਡੇ ਲਈ ਆਸਾਨੀ ਨਾਲ ਆਉਂਦੇ ਹਨ, ਇਸੇ ਲਈ ਇਸ ਮਾਰਗ ਉੱਤੇ ਚੱਲਣ ਵਾਲੇ ਬਹੁਤ ਸਾਰੇ ਲੋਕ ਬਿਨਾਂ ਕਿਸੇ ਖ਼ਾਸ ਯੋਜਨਾ ਦੇ ਕਿਸੇ ਮੰਚ ਉੱਤੇ, ਕੈਮਰੇ ਦੇ ਸਾਹਮਣੇ, ਜਾਂ ਕਿਸੇ ਬਾਈਲਾਈਨ ਪਿੱਛੇ ਪਹੁੰਚ ਜਾਂਦੇ ਹਨ।",
       "ਲੋਕਾਂ ਨੂੰ ਖਿੱਚਣਾ ਆਸਾਨ ਹੈ; ਉਨ੍ਹਾਂ ਨੂੰ ਨੇੜੇ ਰੱਖਣਾ ਔਖਾ। ਤੁਸੀਂ ਕਿਸੇ ਗੱਲਬਾਤ ਨੂੰ ਹਲਕੀ ਅਤੇ ਚਲਦੀ ਰੱਖਣਾ ਪਸੰਦ ਕਰਦੇ ਹੋ ਬਜਾਏ ਕਿਸੇ ਭਾਰੀ ਚੀਜ਼ ਦੇ ਅੰਦਰ ਬੈਠਣ ਦੇ, ਅਤੇ ਇੱਕ ਲੰਮੀ ਵਚਨਬੱਧਤਾ ਹੌਲੀ-ਹੌਲੀ ਇਸ ਤਰ੍ਹਾਂ ਲੱਗਣ ਲੱਗਦੀ ਹੈ ਜਿਵੇਂ ਉਹ ਬਾਹਰ ਅਜੇ ਵੀ ਅਜ਼ਮਾਉਣਯੋਗ ਹਰ ਦੂਜੀ ਸੰਭਾਵਨਾ ਨੂੰ ਵਾੜ ਵਿੱਚ ਬੰਦ ਕਰ ਰਹੀ ਹੋਵੇ।",
@@ -89,7 +89,7 @@ window.I18N.data.pa = {
     strengths: ["ਅਣਥੱਕ ਕੰਮ-ਨੈਤਿਕਤਾ", "ਦਬਾਅ ਵਿੱਚ ਭਰੋਸੇਯੋਗ", "ਵਿਵਸਥਤ ਯੋਜਨਾਕਾਰ", "ਵਚਨਾਂ ਪ੍ਰਤੀ ਵਫ਼ਾਦਾਰ"],
     challenges: ["ਪ੍ਰਕਿਰਿਆ ਵਿੱਚ ਕਠੋਰਤਾ", "ਅਚਾਨਕ ਬਦਲਾਅ ਦਾ ਵਿਰੋਧ", "ਜ਼ਿਆਦਾ ਕੰਮ ਕਰਕੇ ਥਕਾਵਟ"],
     compatible: [2, 6, 8],
-    figures: ["Leonardo da Vinci", "Sitting Bull", "Marie Curie", "Sigmund Freud", "Harvey Milk", "Clint Eastwood", "Oprah Winfrey", "Bill Gates"],
+    figures: ["Leonardo da Vinci", "Sarah Josepha Hale", "Sitting Bull", "Sigmund Freud", "Marie Curie", "Guglielmo Marconi", "Frances Perkins", "Che Guevara", "Clint Eastwood", "Harvey Milk", "Oprah Winfrey", "Bill Gates", "Demi Moore", "Kim Kardashian"],
     details: [
       "ਨੀਂਹ ਭਾਰ ਚੁੱਕਦੀ ਹੈ ਬਿਨਾਂ ਇਸ ਦਾ ਐਲਾਨ ਕੀਤੇ। ਤੁਸੀਂ ਮੁਸ਼ਕਿਲ ਨਾਲ ਕਦੇ ਕਮਰੇ ਵਿੱਚ ਸਭ ਤੋਂ ਉੱਚੀ ਆਵਾਜ਼ ਹੁੰਦੇ ਹੋ, ਪਰ ਅਕਸਰ ਉਹ ਹੁੰਦੇ ਹੋ ਜਿਸ ਉੱਤੇ ਬਾਕੀ ਸਭ ਚੁੱਪਚਾਪ ਟਿਕੇ ਹੁੰਦੇ ਹਨ — ਕਿਉਂਕਿ ਤੁਸੀਂ ਕਿਸੇ ਝਟਕੇ ਨੂੰ ਨਾਟਕੀ ਢੰਗ ਦੀ ਬਜਾਏ ਵਿਵਸਥਤ ਢੰਗ ਨਾਲ ਸੰਭਾਲਦੇ ਹੋ ਅਤੇ ਫਿਰ ਬੱਸ ਚੱਲਦੇ ਰਹਿੰਦੇ ਹੋ।",
       "ਸਾਲਾਂ ਵਿੱਚ ਬਣੀ ਤਰੀਕੇ ਉੱਤੇ ਇਹ ਆਸਥਾ ਉਹੀ ਹੈ ਜਿੱਥੇ ਛੱਤ ਵੀ ਬੈਠਦੀ ਹੈ। ਜਦੋਂ ਇੱਕ ਵਾਰ ਤੁਸੀਂ ਤੈਅ ਕਰ ਲੈਂਦੇ ਹੋ ਕਿ ਕੋਈ ਕੰਮ ਕਿਵੇਂ ਹੋਣਾ ਚਾਹੀਦਾ ਹੈ, ਤਾਂ ਇੱਕ ਬਿਹਤਰ ਤਰੀਕੇ ਦਾ ਦਰਵਾਜ਼ੇ ਤੋਂ ਲੰਘਣਾ ਔਖਾ ਹੋ ਜਾਂਦਾ ਹੈ — ਜੋ ਅਨੁਸ਼ਾਸਨ ਤੁਹਾਨੂੰ ਭਰੋਸੇਯੋਗ ਬਣਾਉਂਦਾ ਹੈ, ਉਹੀ ਤੁਹਾਨੂੰ ਅਪਡੇਟ ਕਰਨ ਵਿੱਚ ਔਖਾ ਬਣਾ ਸਕਦਾ ਹੈ।",
@@ -103,7 +103,7 @@ window.I18N.data.pa = {
     strengths: ["ਤੁਰੰਤ ਢਲ ਜਾਂਦੇ ਹਨ", "ਆਕਰਸ਼ਕ ਉਤਸੁਕਤਾ", "ਬਦਲਾਅ ਤੋਂ ਨਿਡਰ", "ਵਿਸ਼ਾਲ ਹੁਨਰ-ਸੀਮਾ"],
     challenges: ["ਵਚਨਬੱਧਤਾ ਬੰਧਨ ਵਰਗੀ ਲੱਗਦੀ ਹੈ", "ਬੇਚੈਨ, ਜਲਦੀ ਅੱਕ ਜਾਂਦੇ ਹਨ", "ਭਾਵੁਕ ਫ਼ੈਸਲੇ"],
     compatible: [1, 3, 7],
-    figures: ["Thomas Jefferson", "Vincent van Gogh", "Helen Keller", "Franklin D. Roosevelt", "Louis Armstrong", "Malcolm X", "Steven Spielberg", "Beyoncé"],
+    figures: ["Benjamin Franklin", "Thomas Jefferson", "Simón Bolívar", "Abraham Lincoln", "Charles Darwin", "Frédéric Chopin", "Søren Kierkegaard", "James Clerk Maxwell", "Vincent van Gogh", "Helen Keller", "Franklin D. Roosevelt", "Georgia O'Keeffe", "Clark Gable", "Louis Armstrong", "Malcolm X", "Steven Spielberg", "Denzel Washington", "J.K. Rowling", "Jay-Z", "Angelina Jolie", "Beyoncé", "Mark Zuckerberg", "Bruno Mars"],
     details: [
       "ਹਵਾ ਲੰਮੇ ਸਮੇਂ ਤੱਕ ਇੱਕ ਦਿਸ਼ਾ ਵਿੱਚ ਨਹੀਂ ਟਿਕਦੀ। ਤੁਸੀਂ ਪਹਿਲਾਂ ਯੋਜਨਾ ਬਣਾ ਕੇ ਨਹੀਂ, ਸਗੋਂ ਕਰਕੇ ਸਿੱਖਦੇ ਹੋ — ਅਤੇ ਜਿਸ ਪਲ ਕੋਈ ਚੀਜ਼ ਤੁਹਾਨੂੰ ਕੁਝ ਨਵਾਂ ਸਿਖਾਉਣਾ ਬੰਦ ਕਰ ਦਿੰਦੀ ਹੈ, ਤੁਹਾਡੇ ਅੰਦਰ ਦਾ ਕੋਈ ਹਿੱਸਾ ਪਹਿਲਾਂ ਹੀ ਅਗਲੀ ਚੀਜ਼ ਦੀ ਭਾਲ ਵਿੱਚ ਲੱਗ ਜਾਂਦਾ ਹੈ ਜੋ ਪਿੱਛਾ ਕਰਨਯੋਗ ਹੋਵੇ।",
       "ਇਹੀ ਬੇਚੈਨੀ ਨਵੇਂ ਲੋਕਾਂ ਨਾਲ ਮਿਲਣਾ ਆਸਾਨ ਬਣਾਉਂਦੀ ਹੈ ਅਤੇ ਉਨ੍ਹਾਂ ਨੂੰ ਰੱਖਣਾ ਔਖਾ। ਕਿਸੇ ਦੋਸਤੀ ਜਾਂ ਰੋਮਾਂਸ ਦੇ ਸ਼ੁਰੂਆਤੀ ਦੌਰ ਵਿੱਚ ਤੁਸੀਂ ਉਦਾਰ ਅਤੇ ਰੋਮਾਂਚਕ ਹੁੰਦੇ ਹੋ, ਪਰ ਅੱਗੇ ਵਧਣ ਦੀ ਖਿੱਚ ਉਦੋਂ ਆਉਂਦੀ ਹੈ ਜਦੋਂ ਚੀਜ਼ਾਂ ਡੂੰਘੀਆਂ ਹੋਣ ਵਾਲੀਆਂ ਹੁੰਦੀਆਂ ਹਨ — ਅਤੇ ਉਸ ਬਿੰਦੂ ਤੋਂ ਬਾਅਦ ਟਿਕੇ ਰਹਿਣਾ ਤੁਹਾਡੇ ਲਈ ਸੱਚਮੁੱਚ ਜਾਣਬੁੱਝ ਕੇ ਕੀਤੀ ਕੋਸ਼ਿਸ਼ ਮੰਗਦਾ ਹੈ।",
@@ -117,7 +117,7 @@ window.I18N.data.pa = {
     strengths: ["ਕੁਦਰਤੀ ਦੇਖਭਾਲਕਰਤਾ", "ਨਿਆਂ ਦੀ ਮਜ਼ਬੂਤ ਭਾਵਨਾ", "ਭਾਈਚਾਰਾ ਬਣਾਉਂਦੇ ਹਨ", "ਭਰੋਸੇਯੋਗ ਟੇਕ"],
     challenges: ["ਬਹੁਤ ਜ਼ਿਆਦਾ ਜ਼ਿੰਮੇਵਾਰੀ ਚੁੱਕਦੇ ਹਨ", "'ਉਨ੍ਹਾਂ ਦੀ ਭਲਾਈ ਲਈ' ਕਾਬੂ ਕਰਨ ਲੱਗਦੇ ਹਨ", "ਆਪਣੀਆਂ ਲੋੜਾਂ ਅਣਡਿੱਠ ਕਰਦੇ ਹਨ"],
     compatible: [2, 4, 9],
-    figures: ["James Madison", "Eleanor Roosevelt", "Albert Einstein", "Thomas Edison", "Agatha Christie", "Duke Ellington", "John Lennon", "Stevie Wonder"],
+    figures: ["Joan of Arc", "Galileo Galilei", "James Madison", "Elizabeth Fry", "Lucretia Mott", "Thomas Edison", "Albert Einstein", "Eleanor Roosevelt", "D. H. Lawrence", "Agatha Christie", "Charles de Gaulle", "Dwight D. Eisenhower", "Ho Chi Minh", "Duke Ellington", "Alan Turing", "Bayard Rustin", "Warren Buffett", "Jane Goodall", "Barbara Jordan", "John Lennon", "Neil Young", "Stevie Wonder"],
     details: [
       "ਚੁੱਲ੍ਹਾ ਬੱਸ ਉੱਥੇ ਹੋ ਕੇ ਕਮਰੇ ਨੂੰ ਨਿੱਘਾ ਕਰ ਦਿੰਦਾ ਹੈ। ਤੁਹਾਡੇ ਸਾਹਮਣੇ ਕੋਈ ਵੀ ਹੋਵੇ — ਅਜਨਬੀ, ਨੇੜੇ ਦਾ ਦੋਸਤ, ਜਾਂ ਕੋਈ ਜਿਸ ਨਾਲ ਆਮ ਤੌਰ ਉੱਤੇ ਤੁਹਾਡੀ ਕੋਈ ਸਾਂਝ ਨਾ ਹੋਵੇ — ਉਨ੍ਹਾਂ ਨਾਲ ਤੁਹਾਡਾ ਵਰਤਾਓ ਲਗਭਗ ਇੱਕੋ ਜਿਹਾ ਹੁੰਦਾ ਹੈ: ਧੀਰਜ, ਸਤਿਕਾਰ, ਅਤੇ ਮਦਦ ਦੀ ਸੱਚੀ ਪੇਸ਼ਕਸ਼। ਇਸੇ ਲਈ ਸਲਾਹ, ਅਧਿਆਪਨ, ਅਤੇ ਮਾਰਗਦਰਸ਼ਨ ਇਸ ਮਾਰਗ ਉੱਤੇ ਚੱਲਣ ਵਾਲੇ ਲੋਕਾਂ ਕੋਲ ਅਕਸਰ ਆਪਣੇ ਆਪ ਆ ਜਾਂਦੇ ਹਨ।",
       "ਇਹ ਪ੍ਰਵਿਰਤੀ ਤੁਹਾਡੇ ਆਪਣੇ ਘੇਰੇ ਤੋਂ ਵੀ ਅੱਗੇ ਫੈਲੀ ਹੋਈ ਹੈ। ਕਿਸੇ ਕਾਰਨ ਲਈ ਖੜ੍ਹੇ ਹੋਣਾ, ਕਿਸੇ ਅਣਡਿੱਠੇ ਵਿਅਕਤੀ ਦਾ ਸਾਥ ਦੇਣਾ, ਜਾਂ ਬੱਸ ਇਹ ਨੋਟ ਕਰਨਾ ਕਿ ਕਿਸੇ ਨੂੰ ਮਦਦ ਦੀ ਲੋੜ ਹੈ — ਇਹ ਤੁਹਾਡੇ ਲਈ ਉਦਾਰਤਾ ਨਹੀਂ ਲੱਗਦੀ, ਇਹ ਤਾਂ ਬੱਸ ਉਹੀ ਹੈ ਜੋ ਜ਼ਾਹਰ ਹੋਣਾ ਚਾਹੀਦਾ ਹੈ।",
@@ -131,7 +131,7 @@ window.I18N.data.pa = {
     strengths: ["ਤਿੱਖਾ ਵਿਸ਼ਲੇਸ਼ਣਾਤਮਕ ਮਨ", "ਇਕੱਲੇ ਵਿੱਚ ਸੁਖੀ", "ਡੂੰਘਾ, ਕੇਂਦ੍ਰਿਤ ਅਧਿਐਨ", "ਅੰਤਰ-ਪ੍ਰੇਰਨਾ ਉੱਤੇ ਭਰੋਸਾ"],
     challenges: ["ਦੂਜਿਆਂ ਤੋਂ ਦੂਰੀ ਬਣਾ ਲੈਂਦੇ ਹਨ", "ਫ਼ੈਸਲਿਆਂ ਉੱਤੇ ਲੋੜ ਤੋਂ ਵੱਧ ਸੋਚਦੇ ਹਨ", "ਭਾਵਨਾਵਾਂ ਨੂੰ ਨੇੜੇ ਤੋਂ ਸੰਭਾਲਦੇ ਹਨ"],
     compatible: [1, 5, 11],
-    figures: ["Voltaire", "Louis Pasteur", "Winston Churchill", "John F. Kennedy", "Marilyn Monroe", "Stephen Hawking", "Princess Diana", "Elon Musk"],
+    figures: ["Voltaire", "Frederick Douglass", "Louis Pasteur", "Emily Dickinson", "Pyotr Tchaikovsky", "Marcel Proust", "Winston Churchill", "Golda Meir", "Barbara McClintock", "Josephine Baker", "Katharine Hepburn", "Fannie Lou Hamer", "John F. Kennedy", "Marilyn Monroe", "Fred Rogers", "Toni Morrison", "Ruth Bader Ginsburg", "Bruce Lee", "Muhammad Ali", "Stephen Hawking", "Freddie Mercury", "Antonio Banderas", "Princess Diana", "Julia Roberts", "Elon Musk", "Leonardo DiCaprio", "Novak Djokovic", "Taylor Swift"],
     details: [
       "ਦੀਵਾ ਰੌਸ਼ਨੀ ਦੇਣ ਲਈ ਹੈ, ਭੀੜ ਲਈ ਨਹੀਂ — ਤੁਸੀਂ ਕਿਸੇ ਸਵਾਲ ਨੂੰ ਅੰਦਰ ਹੀ ਪਲਟਦੇ-ਪਰਖਦੇ ਰਹਿਣ ਵਿੱਚ ਵੱਧ ਵਕਤ ਬਿਤਾਉਂਦੇ ਹੋ ਬਜਾਏ ਇਸ ਨੂੰ ਉੱਚੀ ਆਵਾਜ਼ ਵਿੱਚ ਕਹਿ ਕੇ ਸੁਲਝਾਉਣ ਦੇ। ਇਹ ਆਦਤ ਮਹਿਜ਼ ਅੰਤਰਮੁਖਤਾ ਨਹੀਂ ਰਹਿੰਦੀ ਜਦੋਂ ਤੁਸੀਂ ਸਖ਼ਤ ਵਿਸ਼ਲੇਸ਼ਣ ਨੂੰ ਇੱਕ ਅੰਤਰ-ਪ੍ਰੇਰਨਾ ਨਾਲ ਜੋੜਦੇ ਹੋ ਜੋ ਆਮ ਤੌਰ ਉੱਤੇ ਸਹੀ ਨਿਕਲਦੀ ਹੈ — ਇਸ ਲਈ ਤੁਸੀਂ ਕਦੇ ਪਹਿਲੀ ਮਿਲੀ ਵਿਆਖਿਆ ਉੱਤੇ ਰੁਕਦੇ ਨਹੀਂ।",
       "ਤੁਸੀਂ ਆਪਣੀਆਂ ਸ਼ਰਤਾਂ ਉੱਤੇ ਕਿਸੇ ਵਿਸ਼ੇ ਵਿੱਚ ਡੂੰਘੇ ਉੱਤਰ ਸਕਦੇ ਹੋ, ਪਰ ਇੱਕ ਨਿਯਮ-ਕਿਤਾਬ ਜੋ ਨਵੇਂ ਸਬੂਤ ਸਾਹਮਣੇ ਆਉਣ ਉੱਤੇ ਨਹੀਂ ਝੁਕਦੀ ਤੁਹਾਨੂੰ ਜਲਦੀ ਗੁਆ ਲੈਂਦੀ ਹੈ — ਭਾਵੇਂ ਉਹ ਧਰਮ ਹੋਵੇ ਜਾਂ ਦਫ਼ਤਰ ਦੀ ਨੀਤੀ। ਇਕੱਲਾ ਸਮਾਂ ਤੁਹਾਡੇ ਲਈ ਘਾਟਾ ਨਹੀਂ ਹੈ; ਇਹ ਉਹ ਇੱਕੋ-ਇੱਕ ਹਾਲਤ ਹੈ ਜਿਸ ਵਿੱਚ ਤੁਹਾਡੀ ਸੋਚ ਸੱਚਮੁੱਚ ਸਾਫ਼ ਹੁੰਦੀ ਹੈ।",
@@ -145,7 +145,7 @@ window.I18N.data.pa = {
     strengths: ["ਰਣਨੀਤਕ ਅਭਿਲਾਸ਼ਾ", "ਸਰੋਤਾਂ ਨਾਲ ਸੁਲਝਿਆ ਨਿਰਣਾ", "ਕੁਦਰਤੀ ਕਾਰਜਕਾਰੀ ਮੌਜੂਦਗੀ", "ਝਟਕਿਆਂ ਵਿੱਚ ਲਚਕੀਲਾਪਣ"],
     challenges: ["ਸਵੈ-ਮਾਣ ਨੂੰ ਨਤੀਜਿਆਂ ਨਾਲ ਜੋੜਦੇ ਹਨ", "ਕੰਮ ਨੂੰ ਲੋਕਾਂ ਤੋਂ ਉੱਪਰ ਰੱਖ ਸਕਦੇ ਹਨ", "ਸੱਤਾ-ਸੰਘਰਸ਼"],
     compatible: [2, 4, 22],
-    figures: ["Michelangelo", "Catherine the Great", "Ludwig van Beethoven", "Alexander Graham Bell", "Pablo Picasso", "Nelson Mandela", "Paul Newman", "Aretha Franklin"],
+    figures: ["Michelangelo", "Rembrandt", "Catherine the Great", "Ludwig van Beethoven", "Elizabeth Blackwell", "Harriet Tubman", "Andrew Carnegie", "Alexander Graham Bell", "Oscar Wilde", "Emmeline Pankhurst", "Rudyard Kipling", "Pablo Picasso", "Dorothy Day", "George Orwell", "Jonas Salk", "Nelson Mandela", "Rosalind Franklin", "James Baldwin", "Paul Newman", "Cesar Chavez", "Neil Armstrong", "Bob Dylan", "Aretha Franklin", "Barbra Streisand", "Martin Scorsese", "Aung San Suu Kyi", "Robin Williams", "Sandra Bullock", "Matt Damon", "Dwayne Johnson"],
     details: [
       "ਤੱਕੜੀ ਮਿਹਨਤ ਅਤੇ ਨਤੀਜੇ ਨੂੰ ਤੋਲਦੀ ਹੈ, ਅਤੇ ਤੁਸੀਂ ਆਪਣੀ ਜ਼ਿੰਦਗੀ ਨੂੰ ਵੀ ਕੁਝ ਇਸੇ ਤਰ੍ਹਾਂ ਆਂਕਦੇ ਹੋ — ਜਿੱਡਾ ਵੱਡਾ ਨਿਸ਼ਾਨਾ, ਉਸ ਨੂੰ ਸੱਚਮੁੱਚ ਪ੍ਰਾਪਤ ਕਰਨ ਦਾ ਓਨਾ ਹੀ ਮਤਲਬ। ਪੈਸਾ ਅਤੇ ਰੁਤਬਾ ਤੁਹਾਡੇ ਲਈ ਅਸਲੀ ਮਕਸਦ ਨਹੀਂ ਹੈ — ਇਹ ਤਾਂ ਬੱਸ ਉਹ ਰਸੀਦ ਹੈ ਜੋ ਸਾਬਤ ਕਰਦੀ ਹੈ ਕਿ ਕੰਮ ਹੋਇਆ।",
       "ਕਿਸੇ ਅਜਿਹੇ ਵਿਅਕਤੀ ਦਾ ਹੁਕਮ ਮੰਨਣਾ ਜਿਸ ਦਾ ਤੁਸੀਂ ਸਤਿਕਾਰ ਨਹੀਂ ਕਰਦੇ, ਤੁਹਾਡੇ ਲਈ ਲਗਭਗ ਅਸਹਿ ਹੈ। ਅਗਵਾਈ ਤੁਹਾਡੇ ਲਈ ਸਾਹ ਲੈਣ ਜਿੱਡੀ ਕੁਦਰਤੀ ਹੈ, ਇਸ ਲਈ ਅਧਿਕਾਰ ਨਾਲ ਟਕਰਾਉਣਾ ਲਗਭਗ ਆਪਣੇ-ਆਪ ਹੁੰਦਾ ਹੈ, ਭਾਵੇਂ ਮੰਨ ਲੈਣਾ ਸਾਫ਼ ਤੌਰ ਉੱਤੇ ਘੱਟ ਮਹਿੰਗਾ ਪਵੇ। ਹੌਲੀ-ਹੌਲੀ ਜੋ ਸਬਕ ਆਉਂਦਾ ਹੈ ਉਹ ਇਹ ਹੈ ਕਿ ਹਰ ਰਿਸ਼ਤਾ — ਬੌਸ ਵੀ — ਦੇਣ ਅਤੇ ਲੈਣ ਦੋਵਾਂ ਉੱਤੇ ਚੱਲਦਾ ਹੈ, ਕੇਵਲ ਤੁਹਾਡੇ ਸਹੀ ਹੋਣ ਉੱਤੇ ਨਹੀਂ।",
@@ -159,7 +159,7 @@ window.I18N.data.pa = {
     strengths: ["ਡੂੰਘੀ ਹਮਦਰਦੀ", "ਵੱਡੀ ਸੋਚ ਦਾ ਆਦਰਸ਼ਵਾਦ", "ਸਮੇਂ ਅਤੇ ਸਾਧਨਾਂ ਵਿੱਚ ਉਦਾਰ", "ਪਰਿਪੱਕ ਨਜ਼ਰੀਆ"],
     challenges: ["ਛੱਡਣ ਵਿੱਚ ਔਖਿਆਈ", "ਸ਼ਹੀਦ ਹੋਣ ਦੀ ਪ੍ਰਵਿਰਤੀ", "ਦੂਜਿਆਂ ਦੇ ਸਵਾਰਥ ਤੋਂ ਨਿਰਾਸ਼ ਹੁੰਦੇ ਹਨ"],
     compatible: [3, 6, 33],
-    figures: ["Gustave Flaubert", "Mahatma Gandhi", "Carl Jung", "Virginia Woolf", "Mother Teresa", "Elvis Presley", "Bob Marley", "Malala Yousafzai"],
+    figures: ["Sojourner Truth", "Henry David Thoreau", "Maria Mitchell", "Gustave Flaubert", "Louisa May Alcott", "John Muir", "John D. Rockefeller", "Anton Chekhov", "Mahatma Gandhi", "Albert Schweitzer", "Carl Jung", "Virginia Woolf", "Khalil Gibran", "Zora Neale Hurston", "Marian Anderson", "Mother Teresa", "Jimmy Carter", "Elvis Presley", "Jimi Hendrix", "Bob Marley", "Prince", "Jim Carrey", "Whitney Houston", "Alicia Keys", "Serena Williams", "Ariana Grande", "Malala Yousafzai"],
     details: [
       "ਦਿਗੰਤ ਉਸ ਵੱਲ ਚੱਲਣ ਨਾਲ ਮਿਲਦਾ ਹੈ, ਅਤੇ ਤੁਹਾਡੀ ਖ਼ਾਸ ਕਿਸਮ ਦੀ ਸਿਆਣਪ ਵੀ — ਉਧਾਰ ਦਾ ਦਰਸ਼ਨ ਨਹੀਂ, ਸਗੋਂ ਕਿਸੇ ਚੀਜ਼ ਵਿੱਚੋਂ ਸੱਚਮੁੱਚ ਲੰਘਣ ਅਤੇ ਦੂਜੇ ਪਾਸੇ ਨਿਕਲਣ ਤੋਂ ਬਾਅਦ ਜੋ ਬਚਦਾ ਹੈ ਉਹ। ਲੋਕ ਇਸੇ ਲਈ ਤੁਹਾਡੇ ਉੱਤੇ ਟਿਕਦੇ ਹਨ, ਅਤੇ ਤੁਸੀਂ ਉਨ੍ਹਾਂ ਨੂੰ ਟਿਕਣ ਦਿੰਦੇ ਹੋ, ਕਿਉਂਕਿ ਜੋ ਤੁਸੀਂ ਜਾਣਦੇ ਹੋ ਉਹ ਸੱਚਮੁੱਚ ਕੰਮ ਆਉਂਦਾ ਹੈ।",
       "ਆਪਣੇ ਆਪ ਤੋਂ ਵੱਡੀ ਕਿਸੇ ਚੀਜ਼ ਵੱਲ ਖਿੱਚ — ਅਧਿਆਤਮਿਕ, ਧਾਰਮਿਕ, ਜਾਂ ਬੱਸ ਇੱਕ ਡੂੰਘੀ ਅੰਦਰੂਨੀ ਭਾਵਨਾ — ਅਕਸਰ ਇਸ ਮਾਰਗ ਦੀ ਸਤ੍ਹਾ ਦੇ ਹੇਠਾਂ ਵਗਦੀ ਹੈ, ਆਦਤ ਵਾਂਗੂ ਨਹੀਂ ਬਲਕਿ ਜਹਾਜ਼ ਦੀ ਗਿੱਟੀ ਵਾਂਗੂ। ਜਦੋਂ ਕਿਸੇ ਸੰਕਟ ਦੇ ਵਿੱਚਕਾਰ ਤਰਕ ਜਵਾਬ ਦੇ ਦੇਵੇ, ਤਾਂ ਇਹੀ ਆਮ ਤੌਰ ਉੱਤੇ ਤੁਹਾਨੂੰ ਟਿਕਾਈ ਰੱਖਦਾ ਹੈ।",
@@ -173,7 +173,7 @@ window.I18N.data.pa = {
     strengths: ["ਉੱਚੀ ਅੰਤਰ-ਪ੍ਰੇਰਨਾ", "ਮੌਜੂਦਗੀ ਨਾਲ ਪ੍ਰੇਰਿਤ ਕਰਦੇ ਹਨ", "ਉਹ ਨਮੂਨੇ ਦੇਖਦੇ ਹਨ ਜੋ ਦੂਜੇ ਖੁੰਝ ਜਾਂਦੇ ਹਨ", "ਦੂਰਦਰਸ਼ੀ ਹਮਦਰਦੀ"],
     challenges: ["ਨਰਵਸ ਊਰਜਾ, ਚਿੰਤਾ ਦੀ ਪ੍ਰਵਿਰਤੀ", "ਅਸੰਭਵ ਉੱਚੇ ਮਿਆਰ ਰੱਖਦੇ ਹਨ", "ਦੂਜਿਆਂ ਦੀਆਂ ਭਾਵਨਾਵਾਂ ਬਹੁਤ ਤੀਬਰਤਾ ਨਾਲ ਮਹਿਸੂਸ ਕਰਦੇ ਹਨ"],
     compatible: [2, 7, 22],
-    figures: ["Julius Caesar", "Hans Christian Andersen", "Otto von Bismarck", "Jules Verne", "Booker T. Washington", "Beatrix Potter", "Coco Chanel", "Rosa Parks"],
+    figures: ["Julius Caesar", "Wolfgang Amadeus Mozart", "Hans Christian Andersen", "Otto von Bismarck", "Jules Verne", "Booker T. Washington", "Beatrix Potter", "Mary McLeod Bethune", "Coco Chanel", "Rosa Parks", "Bill Clinton", "Michael Jordan", "Michelle Obama", "David Beckham"],
     details: [
       "ਸ਼ੀਸ਼ਾ ਉਹ ਦਿਖਾਉਂਦਾ ਹੈ ਜੋ ਆਮ ਤੌਰ ਉੱਤੇ ਅਦ੍ਰਿਸ਼ ਹੁੰਦਾ ਹੈ, ਅਤੇ ਤੁਹਾਡੀ ਅੰਤਰ-ਪ੍ਰੇਰਨਾ ਲਗਭਗ ਇਸੇ ਤਰ੍ਹਾਂ ਕਰਦੀ ਹੈ — ਲੋਕਾਂ ਅਤੇ ਹਾਲਾਤਾਂ ਦੀ ਇੱਕ ਅਜਿਹੀ ਸਮਝ ਜੋ ਆਮ ਸੂਝ ਤੋਂ ਕਿਤੇ ਅੱਗੇ ਜਾਂਦੀ ਹੈ, ਲਗਭਗ ਉਸ ਤਰ੍ਹਾਂ ਜਿਸ ਨੂੰ ਦੂਜੇ ਛੇਵੀਂ ਇੰਦਰੀ ਕਹਿੰਦੇ ਹਨ। ਇਸ ਤੋਹਫ਼ੇ ਦਾ ਮਕਸਦ ਕਦੇ ਬੱਸ ਇਸ ਨੂੰ ਰੱਖਣਾ ਨਹੀਂ ਸੀ — ਇਹ ਤੁਹਾਡੇ ਤੋਂ ਇਲਾਵਾ ਕਿਸੇ ਹੋਰ ਲਈ ਵਰਤੋਂ ਵਿੱਚ ਆਉਣ ਲਈ ਹੈ।",
       "ਇੱਕ ਮਹਾਂ-ਅੰਕ ਚੁੱਕਣਾ ਉਸ ਤੋਂ ਕਿਤੇ ਭਾਰਾ ਬੋਝ ਹੈ ਜਿੰਨਾ ਦਿਖਦਾ ਹੈ, ਅਤੇ 11 ਵੀ ਇਸ ਤੋਂ ਅਲੱਗ ਨਹੀਂ — ਸਵੈ-ਸ਼ੱਕ ਅਤੇ ਇੱਕ ਤਣਿਆ, ਚਿੰਤਤ ਊਰਜਾ ਇਸ ਮਾਰਗ ਉੱਤੇ ਨਾਲ ਚੱਲਦੀ ਹੈ, ਜਿਸ ਨਾਲ ਜੋ ਤੁਸੀਂ ਮਹਿਸੂਸ ਕਰਦੇ ਹੋ ਉਸ ਉੱਤੇ ਭਰੋਸਾ ਕਰਨਾ — ਬਜਾਏ ਉਸ ਨੂੰ ਵਾਰ-ਵਾਰ ਸ਼ੱਕ ਵਿੱਚ ਪਾਉਣ ਦੇ — ਸੱਚਮੁੱਚ ਔਖਾ ਹੋ ਜਾਂਦਾ ਹੈ। ਇੱਥੇ ਜ਼ਿਆਦਾਤਰ ਕੰਮ ਉਸ ਭਰੋਸੇ ਉੱਤੇ ਹੈ, ਸੰਵੇਦਨਸ਼ੀਲਤਾ ਉੱਤੇ ਨਹੀਂ — ਉਹ ਤਾਂ ਕਦੇ ਸਵਾਲ ਵਿੱਚ ਸੀ ਹੀ ਨਹੀਂ।",
@@ -187,7 +187,7 @@ window.I18N.data.pa = {
     strengths: ["ਸੁਪਨੇ ਨੂੰ ਢਾਂਚੇ ਵਿੱਚ ਢਾਲਦੇ ਹਨ", "ਵਿਸ਼ਾਲ ਪੈਮਾਨੇ ਉੱਤੇ ਕੰਮ ਕਰਦੇ ਹਨ", "ਅਨੁਸ਼ਾਸਿਤ ਅਮਲ", "ਵਿਹਾਰਕ ਆਦਰਸ਼ਵਾਦ"],
     challenges: ["ਆਪ ਉੱਤੇ ਲੱਦਿਆ ਭਾਰਾ ਦਬਾਅ", "ਸੰਭਾਵਨਾ ਉੱਤੇ ਖਰੇ ਨਾ ਉੱਤਰਨ ਦਾ ਡਰ", "ਦਾਇਰੇ ਵਿੱਚ ਲੋੜ ਤੋਂ ਵੱਧ ਫੈਲ ਜਾਂਦੇ ਹਨ"],
     compatible: [4, 8, 11],
-    figures: ["Harriet Beecher Stowe", "Mark Twain", "Rachel Carson", "Anne Sexton", "Dalai Lama", "Paul McCartney", "Will Smith", "Richard Branson"],
+    figures: ["Harriet Beecher Stowe", "Mark Twain", "Ida B. Wells", "Rachel Carson", "Anne Sexton", "Dalai Lama", "Paul McCartney", "Richard Branson", "Will Smith"],
     details: [
       "ਨਕਸ਼ੇ ਦੀ ਕੀਮਤ ਤਦੋਂ ਹੈ ਜਦੋਂ ਕੁਝ ਬਣ ਜਾਵੇ, ਅਤੇ ਇਹੀ ਉਹ ਮਿਆਰ ਹੈ ਜਿਸ ਉੱਤੇ ਤੁਸੀਂ ਆਪਣੇ ਆਪ ਨੂੰ ਪਰਖਦੇ ਹੋ — ਇਹ ਉਹ ਅੰਕ ਹੈ ਜੋ ਇੱਕ ਧੁੰਦਲੇ ਸੁਪਨੇ ਨੂੰ ਕਿਸੇ ਅਜਿਹੀ ਚੀਜ਼ ਵਿੱਚ ਬਦਲਣ ਵਿੱਚ ਸਭ ਤੋਂ ਵੱਧ ਸਮਰੱਥ ਹੈ ਜਿਸ ਦੇ ਅੰਦਰ ਤੁਸੀਂ ਸੱਚਮੁੱਚ ਖੜ੍ਹੇ ਹੋ ਸਕੋ। ਇਸ ਦਾ ਸੱਚਾ ਭਾਰ ਵੀ ਹੈ: ਇਸ ਤਰ੍ਹਾਂ ਲੱਗ ਸਕਦਾ ਹੈ ਕਿ ਤੁਹਾਨੂੰ ਇੱਕ ਤੋਹਫ਼ਾ ਮਿਲਿਆ ਹੈ ਅਤੇ ਹੁਣ ਤੁਹਾਡੇ ਉੱਤੇ ਦੁਨੀਆ ਦਾ ਕੁਝ ਬਣਾਉਣ ਦਾ ਕਰਜ਼ਾ ਹੈ, ਭਾਵੇਂ ਇਹ ਸਮਝਣ ਵਿੱਚ ਸਾਲ ਲੱਗ ਜਾਣ ਕਿ ਉਹ ਕੀ ਹੈ।",
       "ਜੋ ਚੀਜ਼ ਤੁਹਾਨੂੰ ਦੂਜੇ ਮਿਹਨਤੀ ਲੋਕਾਂ ਤੋਂ ਅਲੱਗ ਕਰਦੀ ਹੈ ਉਹ ਕੋਸ਼ਿਸ਼ ਨਹੀਂ, ਬਲਕਿ ਦਾਇਰਾ ਹੈ — ਤੁਸੀਂ ਮੁਸ਼ਕਿਲ ਨਾਲ ਕਦੇ ਪੌੜੀ ਚੜ੍ਹਨ ਲਈ ਚੜ੍ਹ ਰਹੇ ਹੁੰਦੇ ਹੋ, ਤੁਸੀਂ ਕਿਸੇ ਅਜਿਹੀ ਚੀਜ਼ ਵੱਲ ਬਣਾ ਰਹੇ ਹੁੰਦੇ ਹੋ ਜੋ ਤੁਹਾਡੇ ਤੋਂ ਅੱਗੇ ਤੱਕ ਰਹੇ। ਉਹੀ ਜ਼ਿੰਮੇਵਾਰੀ ਦੀ ਭਾਵਨਾ ਖੁੰਝ ਜਾਣ ਦੇ ਤਿੱਖੇ ਡਰ ਵਿੱਚ ਬਦਲ ਸਕਦੀ ਹੈ, ਅਤੇ ਉਸ ਡਰ ਨੂੰ ਜੰਮਣ ਦੀ ਬਜਾਏ ਈਂਧਣ ਵਾਂਗੂ ਸਾੜਨਾ ਸਿੱਖਣਾ ਇਸ ਕੰਮ ਦਾ ਵੱਡਾ ਹਿੱਸਾ ਹੈ।",

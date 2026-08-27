@@ -47,7 +47,7 @@ window.I18N.data.ru = {
     strengths: ["Самостоятельность", "Оригинальное мышление", "Решительность под давлением", "Природный авторитет"],
     challenges: ["Нетерпимость к чужому темпу", "Склонность к упрямству", "Трудности с делегированием"],
     compatible: [3, 5, 7],
-    figures: ["Elizabeth I", "Napoleon Bonaparte", "Susan B. Anthony", "Nikola Tesla", "Walt Disney", "Martin Luther King Jr.", "Maya Angelou", "Steve Jobs"],
+    figures: ["Elizabeth I", "William Shakespeare", "Isaac Newton", "George Washington", "Napoleon Bonaparte", "Ada Lovelace", "Emily Brontë", "Karl Marx", "Herman Melville", "Walt Whitman", "Florence Nightingale", "Susan B. Anthony", "Leo Tolstoy", "Alfred Nobel", "Nikola Tesla", "Rabindranath Tagore", "Charlie Chaplin", "Ernest Hemingway", "Walt Disney", "Grace Hopper", "Maya Angelou", "Martin Luther King Jr.", "Wangari Maathai", "Jim Morrison", "Bruce Springsteen", "Steve Jobs", "Eminem", "LeBron James", "Lady Gaga"],
     details: [
       "Искра не ждёт разрешения. Почти всегда именно вы первым поднимаете руку, первым сдаёте черновик до того, как он стал идеальным, или первым входите в незнакомую комнату без всякой просьбы — не потому что бесстрашны, а потому что двигаться вперёд всегда лучше, чем стоять на месте и решать, боитесь вы или нет.",
       "Команды и отношения требуют, чтобы вы замедлились до чужого ритма, — и именно здесь путь начинает тереть. Вы предпочтёте принять решение единолично, чем обсуждать его, что быстро открывает много возможностей, но может оставлять людей рядом с ощущением пассажиров, а не сопилотов.",
@@ -61,7 +61,7 @@ window.I18N.data.ru = {
     strengths: ["Мгновенно считывает обстановку", "Терпеливый посредник", "Глубоко преданный", "Внимание к деталям"],
     challenges: ["Избегает конфликтов", "Отдаёт слишком много в ущерб себе", "Нерешителен в одиночестве"],
     compatible: [4, 6, 8],
-    figures: ["Claude Monet", "Amelia Earhart", "Ella Fitzgerald", "Joe Biden", "Madonna", "Barack Obama", "Kobe Bryant", "Jennifer Lopez"],
+    figures: ["Elizabeth Cady Stanton", "Claude Monet", "Amelia Earhart", "Ella Fitzgerald", "Joe Biden", "Madonna", "Tony Robbins", "Barack Obama", "Jennifer Aniston", "Jennifer Lopez", "Kobe Bryant"],
     details: [
       "Мост существует для того, чтобы соединять два берега — именно так вы и живёте: взвешиваете почти каждый выбор, от работы до дружбы, через призму того, сближает он людей или отдаляет. Отношения, в которых всё ладно, значат для вас больше, чем те, которые просто побеждают.",
       "Износ накапливается незаметно. Вы проглатываете претензию, лишь бы не создавать напряжения, или оставляете справедливую просьбу невысказанной — потому что настаивать ощущается как поиск ссоры. Со временем эта привычка делает вас последним в списке людей, чьи потребности учитываются — включая ваш собственный список.",
@@ -75,7 +75,7 @@ window.I18N.data.ru = {
     strengths: ["Магнетичный коммуникатор", "Острый ум", "Природный оптимизм", "Художественный инстинкт"],
     challenges: ["Распыляется на множество проектов", "Прячет тяжёлые эмоции за юмором", "Склонен к перепадам настроения"],
     compatible: [1, 5, 9],
-    figures: ["Jane Austen", "Charles Dickens", "Queen Victoria", "Franz Kafka", "Frida Kahlo", "Audrey Hepburn", "David Bowie", "Jackie Chan"],
+    figures: ["Andrew Jackson", "John Quincy Adams", "Jane Austen", "Charles Dickens", "Queen Victoria", "Anne Sullivan", "W.E.B. Du Bois", "Franz Kafka", "Frida Kahlo", "Indira Gandhi", "Shirley Chisholm", "Fidel Castro", "Thich Nhat Hanh", "Anne Frank", "Audrey Hepburn", "Wilma Mankiller", "David Bowie", "Hillary Clinton", "Jackie Chan", "John Travolta", "Chris Rock", "Vin Diesel", "Snoop Dogg", "Katy Perry"],
     details: [
       "Муза превращает почти всё в материал — плохой день становится хорошей историей, случайная мысль — фразой, которую стоит записать. Слова даются вам легко, и именно поэтому так много людей на этом пути оказываются на сцене, перед камерой или за авторской подписью, совершенно не планируя этого заранее.",
       "Привлечь людей — лёгкая часть; удержать рядом — труднее. Вы предпочитаете, чтобы разговор оставался живым и лёгким, а не погружаться во что-то тяжёлое, и долгий серьёзный союз может начать казаться забором, отрезающим все остальные возможности, которые ещё не опробованы.",
@@ -89,7 +89,7 @@ window.I18N.data.ru = {
     strengths: ["Неустанная трудовая этика", "Надёжен под давлением", "Методичный планировщик", "Верен обязательствам"],
     challenges: ["Жёсток к процессу", "Сопротивляется внезапным переменам", "Может работать до изнеможения"],
     compatible: [2, 6, 8],
-    figures: ["Leonardo da Vinci", "Sitting Bull", "Marie Curie", "Sigmund Freud", "Harvey Milk", "Clint Eastwood", "Oprah Winfrey", "Bill Gates"],
+    figures: ["Leonardo da Vinci", "Sarah Josepha Hale", "Sitting Bull", "Sigmund Freud", "Marie Curie", "Guglielmo Marconi", "Frances Perkins", "Che Guevara", "Clint Eastwood", "Harvey Milk", "Oprah Winfrey", "Bill Gates", "Demi Moore", "Kim Kardashian"],
     details: [
       "Фундамент несёт нагрузку, не нуждаясь в объявлениях. Вы редко самый громкий в комнате, но часто именно то, на что все остальные молча опираются, — потому что вы обрабатываете неудачу методично, а не театрально, и просто продолжаете идти.",
       "Это доверие к методу, выкованное годами, — оно же и потолок. Как только вы решили, как должно быть сделано что-то, лучший способ с трудом пробивается к вам — та самая дисциплина, что делает вас надёжным, может с таким же успехом сделать вас неподатливым.",
@@ -103,7 +103,7 @@ window.I18N.data.ru = {
     strengths: ["Мгновенно адаптируется", "Магнетичное любопытство", "Не боится перемен", "Широкий спектр навыков"],
     challenges: ["Обязательства давят", "Беспокоен, быстро скучает", "Импульсивные решения"],
     compatible: [1, 3, 7],
-    figures: ["Thomas Jefferson", "Vincent van Gogh", "Helen Keller", "Franklin D. Roosevelt", "Louis Armstrong", "Malcolm X", "Steven Spielberg", "Beyoncé"],
+    figures: ["Benjamin Franklin", "Thomas Jefferson", "Simón Bolívar", "Abraham Lincoln", "Charles Darwin", "Frédéric Chopin", "Søren Kierkegaard", "James Clerk Maxwell", "Vincent van Gogh", "Helen Keller", "Franklin D. Roosevelt", "Georgia O'Keeffe", "Clark Gable", "Louis Armstrong", "Malcolm X", "Steven Spielberg", "Denzel Washington", "J.K. Rowling", "Jay-Z", "Angelina Jolie", "Beyoncé", "Mark Zuckerberg", "Bruno Mars"],
     details: [
       "Ветер не задерживается надолго в одном направлении. Вы учитесь, делая, а не планируя заранее, и как только что-то перестаёт вас чему-то учить, какая-то часть вас уже высматривает следующее, что стоит попробовать.",
       "Та же неугомонность делает новые знакомства лёгкими, а долгие связи — трудными. В начале дружбы или романа вы щедры и увлекательны, но желание двигаться дальше может накатить именно тогда, когда отношения вот-вот становятся глубокими. Остаться за этой точкой — реальное и осознанное усилие для вас.",
@@ -117,7 +117,7 @@ window.I18N.data.ru = {
     strengths: ["Прирождённый опекун", "Острое чувство справедливости", "Создаёт сообщество", "Надёжная опора"],
     challenges: ["Берёт на себя слишком много", "Может стать контролирующим 'ради их блага'", "Пренебрегает собственными нуждами"],
     compatible: [2, 4, 9],
-    figures: ["James Madison", "Eleanor Roosevelt", "Albert Einstein", "Thomas Edison", "Agatha Christie", "Duke Ellington", "John Lennon", "Stevie Wonder"],
+    figures: ["Joan of Arc", "Galileo Galilei", "James Madison", "Elizabeth Fry", "Lucretia Mott", "Thomas Edison", "Albert Einstein", "Eleanor Roosevelt", "D. H. Lawrence", "Agatha Christie", "Charles de Gaulle", "Dwight D. Eisenhower", "Ho Chi Minh", "Duke Ellington", "Alan Turing", "Bayard Rustin", "Warren Buffett", "Jane Goodall", "Barbara Jordan", "John Lennon", "Neil Young", "Stevie Wonder"],
     details: [
       "Очаг согревает комнату уже одним своим присутствием. Кто бы ни оказался перед вами — незнакомец, близкий друг, человек, с которым у вас, казалось бы, нет ничего общего, — все получают одно и то же: терпение, уважение и искреннее предложение помочь. Именно поэтому консультирование, преподавание и наставничество так часто находят людей на этом пути, а не наоборот.",
       "Этот инстинкт распространяется дальше вашего круга. Поддержать чью-то правоту, встать за того, кого игнорируют, или просто первым заметить, что человеку нужна помощь — это кажется вам не добродетелью, а само собой разумеющимся.",
@@ -131,7 +131,7 @@ window.I18N.data.ru = {
     strengths: ["Острый аналитический ум", "Комфортно в одиночестве", "Глубокое, сосредоточенное изучение", "Доверяет интуиции"],
     challenges: ["Замыкается в себе", "Слишком долго обдумывает решения", "Тщательно охраняет эмоции"],
     compatible: [1, 5, 11],
-    figures: ["Voltaire", "Louis Pasteur", "Winston Churchill", "John F. Kennedy", "Marilyn Monroe", "Stephen Hawking", "Princess Diana", "Elon Musk"],
+    figures: ["Voltaire", "Frederick Douglass", "Louis Pasteur", "Emily Dickinson", "Pyotr Tchaikovsky", "Marcel Proust", "Winston Churchill", "Golda Meir", "Barbara McClintock", "Josephine Baker", "Katharine Hepburn", "Fannie Lou Hamer", "John F. Kennedy", "Marilyn Monroe", "Fred Rogers", "Toni Morrison", "Ruth Bader Ginsburg", "Bruce Lee", "Muhammad Ali", "Stephen Hawking", "Freddie Mercury", "Antonio Banderas", "Princess Diana", "Julia Roberts", "Elon Musk", "Leonardo DiCaprio", "Novak Djokovic", "Taylor Swift"],
     details: [
       "Фонарь нужен для того, чтобы видеть, а не для толпы — вы склонны дольше обдумывать вопрос наедине с собой, чем обсуждать его вслух. Эту привычку спасает от простой интроверсии сочетание строгого анализа с интуицией, которая почти всегда оказывается права: вы редко довольствуетесь первым попавшимся объяснением.",
       "В интересующую тему вы идёте на глубину в своём темпе, но свод правил, не способный изменить позицию перед лицом новых доказательств, теряет вас быстро — будь то организованная религия или офисная политика. Одиночество для вас — не дефицит; это единственное условие, при котором мышление действительно проясняется.",
@@ -145,7 +145,7 @@ window.I18N.data.ru = {
     strengths: ["Стратегические амбиции", "Здравый смысл в работе с ресурсами", "Природная управленческая харизма", "Устойчивость перед неудачами"],
     challenges: ["Привязывает самооценку к результатам", "Может ставить работу выше людей", "Борьба за власть"],
     compatible: [2, 4, 22],
-    figures: ["Michelangelo", "Catherine the Great", "Ludwig van Beethoven", "Alexander Graham Bell", "Pablo Picasso", "Nelson Mandela", "Paul Newman", "Aretha Franklin"],
+    figures: ["Michelangelo", "Rembrandt", "Catherine the Great", "Ludwig van Beethoven", "Elizabeth Blackwell", "Harriet Tubman", "Andrew Carnegie", "Alexander Graham Bell", "Oscar Wilde", "Emmeline Pankhurst", "Rudyard Kipling", "Pablo Picasso", "Dorothy Day", "George Orwell", "Jonas Salk", "Nelson Mandela", "Rosalind Franklin", "James Baldwin", "Paul Newman", "Cesar Chavez", "Neil Armstrong", "Bob Dylan", "Aretha Franklin", "Barbra Streisand", "Martin Scorsese", "Aung San Suu Kyi", "Robin Williams", "Sandra Bullock", "Matt Damon", "Dwayne Johnson"],
     details: [
       "Весы взвешивают усилие против результата, и вы склонны оценивать свою жизнь так же — чем крупнее цель, тем больше значит её действительное достижение. Деньги и статус не являются для вас самой целью — скорее квитанцией, подтверждающей, что работа была сделана.",
       "Получать приказы от того, кого вы не уважаете, почти невыносимо. Вы ведёте так же естественно, как дышите, поэтому оспорить чужой авторитет для вас почти рефлекторно — даже когда подчинение явно обошлось бы дешевле. Медленный урок состоит в том, что любые отношения, включая отношения с начальником, по-прежнему работают на взаимном обмене, а не только на вашей правоте.",
@@ -159,7 +159,7 @@ window.I18N.data.ru = {
     strengths: ["Глубокая эмпатия", "Идеализм широкого охвата", "Щедр временем и ресурсами", "Мудрость взгляда"],
     challenges: ["Трудно отпускать", "Склонность к мученичеству", "Разочарование в эгоизме других"],
     compatible: [3, 6, 33],
-    figures: ["Gustave Flaubert", "Mahatma Gandhi", "Carl Jung", "Virginia Woolf", "Mother Teresa", "Elvis Presley", "Bob Marley", "Malala Yousafzai"],
+    figures: ["Sojourner Truth", "Henry David Thoreau", "Maria Mitchell", "Gustave Flaubert", "Louisa May Alcott", "John Muir", "John D. Rockefeller", "Anton Chekhov", "Mahatma Gandhi", "Albert Schweitzer", "Carl Jung", "Virginia Woolf", "Khalil Gibran", "Zora Neale Hurston", "Marian Anderson", "Mother Teresa", "Jimmy Carter", "Elvis Presley", "Jimi Hendrix", "Bob Marley", "Prince", "Jim Carrey", "Whitney Houston", "Alicia Keys", "Serena Williams", "Ariana Grande", "Malala Yousafzai"],
     details: [
       "Горизонт зарабатывается тем, что идёшь к нему, — и ваша особая мудрость устроена так же: не заимствованная философия, а осадок пережитого опыта, из которого вышли с другой стороны. Люди опираются на вас именно поэтому, и вы обычно позволяете им — потому что то, что вы знаете, действительно помогает.",
       "Тяга к чему-то большему, чем вы сами, — духовная, религиозная или просто стойкое внутреннее ощущение — нередко течёт под поверхностью, меньше как привычка, больше как балласт. Когда логика иссякает в разгар кризиса, именно это обычно вас удерживает.",
@@ -173,7 +173,7 @@ window.I18N.data.ru = {
     strengths: ["Обострённая интуиция", "Вдохновляет самим присутствием", "Видит паттерны, скрытые от других", "Визионерская эмпатия"],
     challenges: ["Нервная энергия, склонность к тревоге", "Ставит невозможно высокие стандарты", "Слишком остро воспринимает чужие эмоции"],
     compatible: [2, 7, 22],
-    figures: ["Julius Caesar", "Hans Christian Andersen", "Otto von Bismarck", "Jules Verne", "Booker T. Washington", "Beatrix Potter", "Coco Chanel", "Rosa Parks"],
+    figures: ["Julius Caesar", "Wolfgang Amadeus Mozart", "Hans Christian Andersen", "Otto von Bismarck", "Jules Verne", "Booker T. Washington", "Beatrix Potter", "Mary McLeod Bethune", "Coco Chanel", "Rosa Parks", "Bill Clinton", "Michael Jordan", "Michelle Obama", "David Beckham"],
     details: [
       "Зеркало отражает то, что обычно невидимо, — и именно так работает ваша интуиция: она считывает людей и ситуации на уровне, далеко выходящем за пределы обычных предчувствий, ближе к тому, что другие назвали бы шестым чувством. Смысл этого дара никогда не был в том, чтобы просто обладать им; он предназначен для служения кому-то кроме вас.",
       "Нести Мастер-число тяжелее, чем кажется, и 11 — не исключение: самосомнение и взвинченная нервная энергия склонны сопровождать этот путь, делая по-настоящему трудным доверие к тому, что вы воспринимаете, вместо постоянных сомнений в этом. Большая часть работы — именно это доверие, а не сама чуткость, которая никогда не была под вопросом.",
@@ -187,7 +187,7 @@ window.I18N.data.ru = {
     strengths: ["Превращает видение в структуру", "Действует в огромном масштабе", "Дисциплинированное исполнение", "Практический идеализм"],
     challenges: ["Сокрушительное самодавление", "Страх не соответствовать потенциалу", "Переоценивает масштаб задач"],
     compatible: [4, 8, 11],
-    figures: ["Harriet Beecher Stowe", "Mark Twain", "Rachel Carson", "Anne Sexton", "Dalai Lama", "Paul McCartney", "Will Smith", "Richard Branson"],
+    figures: ["Harriet Beecher Stowe", "Mark Twain", "Ida B. Wells", "Rachel Carson", "Anne Sexton", "Dalai Lama", "Paul McCartney", "Richard Branson", "Will Smith"],
     details: [
       "Чертёж стоит чего-то только тогда, когда воплощён, — и именно этот стандарт вы склонны применять к себе. Вы — число, наиболее способное превратить размытую мечту во что-то, внутри чего можно стоять. За этим стоит реальный груз: иногда кажется, что вам вручили дар, а теперь вы в долгу перед миром — должны построить что-то с его помощью, пусть на это и уходят годы.",
       "Вас отличает от других упорных работников не усердие, а масштаб — вы редко карабкаетесь по лестнице ради самого процесса; вы строите нечто, что переживёт вас. То же чувство долга может скиснуть в острый страх не дотянуться, и научиться сжигать этот страх как топливо, а не замирать под его весом, — это и есть большая часть задачи.",

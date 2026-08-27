@@ -47,7 +47,7 @@ window.I18N.data.zh = {
     strengths: ["自主行动", "原创思维", "压力下果断", "天然权威感"],
     challenges: ["对他人的节奏缺乏耐心", "容易陷入固执", "难以放手授权"],
     compatible: [3, 5, 7],
-    figures: ["Elizabeth I", "Napoleon Bonaparte", "Susan B. Anthony", "Nikola Tesla", "Walt Disney", "Martin Luther King Jr.", "Maya Angelou", "Steve Jobs"],
+    figures: ["Elizabeth I", "William Shakespeare", "Isaac Newton", "George Washington", "Napoleon Bonaparte", "Ada Lovelace", "Emily Brontë", "Karl Marx", "Herman Melville", "Walt Whitman", "Florence Nightingale", "Susan B. Anthony", "Leo Tolstoy", "Alfred Nobel", "Nikola Tesla", "Rabindranath Tagore", "Charlie Chaplin", "Ernest Hemingway", "Walt Disney", "Grace Hopper", "Maya Angelou", "Martin Luther King Jr.", "Wangari Maathai", "Jim Morrison", "Bruce Springsteen", "Steve Jobs", "Eminem", "LeBron James", "Lady Gaga"],
     details: [
       "火花从不等待许可。通常是你第一个举手、第一个交出草稿、第一个走进陌生房间——不是因为你无所畏惧，而是因为行动永远好过原地踏步地揣摩自己是否害怕。",
       "团队和亲密关系要你迁就别人的节奏，而这恰恰是这条路上最令你磨擦的部分。你宁愿独自拍板，也不愿反复协商，这让你能迅速攻城略地，却也容易让身边的人觉得自己不过是乘客，而非并肩的副驾驶。",
@@ -61,7 +61,7 @@ window.I18N.data.zh = {
     strengths: ["瞬间读懂氛围", "耐心调解者", "忠诚深厚", "注重细节"],
     challenges: ["回避冲突", "过度付出而牺牲自己", "独处时优柔寡断"],
     compatible: [4, 6, 8],
-    figures: ["Claude Monet", "Amelia Earhart", "Ella Fitzgerald", "Joe Biden", "Madonna", "Barack Obama", "Kobe Bryant", "Jennifer Lopez"],
+    figures: ["Elizabeth Cady Stanton", "Claude Monet", "Amelia Earhart", "Ella Fitzgerald", "Joe Biden", "Madonna", "Tony Robbins", "Barack Obama", "Jennifer Aniston", "Jennifer Lopez", "Kobe Bryant"],
     details: [
       "桥梁生来便是为了连接两端，这也是你生活的方式——几乎每一个选择，从工作到友谊，你都会衡量它是让人们更靠近还是更疏远。一段顺畅运转的关系，对你来说远比一段赢得漂亮的关系更重要。",
       "磨损往往悄然而至。你宁愿咽下一句抱怨，也不愿冒着制造紧张的风险；该争取的事你也会沉默，因为开口要求感觉像是挑起争端。日积月累，你往往是那个需求最后才被顾及的人——包括你自己的清单上。",
@@ -75,7 +75,7 @@ window.I18N.data.zh = {
     strengths: ["极具感召力的沟通者", "思维敏捷", "乐观的眼光", "艺术本能"],
     challenges: ["精力分散于多个项目", "用幽默回避沉重情绪", "情绪起伏较大"],
     compatible: [1, 5, 9],
-    figures: ["Jane Austen", "Charles Dickens", "Queen Victoria", "Franz Kafka", "Frida Kahlo", "Audrey Hepburn", "David Bowie", "Jackie Chan"],
+    figures: ["Andrew Jackson", "John Quincy Adams", "Jane Austen", "Charles Dickens", "Queen Victoria", "Anne Sullivan", "W.E.B. Du Bois", "Franz Kafka", "Frida Kahlo", "Indira Gandhi", "Shirley Chisholm", "Fidel Castro", "Thich Nhat Hanh", "Anne Frank", "Audrey Hepburn", "Wilma Mankiller", "David Bowie", "Hillary Clinton", "Jackie Chan", "John Travolta", "Chris Rock", "Vin Diesel", "Snoop Dogg", "Katy Perry"],
     details: [
       "缪斯能把几乎任何事情变成素材——糟糕的一天化为精彩的故事，一个随机的念头化为值得记录的文字。语言对你来说是轻而易举的事，所以走在这条路上的许多人，往往在毫无预谋的情况下，就站上了舞台、出现在镜头前或拥有了署名。",
       "吸引人很容易，留住人才是难题。你宁愿让对话保持轻松流动，也不愿坐在沉重的情绪里，而一段长久的承诺有时会让你感觉像是把所有其他值得探索的可能都圈了出去。",
@@ -89,7 +89,7 @@ window.I18N.data.zh = {
     strengths: ["坚韧的工作精神", "压力下可靠稳重", "有条不紊的规划者", "忠于承诺"],
     challenges: ["对流程过于固执", "抗拒突如其来的变化", "容易过度工作至精疲力竭"],
     compatible: [2, 6, 8],
-    figures: ["Leonardo da Vinci", "Sitting Bull", "Marie Curie", "Sigmund Freud", "Harvey Milk", "Clint Eastwood", "Oprah Winfrey", "Bill Gates"],
+    figures: ["Leonardo da Vinci", "Sarah Josepha Hale", "Sitting Bull", "Sigmund Freud", "Marie Curie", "Guglielmo Marconi", "Frances Perkins", "Che Guevara", "Clint Eastwood", "Harvey Milk", "Oprah Winfrey", "Bill Gates", "Demi Moore", "Kim Kardashian"],
     details: [
       "基石默默承担重量，不需要宣告。你在房间里很少是声音最大的那个，却往往是所有人暗暗依赖的那个——因为你遇到挫折时会有条理地应对而非大张旗鼓，然后继续前行。",
       "这种对方法的信任，经年积累，也形成了上限所在。一旦你认定某件事该怎么做，更好的方式往往很难得到你的门。让你可靠的那份纪律，同样容易让你难以接受更新。",
@@ -103,7 +103,7 @@ window.I18N.data.zh = {
     strengths: ["即兴适应", "充满感染力的好奇心", "面对变化无所畏惧", "技能广泛"],
     challenges: ["承诺让你感到束缚", "躁动，容易感到无聊", "冲动决策"],
     compatible: [1, 3, 7],
-    figures: ["Thomas Jefferson", "Vincent van Gogh", "Helen Keller", "Franklin D. Roosevelt", "Louis Armstrong", "Malcolm X", "Steven Spielberg", "Beyoncé"],
+    figures: ["Benjamin Franklin", "Thomas Jefferson", "Simón Bolívar", "Abraham Lincoln", "Charles Darwin", "Frédéric Chopin", "Søren Kierkegaard", "James Clerk Maxwell", "Vincent van Gogh", "Helen Keller", "Franklin D. Roosevelt", "Georgia O'Keeffe", "Clark Gable", "Louis Armstrong", "Malcolm X", "Steven Spielberg", "Denzel Washington", "J.K. Rowling", "Jay-Z", "Angelina Jolie", "Beyoncé", "Mark Zuckerberg", "Bruno Mars"],
     details: [
       "风不会在一个方向停留太久。你是在实践中学习的人，而不是先规划好再行动；一件事一旦停止给你带来新东西，你内心的某个部分就已经在扫描下一个值得追寻的目标了。",
       "同样的躁动，让你很容易结交新朋友，却难以长久留住他们。在一段友谊或恋情的初期，你慷慨而令人兴奋，但想要离开的冲动往往在关系刚要深入的时候袭来——留下来，需要你真正刻意地努力。",
@@ -117,7 +117,7 @@ window.I18N.data.zh = {
     strengths: ["天生的照料者", "强烈的正义感", "凝聚社群", "可靠的定海神针"],
     challenges: ["承担过多责任", "以'为你好'为由控制他人", "忽视自身需求"],
     compatible: [2, 4, 9],
-    figures: ["James Madison", "Eleanor Roosevelt", "Albert Einstein", "Thomas Edison", "Agatha Christie", "Duke Ellington", "John Lennon", "Stevie Wonder"],
+    figures: ["Joan of Arc", "Galileo Galilei", "James Madison", "Elizabeth Fry", "Lucretia Mott", "Thomas Edison", "Albert Einstein", "Eleanor Roosevelt", "D. H. Lawrence", "Agatha Christie", "Charles de Gaulle", "Dwight D. Eisenhower", "Ho Chi Minh", "Duke Ellington", "Alan Turing", "Bayard Rustin", "Warren Buffett", "Jane Goodall", "Barbara Jordan", "John Lennon", "Neil Young", "Stevie Wonder"],
     details: [
       "炉火仅凭存在便能温暖一个房间。无论站在你面前的是陌生人、挚友还是平日里毫无共同点的人，你对待他们的方式往往如出一辙：耐心、尊重，以及真诚的帮助——这也正是为什么辅导、教育和指导工作往往是主动找上这条路上的人，而非他们主动寻觅。",
       "这份本能延伸到你自己的圈子之外。为某个事业挺身而出，为被忽视的人发声，或只是注意到某人需要帮助——对你而言这不像是慷慨，更像是顺理成章的事。",
@@ -131,7 +131,7 @@ window.I18N.data.zh = {
     strengths: ["敏锐的分析思维", "独处时自在", "专注而深入的钻研", "信任直觉"],
     challenges: ["退缩回避他人", "过度思考决策", "严密守护自己的情感"],
     compatible: [1, 5, 11],
-    figures: ["Voltaire", "Louis Pasteur", "Winston Churchill", "John F. Kennedy", "Marilyn Monroe", "Stephen Hawking", "Princess Diana", "Elon Musk"],
+    figures: ["Voltaire", "Frederick Douglass", "Louis Pasteur", "Emily Dickinson", "Pyotr Tchaikovsky", "Marcel Proust", "Winston Churchill", "Golda Meir", "Barbara McClintock", "Josephine Baker", "Katharine Hepburn", "Fannie Lou Hamer", "John F. Kennedy", "Marilyn Monroe", "Fred Rogers", "Toni Morrison", "Ruth Bader Ginsburg", "Bruce Lee", "Muhammad Ali", "Stephen Hawking", "Freddie Mercury", "Antonio Banderas", "Princess Diana", "Julia Roberts", "Elon Musk", "Leonardo DiCaprio", "Novak Djokovic", "Taylor Swift"],
     details: [
       "灯笼是用来照路的，而不是用来吸引人群的——你倾向于花更多时间在内心独自翻转一个问题，而不是大声讲出来讨论。让这个习惯变得有用而不仅仅是内向的，是你将严密的分析与通常准确的直觉结合在一起，所以你很少止步于第一个出现的解释。",
       "你愿意按自己的方式深入某个领域，但一套遇到新证据时无法弯曲的规则很快就会让你失去兴趣——无论是宗教教条还是办公室规程都一样。独处对你而言不是欠缺，而是你的思维真正清晰的唯一条件。",
@@ -145,7 +145,7 @@ window.I18N.data.zh = {
     strengths: ["战略性野心", "对资源的良好判断", "天然的领导气场", "挫折中的韧性"],
     challenges: ["将自我价值与结果挂钩", "可能将工作置于人情之上", "权力争夺"],
     compatible: [2, 4, 22],
-    figures: ["Michelangelo", "Catherine the Great", "Ludwig van Beethoven", "Alexander Graham Bell", "Pablo Picasso", "Nelson Mandela", "Paul Newman", "Aretha Franklin"],
+    figures: ["Michelangelo", "Rembrandt", "Catherine the Great", "Ludwig van Beethoven", "Elizabeth Blackwell", "Harriet Tubman", "Andrew Carnegie", "Alexander Graham Bell", "Oscar Wilde", "Emmeline Pankhurst", "Rudyard Kipling", "Pablo Picasso", "Dorothy Day", "George Orwell", "Jonas Salk", "Nelson Mandela", "Rosalind Franklin", "James Baldwin", "Paul Newman", "Cesar Chavez", "Neil Armstrong", "Bob Dylan", "Aretha Franklin", "Barbra Streisand", "Martin Scorsese", "Aung San Suu Kyi", "Robin Williams", "Sandra Bullock", "Matt Damon", "Dwayne Johnson"],
     details: [
       "天秤衡量付出与回报，你对自己人生的评分方式也如出一辙——目标越大，真正实现它就越有意义。金钱和地位对你而言并非真正的目的，而更像是一张证明工作已经完成的收据。",
       "被一个你不尊重的人指手画脚，对你来说几乎难以忍受。领导对你来说像呼吸一样自然，所以对权威的反弹几乎是本能，即便顺着走显然代价更小。更需要时间学会的是：每一段关系，包括和上司的关系，都依然建立在给予与接受之上，而不仅仅是你的判断正确。",
@@ -159,7 +159,7 @@ window.I18N.data.zh = {
     strengths: ["深刻的同理心", "宏观的理想主义", "慷慨地给予时间与资源", "深远的智慧"],
     challenges: ["难以放手", "殉道者倾向", "对他人自私感到失望"],
     compatible: [3, 6, 33],
-    figures: ["Gustave Flaubert", "Mahatma Gandhi", "Carl Jung", "Virginia Woolf", "Mother Teresa", "Elvis Presley", "Bob Marley", "Malala Yousafzai"],
+    figures: ["Sojourner Truth", "Henry David Thoreau", "Maria Mitchell", "Gustave Flaubert", "Louisa May Alcott", "John Muir", "John D. Rockefeller", "Anton Chekhov", "Mahatma Gandhi", "Albert Schweitzer", "Carl Jung", "Virginia Woolf", "Khalil Gibran", "Zora Neale Hurston", "Marian Anderson", "Mother Teresa", "Jimmy Carter", "Elvis Presley", "Jimi Hendrix", "Bob Marley", "Prince", "Jim Carrey", "Whitney Houston", "Alicia Keys", "Serena Williams", "Ariana Grande", "Malala Yousafzai"],
     details: [
       "地平线是走向它才能抵达的，你那种独特的智慧也是如此——不是借来的哲学，而是真正经历过某些事、并从另一端走出来之后留下的沉淀。人们依赖你，正是出于这个原因，而你往往会接受这份依赖，因为你所知道的确实能帮到人。",
       "一种指向比自身更宏大之物的牵引——无论是灵性的、宗教的，还是强烈的直觉感——往往在这条路的表面之下流淌，与其说是一种习惯，不如说是一种压舱石。当危机中途逻辑耗尽时，通常就是它让你稳住。",
@@ -173,7 +173,7 @@ window.I18N.data.zh = {
     strengths: ["超凡的直觉", "以存在本身激励他人", "看见他人忽略的规律", "有远见的共情力"],
     challenges: ["神经质的能量，易焦虑", "对自己设置不可能的高标准", "对他人情绪感知过于强烈"],
     compatible: [2, 7, 22],
-    figures: ["Julius Caesar", "Hans Christian Andersen", "Otto von Bismarck", "Jules Verne", "Booker T. Washington", "Beatrix Potter", "Coco Chanel", "Rosa Parks"],
+    figures: ["Julius Caesar", "Wolfgang Amadeus Mozart", "Hans Christian Andersen", "Otto von Bismarck", "Jules Verne", "Booker T. Washington", "Beatrix Potter", "Mary McLeod Bethune", "Coco Chanel", "Rosa Parks", "Bill Clinton", "Michael Jordan", "Michelle Obama", "David Beckham"],
     details: [
       "镜子反映通常不可见的东西，这也接近于你的直觉所做的——对人和情境的感知远超普通的直觉，更近乎他人所说的第六感。这份礼物的意义从来不只是拥有它；它生来就是为了服务于你自己以外的人。",
       "承载大师数是一份比外表看起来更沉重的负担，11号也不例外——自我怀疑与一种紧绷、焦虑的能量往往会笼罩这条路，让你真的很难相信自己所感知到的，而不是反复质疑它。这条路上大部分的工作就在于这份信任，而不是感知力本身——那从来都不是问题所在。",
@@ -187,7 +187,7 @@ window.I18N.data.zh = {
     strengths: ["将愿景转化为结构", "在宏大规模上运作", "严谨的执行力", "务实的理想主义"],
     challenges: ["自我施加的巨大压力", "害怕辜负潜能", "项目范围过度扩张"],
     compatible: [4, 8, 11],
-    figures: ["Harriet Beecher Stowe", "Mark Twain", "Rachel Carson", "Anne Sexton", "Dalai Lama", "Paul McCartney", "Will Smith", "Richard Branson"],
+    figures: ["Harriet Beecher Stowe", "Mark Twain", "Ida B. Wells", "Rachel Carson", "Anne Sexton", "Dalai Lama", "Paul McCartney", "Richard Branson", "Will Smith"],
     details: [
       "蓝图只有在建成之后才有价值，这也是你倾向于衡量自己的标准——这个数字是最有能力将模糊的梦想变成你真正可以站在其中的东西的。它也确实有分量：感觉像是你被赋予了一份礼物，而你现在欠世界一个用它建造出来的成果，即便弄清楚那是什么要花上数年时间。",
       "让你与其他努力工作者区别开来的，不是付出的程度，而是格局——你很少只是为了爬梯子而爬，你是在朝着一个超越你自身的东西建造。同样的使命感也可能变质为一种强烈的害怕不达标的恐惧，学会把那份恐惧当作燃料燃烧，而不是在它之下冻结，是这份工作的核心。",

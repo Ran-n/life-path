@@ -47,7 +47,7 @@ window.I18N.data.gl = {
     strengths: ["Iniciativa propia", "Pensamento orixinal", "Decidido baixo presión", "Autoridade natural"],
     challenges: ["Impaciencia co ritmo alleo", "Pode derivar en teimosía", "Cústalle delegar"],
     compatible: [3, 5, 7],
-    figures: ["Elizabeth I", "Napoleon Bonaparte", "Susan B. Anthony", "Nikola Tesla", "Walt Disney", "Martin Luther King Jr.", "Maya Angelou", "Steve Jobs"],
+    figures: ["Elizabeth I", "William Shakespeare", "Isaac Newton", "George Washington", "Napoleon Bonaparte", "Ada Lovelace", "Emily Brontë", "Karl Marx", "Herman Melville", "Walt Whitman", "Florence Nightingale", "Susan B. Anthony", "Leo Tolstoy", "Alfred Nobel", "Nikola Tesla", "Rabindranath Tagore", "Charlie Chaplin", "Ernest Hemingway", "Walt Disney", "Grace Hopper", "Maya Angelou", "Martin Luther King Jr.", "Wangari Maathai", "Jim Morrison", "Bruce Springsteen", "Steve Jobs", "Eminem", "LeBron James", "Lady Gaga"],
     details: [
       "A Faísca non agarda permiso. Case sempre es ti quen levanta a man primeiro, quen entrega o borrador antes de que estea perfecto, ou quen entra na sala descoñecida sen que ninguén o pedise — non porque non sintas medo, senón porque avanzar sempre gaña sobre quedarse quieto mentres decides se o tes.",
       "Os equipos e as relacións pídente que afrouxes o paso ao ritmo doutra persoa, e aí é onde o camiño raspa. Prefires tomar unha decisión en solitario antes que negociala, o que che abre moito terreo rápido pero pode deixar a xente á túa volta a sentirse pasaxeira en lugar de copiloto.",
@@ -61,7 +61,7 @@ window.I18N.data.gl = {
     strengths: ["Le o ambiente ao instante", "Mediador paciente", "Profundamente leal", "Atento aos detalles"],
     challenges: ["Evita o conflito", "Entrégase en exceso a costa propia", "Indeciso en solitario"],
     compatible: [4, 6, 8],
-    figures: ["Claude Monet", "Amelia Earhart", "Ella Fitzgerald", "Joe Biden", "Madonna", "Barack Obama", "Kobe Bryant", "Jennifer Lopez"],
+    figures: ["Elizabeth Cady Stanton", "Claude Monet", "Amelia Earhart", "Ella Fitzgerald", "Joe Biden", "Madonna", "Tony Robbins", "Barack Obama", "Jennifer Aniston", "Jennifer Lopez", "Kobe Bryant"],
     details: [
       "A Ponte existe para unir dúas beiras, e así é como tendes a vivir — sopesando case cada decisión, dun traballo a unha amizade, por se achega as persoas ou as afasta. Unha relación que funciona ben pesa máis para ti que unha que simplemente gaña.",
       "O desgaste aparece en silencio. Tragas unha queixa antes de arriscarte a crear tensión, ou deixas sen pronunciar unha petición merecida porque pedila se sente como buscar pelexa. Cos anos, ese hábito pode converterte no último da lista de persoas cuxas necesidades se atenden — incluída a túa propia lista.",
@@ -75,7 +75,7 @@ window.I18N.data.gl = {
     strengths: ["Comunicador magnético", "Enxeño rápido", "Optimismo natural", "Instinto artístico"],
     challenges: ["Dispersa o foco en demasiados proxectos", "Usa o humor para esquivar emocións difíciles", "Propenso a cambios de humor"],
     compatible: [1, 5, 9],
-    figures: ["Jane Austen", "Charles Dickens", "Queen Victoria", "Franz Kafka", "Frida Kahlo", "Audrey Hepburn", "David Bowie", "Jackie Chan"],
+    figures: ["Andrew Jackson", "John Quincy Adams", "Jane Austen", "Charles Dickens", "Queen Victoria", "Anne Sullivan", "W.E.B. Du Bois", "Franz Kafka", "Frida Kahlo", "Indira Gandhi", "Shirley Chisholm", "Fidel Castro", "Thich Nhat Hanh", "Anne Frank", "Audrey Hepburn", "Wilma Mankiller", "David Bowie", "Hillary Clinton", "Jackie Chan", "John Travolta", "Chris Rock", "Vin Diesel", "Snoop Dogg", "Katy Perry"],
     details: [
       "A Musa converte case calquera cousa en material — un mal día convértese nunha boa historia, un pensamento solto convértese nunha frase que vale a pena escribir. As palabras saíenche con facilidade, e por iso tanta xente neste camiño acaba nun escenario, diante dunha cámara ou detrás dunha sinatura sen telo planeado.",
       "Atraer a xente é a parte doada; mantela preto é a máis difícil. Prefires que unha conversa sexa divertida e fluída antes de quedarte dentro de algo pesado, e un compromiso longo pode comezar a sentirse como se pechase todas as demais posibilidades que aínda quedan por explorar.",
@@ -89,7 +89,7 @@ window.I18N.data.gl = {
     strengths: ["Ética de traballo incansable", "Fiable baixo presión", "Planificador metódico", "Leal aos seus compromisos"],
     challenges: ["Ríxido co proceso", "Resistente ao cambio repentino", "Pode traballar en exceso ata o esgotamento"],
     compatible: [2, 6, 8],
-    figures: ["Leonardo da Vinci", "Sitting Bull", "Marie Curie", "Sigmund Freud", "Harvey Milk", "Clint Eastwood", "Oprah Winfrey", "Bill Gates"],
+    figures: ["Leonardo da Vinci", "Sarah Josepha Hale", "Sitting Bull", "Sigmund Freud", "Marie Curie", "Guglielmo Marconi", "Frances Perkins", "Che Guevara", "Clint Eastwood", "Harvey Milk", "Oprah Winfrey", "Bill Gates", "Demi Moore", "Kim Kardashian"],
     details: [
       "Os Alicerces soportan peso sen necesidade de anuncialo. Raramente es a presenza máis ruidosa nunha sala, pero a miúdo es aquilo en que todos os demais confían en silencio, porque procesas un contratemps de forma metódica en lugar de dramática e despois simplemente segues adiante.",
       "Esa confianza no método, construída ao longo dos anos, é tamén onde está o teito. Unha vez que decidiste como debe facerse algo, un xeito mellor ten difícil pasar pola porta — a mesma disciplina que te fai fiable pode igualmente facerte difícil de actualizar.",
@@ -103,7 +103,7 @@ window.I18N.data.gl = {
     strengths: ["Adáptase sobre a marcha", "Curiosidade magnética", "Sen medo ao cambio", "Amplo abano de habilidades"],
     challenges: ["O compromiso resúltalle asfixiante", "Inquedo, abúrrese con facilidade", "Decisións impulsivas"],
     compatible: [1, 3, 7],
-    figures: ["Thomas Jefferson", "Vincent van Gogh", "Helen Keller", "Franklin D. Roosevelt", "Louis Armstrong", "Malcolm X", "Steven Spielberg", "Beyoncé"],
+    figures: ["Benjamin Franklin", "Thomas Jefferson", "Simón Bolívar", "Abraham Lincoln", "Charles Darwin", "Frédéric Chopin", "Søren Kierkegaard", "James Clerk Maxwell", "Vincent van Gogh", "Helen Keller", "Franklin D. Roosevelt", "Georgia O'Keeffe", "Clark Gable", "Louis Armstrong", "Malcolm X", "Steven Spielberg", "Denzel Washington", "J.K. Rowling", "Jay-Z", "Angelina Jolie", "Beyoncé", "Mark Zuckerberg", "Bruno Mars"],
     details: [
       "O Vento non se queda moito tempo nunha soa dirección. Aprendes facendo, non planificando de antemán, e no momento en que algo deixa de ensinarte algo novo, unha parte de ti xa está buscando a seguinte cousa que mereza a pena perseguir.",
       "Esa mesma inquedanza fai que coñecer xente nova sexa doado e mantela preto sexa difícil. Es xeneroso e emocionante ao comezo dunha amizade ou un romance, pero o impulso de seguir adiante pode chegar xusto cando as cousas están a piques de volverse profundas — e quedarse máis alá dese punto esíxeche un esforzo real e deliberado.",
@@ -117,7 +117,7 @@ window.I18N.data.gl = {
     strengths: ["Coidador nato", "Forte sentido da xustiza", "Constrúe comunidade", "Áncora de confianza"],
     challenges: ["Asume demasiada responsabilidade", "Pode ser controlador 'polo seu ben'", "Descuida as súas propias necesidades"],
     compatible: [2, 4, 9],
-    figures: ["James Madison", "Eleanor Roosevelt", "Albert Einstein", "Thomas Edison", "Agatha Christie", "Duke Ellington", "John Lennon", "Stevie Wonder"],
+    figures: ["Joan of Arc", "Galileo Galilei", "James Madison", "Elizabeth Fry", "Lucretia Mott", "Thomas Edison", "Albert Einstein", "Eleanor Roosevelt", "D. H. Lawrence", "Agatha Christie", "Charles de Gaulle", "Dwight D. Eisenhower", "Ho Chi Minh", "Duke Ellington", "Alan Turing", "Bayard Rustin", "Warren Buffett", "Jane Goodall", "Barbara Jordan", "John Lennon", "Neil Young", "Stevie Wonder"],
     details: [
       "O Fogar quenta unha habitación con só estar nela. Quen estea diante de ti — un descoñecido, un amigo próximo, alguén con quen normalmente non terías nada en común — tende a recibir de ti o mesmo trato: paciencia, respecto e unha oferta xenuína de axuda, e por iso o asesoramento, o ensino e a mentoría tan a miúdo atopan as persoas neste camiño, e non ao revés.",
       "Ese instinto esténdese máis alá do teu círculo próximo. Aparecer por unha causa, apoiar a alguén que está a ser ignorado, ou simplemente ser quen se decata de que unha persoa necesita axuda parécete menos xenerosidade que a reacción máis obvia.",
@@ -131,7 +131,7 @@ window.I18N.data.gl = {
     strengths: ["Mente analítica aguda", "Cómodo en soidade", "Estudo profundo e concentrado", "Confía na intuición"],
     challenges: ["Retírase dos demais", "Sobreanálise das decisións", "Protexe as súas emocións"],
     compatible: [1, 5, 11],
-    figures: ["Voltaire", "Louis Pasteur", "Winston Churchill", "John F. Kennedy", "Marilyn Monroe", "Stephen Hawking", "Princess Diana", "Elon Musk"],
+    figures: ["Voltaire", "Frederick Douglass", "Louis Pasteur", "Emily Dickinson", "Pyotr Tchaikovsky", "Marcel Proust", "Winston Churchill", "Golda Meir", "Barbara McClintock", "Josephine Baker", "Katharine Hepburn", "Fannie Lou Hamer", "John F. Kennedy", "Marilyn Monroe", "Fred Rogers", "Toni Morrison", "Ruth Bader Ginsburg", "Bruce Lee", "Muhammad Ali", "Stephen Hawking", "Freddie Mercury", "Antonio Banderas", "Princess Diana", "Julia Roberts", "Elon Musk", "Leonardo DiCaprio", "Novak Djokovic", "Taylor Swift"],
     details: [
       "O Farol serve para iluminar, non para congregar multitudes — tendes a darlle máis voltas a unha pregunta en privado que a falala en voz alta. O que converte ese hábito en algo útil en lugar de simplemente introvertido é combinar a análise rigorosa cun instinto que case sempre acerta, polo que raramente te conformas coa primeira explicación que aparece.",
       "Podes ir moi fondo nun tema cando o decides ti, pero un regulamento que non se dobra ante nova evidencia pérdete axiña — tanto na relixión organizada como na política de oficina. O tempo en soidade non é un déficit para ti; é a única condición baixo a cal o teu pensamento realmente se aclara.",
@@ -145,7 +145,7 @@ window.I18N.data.gl = {
     strengths: ["Ambición estratéxica", "Bo xuízo cos recursos", "Presenza executiva natural", "Resiliente ante os contratempos"],
     challenges: ["Liga a autoestima aos resultados", "Pode priorizar o traballo sobre as persoas", "Loitas de poder"],
     compatible: [2, 4, 22],
-    figures: ["Michelangelo", "Catherine the Great", "Ludwig van Beethoven", "Alexander Graham Bell", "Pablo Picasso", "Nelson Mandela", "Paul Newman", "Aretha Franklin"],
+    figures: ["Michelangelo", "Rembrandt", "Catherine the Great", "Ludwig van Beethoven", "Elizabeth Blackwell", "Harriet Tubman", "Andrew Carnegie", "Alexander Graham Bell", "Oscar Wilde", "Emmeline Pankhurst", "Rudyard Kipling", "Pablo Picasso", "Dorothy Day", "George Orwell", "Jonas Salk", "Nelson Mandela", "Rosalind Franklin", "James Baldwin", "Paul Newman", "Cesar Chavez", "Neil Armstrong", "Bob Dylan", "Aretha Franklin", "Barbra Streisand", "Martin Scorsese", "Aung San Suu Kyi", "Robin Williams", "Sandra Bullock", "Matt Damon", "Dwayne Johnson"],
     details: [
       "A Balanza pesa o esforzo fronte ao resultado, e tendes a xulgar a túa propia vida da mesma maneira — canto maior é o obxectivo, máis significa alcanzalo de verdade. O diñeiro e o estatus non son realmente a meta para ti, senón o recibo que demostra que o traballo ocorreu.",
       "Que alguén a quen non respectas che diga o que tes que facer é case intolerable. Lideras coa mesma naturalidade coa que respiras, polo que enfrontarte á autoridade é case automático para ti, aínda que ceder claramente custase menos. A lección máis lenta é que toda relación, incluída a dun xefe, funciona co dar e o recibir, non só con que teñas razón.",
@@ -159,7 +159,7 @@ window.I18N.data.gl = {
     strengths: ["Empatía profunda", "Idealismo de gran alcance", "Xeneroso co tempo e os recursos", "Perspectiva sabia"],
     challenges: ["Cústalle soltar", "Tendencias ao martirio", "Decepciónase co egoísmo alleo"],
     compatible: [3, 6, 33],
-    figures: ["Gustave Flaubert", "Mahatma Gandhi", "Carl Jung", "Virginia Woolf", "Mother Teresa", "Elvis Presley", "Bob Marley", "Malala Yousafzai"],
+    figures: ["Sojourner Truth", "Henry David Thoreau", "Maria Mitchell", "Gustave Flaubert", "Louisa May Alcott", "John Muir", "John D. Rockefeller", "Anton Chekhov", "Mahatma Gandhi", "Albert Schweitzer", "Carl Jung", "Virginia Woolf", "Khalil Gibran", "Zora Neale Hurston", "Marian Anderson", "Mother Teresa", "Jimmy Carter", "Elvis Presley", "Jimi Hendrix", "Bob Marley", "Prince", "Jim Carrey", "Whitney Houston", "Alicia Keys", "Serena Williams", "Ariana Grande", "Malala Yousafzai"],
     details: [
       "O Horizonte gánase camiñando cara a el, e así é tamén a túa sabedoría particular — menos filosofía prestada, máis o pouso de ter pasado realmente por algo e ter saído ao outro lado. A xente acaba apoiándose en ti exactamente por iso, e ti adoitas permitirllo, porque o que sabes xenuinamente axuda.",
       "Unha atracción cara a algo máis grande ca ti — espiritual, relixioso, ou simplemente un forte presentimento — a miúdo corre por baixo da superficie, menos como hábito que como lastre. Cando a lóxica se esgota no medio dunha crise, iso é o que adoita estabilizarte.",
@@ -173,7 +173,7 @@ window.I18N.data.gl = {
     strengths: ["Intuición elevada", "Inspira coa súa presenza", "Ve patróns que outros non perciben", "Empatía visionaria"],
     challenges: ["Enerxía nerviosa, propensa á ansiedade", "Fíxase estándares imposibles", "Absorbe as emocións alleas con demasiada intensidade"],
     compatible: [2, 7, 22],
-    figures: ["Julius Caesar", "Hans Christian Andersen", "Otto von Bismarck", "Jules Verne", "Booker T. Washington", "Beatrix Potter", "Coco Chanel", "Rosa Parks"],
+    figures: ["Julius Caesar", "Wolfgang Amadeus Mozart", "Hans Christian Andersen", "Otto von Bismarck", "Jules Verne", "Booker T. Washington", "Beatrix Potter", "Mary McLeod Bethune", "Coco Chanel", "Rosa Parks", "Bill Clinton", "Michael Jordan", "Michelle Obama", "David Beckham"],
     details: [
       "O Espello reflicte o que normalmente é invisible, e iso é o que fan os teus instintos — unha lectura de persoas e situacións que vai moito máis alá dos presentimentos ordinarios, máis preto do que outros poderían chamar un sexto sentido. O propósito dese don nunca foi só telo; está pensado para poñerse ao servizo de alguén máis.",
       "Cargar cun Número Mestre pesa máis do que parece, e o 11 non é excepción — a dúbida de un mesmo e unha enerxía nerviosa e tensa tenden a acompañar este camiño, facendo xenuinamente difícil confiar no que percibes en lugar de cuestionalo. A maior parte do traballo é esa confianza, non a sensibilidade en si, que nunca estivo realmente en dúbida.",
@@ -187,7 +187,7 @@ window.I18N.data.gl = {
     strengths: ["Converte a visión en estrutura", "Opera a gran escala", "Execución disciplinada", "Idealismo práctico"],
     challenges: ["Presión autoimpostada esmagadora", "Medo a non estar á altura do potencial", "Excédese no alcance"],
     compatible: [4, 8, 11],
-    figures: ["Harriet Beecher Stowe", "Mark Twain", "Rachel Carson", "Anne Sexton", "Dalai Lama", "Paul McCartney", "Will Smith", "Richard Branson"],
+    figures: ["Harriet Beecher Stowe", "Mark Twain", "Ida B. Wells", "Rachel Carson", "Anne Sexton", "Dalai Lama", "Paul McCartney", "Richard Branson", "Will Smith"],
     details: [
       "O Plano só vale algo unha vez que está construído, e ese é o estándar ao que tendes a someterte — o número máis capaz de converter un soño difuso en algo dentro do que podes pararte. Hai un peso real niso tamén: pode sentirse como se che entregasen un don co que agora lle debes algo construído ao mundo, aínda que leve anos descubrir que.",
       "O que te diferenza doutros traballadores esforzados non é o empeño, senón a escala — raramente escalar unha escaleira simplemente por escalala; construís cara a algo que te sobreviva. Ese mesmo sentido de obriga pode agriarse nun medo agudo a quedarse curto, e aprender a queimar ese medo como combustible en lugar de paralizarse baixo el é a maior parte do traballo.",

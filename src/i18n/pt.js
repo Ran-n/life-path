@@ -47,7 +47,7 @@ window.I18N.data.pt = {
     strengths: ["Iniciativa própria", "Pensamento original", "Decisivo sob pressão", "Autoridade natural"],
     challenges: ["Impaciência com o ritmo alheio", "Pode resvalar para a teimosia", "Dificuldade em delegar"],
     compatible: [3, 5, 7],
-    figures: ["Elizabeth I", "Napoleon Bonaparte", "Susan B. Anthony", "Nikola Tesla", "Walt Disney", "Martin Luther King Jr.", "Maya Angelou", "Steve Jobs"],
+    figures: ["Elizabeth I", "William Shakespeare", "Isaac Newton", "George Washington", "Napoleon Bonaparte", "Ada Lovelace", "Emily Brontë", "Karl Marx", "Herman Melville", "Walt Whitman", "Florence Nightingale", "Susan B. Anthony", "Leo Tolstoy", "Alfred Nobel", "Nikola Tesla", "Rabindranath Tagore", "Charlie Chaplin", "Ernest Hemingway", "Walt Disney", "Grace Hopper", "Maya Angelou", "Martin Luther King Jr.", "Wangari Maathai", "Jim Morrison", "Bruce Springsteen", "Steve Jobs", "Eminem", "LeBron James", "Lady Gaga"],
     details: [
       "A Faísca não pede licença. Quase sempre é você quem levanta a mão primeiro, quem entrega o rascunho antes de estar perfeito, ou quem entra na sala desconhecida sem que ninguém tenha pedido — não porque seja destemido, mas porque avançar sempre vence ficar parado enquanto você decide se tem medo.",
       "Equipes e relacionamentos pedem que você desacelere para o ritmo de outra pessoa, e é aí que o caminho aperta. Prefere tomar uma decisão sozinho a negociá-la, o que abre muito terreno rápido mas pode deixar as pessoas ao redor se sentindo passageiras em vez de copilotas.",
@@ -61,7 +61,7 @@ window.I18N.data.pt = {
     strengths: ["Lê o ambiente na hora", "Mediador paciente", "Profundamente leal", "Atento aos detalhes"],
     challenges: ["Evita conflitos", "Se doa demais às próprias custas", "Indeciso quando está sozinho"],
     compatible: [4, 6, 8],
-    figures: ["Claude Monet", "Amelia Earhart", "Ella Fitzgerald", "Joe Biden", "Madonna", "Barack Obama", "Kobe Bryant", "Jennifer Lopez"],
+    figures: ["Elizabeth Cady Stanton", "Claude Monet", "Amelia Earhart", "Ella Fitzgerald", "Joe Biden", "Madonna", "Tony Robbins", "Barack Obama", "Jennifer Aniston", "Jennifer Lopez", "Kobe Bryant"],
     details: [
       "A Ponte existe para ligar dois lados, e é assim que você tende a viver — pesando quase cada decisão, de um emprego a uma amizade, pelo que aproxima ou afasta as pessoas. Um relacionamento que funciona bem importa mais para você do que um que simplesmente vence.",
       "O desgaste aparece em silêncio. Você engole uma reclamação em vez de arriscar tensão, ou deixa um pedido merecido sem pronunciar porque insistir parece procurar briga. Com os anos, esse hábito pode fazer de você o último da lista de pessoas cujas necessidades são atendidas — incluindo a sua própria lista.",
@@ -75,7 +75,7 @@ window.I18N.data.pt = {
     strengths: ["Comunicador magnético", "Raciocínio rápido", "Otimismo genuíno", "Instinto artístico"],
     challenges: ["Dispersa o foco em muitos projetos", "Usa o humor para escapar de emoções difíceis", "Propenso a mudanças de humor"],
     compatible: [1, 5, 9],
-    figures: ["Jane Austen", "Charles Dickens", "Queen Victoria", "Franz Kafka", "Frida Kahlo", "Audrey Hepburn", "David Bowie", "Jackie Chan"],
+    figures: ["Andrew Jackson", "John Quincy Adams", "Jane Austen", "Charles Dickens", "Queen Victoria", "Anne Sullivan", "W.E.B. Du Bois", "Franz Kafka", "Frida Kahlo", "Indira Gandhi", "Shirley Chisholm", "Fidel Castro", "Thich Nhat Hanh", "Anne Frank", "Audrey Hepburn", "Wilma Mankiller", "David Bowie", "Hillary Clinton", "Jackie Chan", "John Travolta", "Chris Rock", "Vin Diesel", "Snoop Dogg", "Katy Perry"],
     details: [
       "A Musa transforma quase tudo em material — um dia ruim vira uma boa história, um pensamento solto vira uma frase que vale a pena escrever. As palavras saem com facilidade, por isso tantas pessoas neste caminho acabam num palco, diante de uma câmera ou por trás de uma assinatura sem ter planejado.",
       "Atrair pessoas é a parte fácil; mantê-las perto é a mais difícil. Prefere que uma conversa seja divertida e fluida a ficar dentro de algo pesado, e um compromisso longo pode começar a parecer que fecha todas as outras possibilidades que ainda estão por explorar.",
@@ -89,7 +89,7 @@ window.I18N.data.pt = {
     strengths: ["Ética de trabalho incansável", "Confiável sob pressão", "Planejador metódico", "Leal aos compromissos"],
     challenges: ["Rígido com o processo", "Resistente a mudanças repentinas", "Pode trabalhar até o esgotamento"],
     compatible: [2, 6, 8],
-    figures: ["Leonardo da Vinci", "Sitting Bull", "Marie Curie", "Sigmund Freud", "Harvey Milk", "Clint Eastwood", "Oprah Winfrey", "Bill Gates"],
+    figures: ["Leonardo da Vinci", "Sarah Josepha Hale", "Sitting Bull", "Sigmund Freud", "Marie Curie", "Guglielmo Marconi", "Frances Perkins", "Che Guevara", "Clint Eastwood", "Harvey Milk", "Oprah Winfrey", "Bill Gates", "Demi Moore", "Kim Kardashian"],
     details: [
       "O Alicerce sustenta peso sem precisar anunciá-lo. Raramente é a presença mais barulhenta numa sala, mas com frequência é aquilo em que todos os outros confiam em silêncio, porque você processa um revés de forma metódica em vez de dramática e simplesmente segue em frente.",
       "Essa confiança no método, construída ao longo dos anos, é também onde o teto fica. Depois que você decidiu como algo deve ser feito, uma maneira melhor tem dificuldade de passar pela porta — a mesma disciplina que o torna confiável pode igualmente torná-lo difícil de atualizar.",
@@ -103,7 +103,7 @@ window.I18N.data.pt = {
     strengths: ["Adapta-se na hora", "Curiosidade magnética", "Sem medo de mudanças", "Ampla gama de habilidades"],
     challenges: ["Compromisso parece sufocante", "Inquieto, entedia-se fácil", "Decisões impulsivas"],
     compatible: [1, 3, 7],
-    figures: ["Thomas Jefferson", "Vincent van Gogh", "Helen Keller", "Franklin D. Roosevelt", "Louis Armstrong", "Malcolm X", "Steven Spielberg", "Beyoncé"],
+    figures: ["Benjamin Franklin", "Thomas Jefferson", "Simón Bolívar", "Abraham Lincoln", "Charles Darwin", "Frédéric Chopin", "Søren Kierkegaard", "James Clerk Maxwell", "Vincent van Gogh", "Helen Keller", "Franklin D. Roosevelt", "Georgia O'Keeffe", "Clark Gable", "Louis Armstrong", "Malcolm X", "Steven Spielberg", "Denzel Washington", "J.K. Rowling", "Jay-Z", "Angelina Jolie", "Beyoncé", "Mark Zuckerberg", "Bruno Mars"],
     details: [
       "O Vento não fica muito tempo numa única direção. Você aprende fazendo, não planejando antecipadamente, e assim que algo para de te ensinar algo novo, uma parte de você já está buscando a próxima coisa que vale a pena perseguir.",
       "Essa mesma inquietação torna fácil conhecer pessoas novas e difícil mantê-las por perto. Você é generoso e empolgante no início de uma amizade ou romance, mas o impulso de seguir em frente pode chegar exatamente quando as coisas estão prestes a se aprofundar — e ficar além desse ponto exige um esforço real e deliberado da sua parte.",
@@ -117,7 +117,7 @@ window.I18N.data.pt = {
     strengths: ["Cuidador nato", "Forte senso de justiça", "Constrói comunidade", "Âncora confiável"],
     challenges: ["Assume responsabilidade demais", "Pode ser controlador 'pelo bem deles'", "Negligencia as próprias necessidades"],
     compatible: [2, 4, 9],
-    figures: ["James Madison", "Eleanor Roosevelt", "Albert Einstein", "Thomas Edison", "Agatha Christie", "Duke Ellington", "John Lennon", "Stevie Wonder"],
+    figures: ["Joan of Arc", "Galileo Galilei", "James Madison", "Elizabeth Fry", "Lucretia Mott", "Thomas Edison", "Albert Einstein", "Eleanor Roosevelt", "D. H. Lawrence", "Agatha Christie", "Charles de Gaulle", "Dwight D. Eisenhower", "Ho Chi Minh", "Duke Ellington", "Alan Turing", "Bayard Rustin", "Warren Buffett", "Jane Goodall", "Barbara Jordan", "John Lennon", "Neil Young", "Stevie Wonder"],
     details: [
       "O Lar aquece um cômodo só de estar nele. Quem quer que esteja à sua frente — um estranho, um amigo íntimo, alguém com quem normalmente não teria nada em comum — tende a receber de você o mesmo tratamento: paciência, respeito e uma oferta genuína de ajuda, por isso aconselhamento, ensino e mentoria tão frequentemente encontram as pessoas neste caminho, e não o contrário.",
       "Esse instinto vai além do seu círculo próximo. Aparecer por uma causa, apoiar alguém que está sendo ignorado, ou simplesmente ser quem percebe quando uma pessoa precisa de ajuda parece menos generosidade e mais a coisa óbvia a fazer.",
@@ -131,7 +131,7 @@ window.I18N.data.pt = {
     strengths: ["Mente analítica aguçada", "Confortável na solidão", "Estudo profundo e focado", "Confia na intuição"],
     challenges: ["Se afasta dos outros", "Analisa demais as decisões", "Guarda as emoções com cuidado"],
     compatible: [1, 5, 11],
-    figures: ["Voltaire", "Louis Pasteur", "Winston Churchill", "John F. Kennedy", "Marilyn Monroe", "Stephen Hawking", "Princess Diana", "Elon Musk"],
+    figures: ["Voltaire", "Frederick Douglass", "Louis Pasteur", "Emily Dickinson", "Pyotr Tchaikovsky", "Marcel Proust", "Winston Churchill", "Golda Meir", "Barbara McClintock", "Josephine Baker", "Katharine Hepburn", "Fannie Lou Hamer", "John F. Kennedy", "Marilyn Monroe", "Fred Rogers", "Toni Morrison", "Ruth Bader Ginsburg", "Bruce Lee", "Muhammad Ali", "Stephen Hawking", "Freddie Mercury", "Antonio Banderas", "Princess Diana", "Julia Roberts", "Elon Musk", "Leonardo DiCaprio", "Novak Djokovic", "Taylor Swift"],
     details: [
       "A Lanterna serve para iluminar, não para multidões — você tende a passar mais tempo girando uma questão na privacidade do que conversando sobre ela em voz alta. O que torna esse hábito útil em vez de apenas introvertido é combinar análise rigorosa com um instinto que quase sempre acerta, de modo que raramente se contenta com a primeira explicação que aparece.",
       "Você mergulha fundo num assunto quando decide por conta própria, mas um conjunto de regras que não cede diante de nova evidência perde você rápido — tanto na religião organizada quanto na política de escritório. O tempo sozinho não é um déficit para você; é a única condição em que seu pensamento realmente se clareia.",
@@ -145,7 +145,7 @@ window.I18N.data.pt = {
     strengths: ["Ambição estratégica", "Bom julgamento com recursos", "Presença executiva natural", "Resiliente diante de reveses"],
     challenges: ["Liga a autoestima aos resultados", "Pode priorizar o trabalho acima das pessoas", "Disputas de poder"],
     compatible: [2, 4, 22],
-    figures: ["Michelangelo", "Catherine the Great", "Ludwig van Beethoven", "Alexander Graham Bell", "Pablo Picasso", "Nelson Mandela", "Paul Newman", "Aretha Franklin"],
+    figures: ["Michelangelo", "Rembrandt", "Catherine the Great", "Ludwig van Beethoven", "Elizabeth Blackwell", "Harriet Tubman", "Andrew Carnegie", "Alexander Graham Bell", "Oscar Wilde", "Emmeline Pankhurst", "Rudyard Kipling", "Pablo Picasso", "Dorothy Day", "George Orwell", "Jonas Salk", "Nelson Mandela", "Rosalind Franklin", "James Baldwin", "Paul Newman", "Cesar Chavez", "Neil Armstrong", "Bob Dylan", "Aretha Franklin", "Barbra Streisand", "Martin Scorsese", "Aung San Suu Kyi", "Robin Williams", "Sandra Bullock", "Matt Damon", "Dwayne Johnson"],
     details: [
       "A Balança pesa esforço contra resultado, e você tende a avaliar a própria vida da mesma forma — quanto maior o alvo, mais significa realmente acertá-lo. Dinheiro e status não são de fato o objetivo para você; são o recibo que comprova que o trabalho aconteceu.",
       "Ser mandado por alguém que você não respeita é quase intolerável. Você lidera tão naturalmente quanto respira, então contestar autoridade é quase automático, mesmo quando ceder custaria claramente menos. A lição mais lenta é que todo relacionamento, incluindo o com um chefe, ainda funciona no dar e receber, não apenas em você estar certo.",
@@ -159,7 +159,7 @@ window.I18N.data.pt = {
     strengths: ["Empatia profunda", "Idealismo de grande alcance", "Generoso com tempo e recursos", "Perspectiva sábia"],
     challenges: ["Dificuldade em soltar", "Tendências ao martírio", "Desapontado pelo interesse próprio alheio"],
     compatible: [3, 6, 33],
-    figures: ["Gustave Flaubert", "Mahatma Gandhi", "Carl Jung", "Virginia Woolf", "Mother Teresa", "Elvis Presley", "Bob Marley", "Malala Yousafzai"],
+    figures: ["Sojourner Truth", "Henry David Thoreau", "Maria Mitchell", "Gustave Flaubert", "Louisa May Alcott", "John Muir", "John D. Rockefeller", "Anton Chekhov", "Mahatma Gandhi", "Albert Schweitzer", "Carl Jung", "Virginia Woolf", "Khalil Gibran", "Zora Neale Hurston", "Marian Anderson", "Mother Teresa", "Jimmy Carter", "Elvis Presley", "Jimi Hendrix", "Bob Marley", "Prince", "Jim Carrey", "Whitney Houston", "Alicia Keys", "Serena Williams", "Ariana Grande", "Malala Yousafzai"],
     details: [
       "O Horizonte se conquista caminhando em direção a ele, e assim também é a sua sabedoria particular — menos filosofia emprestada, mais o resíduo de ter realmente passado por algo e saído do outro lado. As pessoas acabam se apoiando em você exatamente por isso, e você tende a deixar, porque o que sabe genuinamente ajuda.",
       "Uma atração por algo maior do que você — espiritual, religioso, ou apenas um forte pressentimento — frequentemente corre abaixo da superfície, menos como hábito do que como lastro. Quando a lógica se esgota no meio de uma crise, é isso que normalmente o estabiliza.",
@@ -173,7 +173,7 @@ window.I18N.data.pt = {
     strengths: ["Intuição elevada", "Inspira pela presença", "Vê padrões que outros não percebem", "Empatia visionária"],
     challenges: ["Energia nervosa, propenso à ansiedade", "Estabelece padrões impossíveis", "Absorve as emoções alheias intensamente"],
     compatible: [2, 7, 22],
-    figures: ["Julius Caesar", "Hans Christian Andersen", "Otto von Bismarck", "Jules Verne", "Booker T. Washington", "Beatrix Potter", "Coco Chanel", "Rosa Parks"],
+    figures: ["Julius Caesar", "Wolfgang Amadeus Mozart", "Hans Christian Andersen", "Otto von Bismarck", "Jules Verne", "Booker T. Washington", "Beatrix Potter", "Mary McLeod Bethune", "Coco Chanel", "Rosa Parks", "Bill Clinton", "Michael Jordan", "Michelle Obama", "David Beckham"],
     details: [
       "O Espelho reflete o que normalmente é invisível, e é isso que os seus instintos fazem — uma leitura de pessoas e situações que vai muito além de pressentimentos comuns, mais perto do que outros chamariam de sexto sentido. O propósito desse dom nunca foi apenas tê-lo; é para ser usado a serviço de alguém além de você.",
       "Carregar um Número Mestre é um peso maior do que parece, e o 11 não é exceção — a dúvida de si mesmo e uma energia nervosa e tensa tendem a acompanhar este caminho, tornando genuinamente difícil confiar no que você está captando em vez de questioná-lo. A maior parte do trabalho é essa confiança, não a sensibilidade em si, que nunca esteve realmente em dúvida.",
@@ -187,7 +187,7 @@ window.I18N.data.pt = {
     strengths: ["Transforma visão em estrutura", "Opera em grande escala", "Execução disciplinada", "Idealismo prático"],
     challenges: ["Pressão autoimposta esmagadora", "Medo de não estar à altura do potencial", "Excede no escopo"],
     compatible: [4, 8, 11],
-    figures: ["Harriet Beecher Stowe", "Mark Twain", "Rachel Carson", "Anne Sexton", "Dalai Lama", "Paul McCartney", "Will Smith", "Richard Branson"],
+    figures: ["Harriet Beecher Stowe", "Mark Twain", "Ida B. Wells", "Rachel Carson", "Anne Sexton", "Dalai Lama", "Paul McCartney", "Richard Branson", "Will Smith"],
     details: [
       "O Projeto só vale algo uma vez que está construído, e esse é o padrão a que você tende a se submeter — o número mais capaz de transformar um sonho vago em algo dentro do qual você pode de fato ficar. Há um peso real nisso também: pode parecer que você recebeu um dom com o qual agora deve ao mundo algo construído, mesmo que leve anos para descobrir o quê.",
       "O que o diferencia de outros trabalhadores dedicados não é o esforço, é a escala — raramente está escalando uma escada só para escalá-la; está construindo em direção a algo que o sobreviva. Esse mesmo senso de obrigação pode se transformar num medo agudo de ficar aquém, e aprender a queimar esse medo como combustível em vez de congelar sob ele é a maior parte do trabalho.",

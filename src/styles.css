@@ -1132,13 +1132,54 @@ footer {
 
 .people-panel {
   margin-top: 16px;
+}
+
+.people-panel[hidden] {
+  display: none;
+}
+
+.people-cards {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
   gap: 12px;
 }
 
-.people-panel[hidden] {
-  display: none;
+.people-pagination {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  margin-top: 14px;
+}
+
+.people-page-btn {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: 1px solid var(--line);
+  background: transparent;
+  color: var(--parchment);
+  font-family: var(--font-mono);
+  font-size: 1rem;
+  cursor: pointer;
+  transition: border-color 0.2s ease, color 0.2s ease;
+}
+
+.people-page-btn:hover:not(:disabled) {
+  border-color: var(--brass);
+  color: var(--brass-bright);
+}
+
+.people-page-btn:disabled {
+  opacity: 0.35;
+  cursor: default;
+}
+
+.people-page-label {
+  font-family: var(--font-mono);
+  font-size: 0.76rem;
+  letter-spacing: 0.04em;
+  color: var(--muted);
 }
 
 .person-card {
@@ -1218,7 +1259,7 @@ footer {
   .guide-card { flex-direction: column; gap: 14px; }
   .number-display .big { font-size: 4.5rem; }
   .trait-grid { grid-template-columns: 1fr; }
-  .people-panel { grid-template-columns: 1fr; }
+  .people-cards { grid-template-columns: 1fr; }
 }
 
 @media (prefers-reduced-motion: reduce) {

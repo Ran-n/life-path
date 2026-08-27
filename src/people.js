@@ -98,7 +98,9 @@ function fetchPersonSummaryForCard(card, name) {
   return card;
 }
 
-// Toggle button + lazy-loaded people panel, shared by the calculator and guide pages.
+const PEOPLE_PAGE_SIZE = 8;
+
+// Toggle button + lazy-loaded, paginated people panel, shared by the calculator and guide pages.
 function buildPeopleSection(figures) {
   const wrap = document.createElement('div');
   wrap.className = 'people-section';
@@ -117,6 +119,56 @@ function buildPeopleSection(figures) {
   panel.className = 'people-panel';
   panel.hidden = true;
 
+  const cards = document.createElement('div');
+  cards.className = 'people-cards';
+
+  const pager = document.createElement('div');
+  pager.className = 'people-pagination';
+
+  panel.appendChild(cards);
+  panel.appendChild(pager);
+
+  const totalPages = Math.ceil(figures.length / PEOPLE_PAGE_SIZE);
+  const cardCache = new Map();
+  let page = 0;
+
+  function renderPage() {
+    cards.innerHTML = '';
+    const start = page * PEOPLE_PAGE_SIZE;
+    figures.slice(start, start + PEOPLE_PAGE_SIZE).forEach(name => {
+      if (!cardCache.has(name)) cardCache.set(name, buildPersonCard(name));
+      cards.appendChild(cardCache.get(name));
+    });
+    renderPager();
+  }
+
+  function renderPager() {
+    pager.innerHTML = '';
+    if (totalPages <= 1) return;
+
+    const prevBtn = document.createElement('button');
+    prevBtn.type = 'button';
+    prevBtn.className = 'people-page-btn';
+    prevBtn.textContent = '‹';
+    prevBtn.disabled = page === 0;
+    prevBtn.addEventListener('click', () => { page -= 1; renderPage(); });
+
+    const label = document.createElement('span');
+    label.className = 'people-page-label';
+    label.textContent = `${page + 1} / ${totalPages}`;
+
+    const nextBtn = document.createElement('button');
+    nextBtn.type = 'button';
+    nextBtn.className = 'people-page-btn';
+    nextBtn.textContent = '›';
+    nextBtn.disabled = page === totalPages - 1;
+    nextBtn.addEventListener('click', () => { page += 1; renderPage(); });
+
+    pager.appendChild(prevBtn);
+    pager.appendChild(label);
+    pager.appendChild(nextBtn);
+  }
+
   const labelEl = toggleBtn.querySelector('.people-toggle-label');
   let loaded = false;
 
@@ -129,7 +181,7 @@ function buildPeopleSection(figures) {
       labelEl.textContent = I18N.t('hideFiguresLabel');
       if (!loaded) {
         loaded = true;
-        figures.forEach(name => panel.appendChild(buildPersonCard(name)));
+        renderPage();
       }
     } else {
       panel.hidden = true;

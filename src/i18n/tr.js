@@ -47,7 +47,7 @@ window.I18N.data.tr = {
     strengths: ["Kendi kendine başlar", "Özgün düşünce", "Baskı altında kararlı", "Doğal otorite"],
     challenges: ["Başkalarının temposuna sabırsızlık", "İnatçılığa kayabilir", "Yetki devretmekte zorlanır"],
     compatible: [3, 5, 7],
-    figures: ["Elizabeth I", "Napoleon Bonaparte", "Susan B. Anthony", "Nikola Tesla", "Walt Disney", "Martin Luther King Jr.", "Maya Angelou", "Steve Jobs"],
+    figures: ["Elizabeth I", "William Shakespeare", "Isaac Newton", "George Washington", "Napoleon Bonaparte", "Ada Lovelace", "Emily Brontë", "Karl Marx", "Herman Melville", "Walt Whitman", "Florence Nightingale", "Susan B. Anthony", "Leo Tolstoy", "Alfred Nobel", "Nikola Tesla", "Rabindranath Tagore", "Charlie Chaplin", "Ernest Hemingway", "Walt Disney", "Grace Hopper", "Maya Angelou", "Martin Luther King Jr.", "Wangari Maathai", "Jim Morrison", "Bruce Springsteen", "Steve Jobs", "Eminem", "LeBron James", "Lady Gaga"],
     details: [
       "Kıvılcım izin beklemez. Genellikle ilk el kaldıran, taslağı ilk teslim eden ya da tanımadık odaya ilk adım atan sen olursun — korkusuz olduğun için değil, hareketin korkup korkmadığını düşünürken yerinde saymaktan her zaman daha iyi olduğu için.",
       "Takımlar ve ilişkiler senden başkasının temposuna uymanı ister; bu yolun seni en çok zorlayan tarafı da budur. Bir kararı tartışıp müzakere etmekten çok doğrudan sahiplenmek istersin — bu yaklaşım seni hızla ilerletir ama etrafındaki insanları zaman zaman yardımcı pilot değil, yolcu gibi hissettirebilir.",
@@ -61,7 +61,7 @@ window.I18N.data.tr = {
     strengths: ["Ortamı anında okur", "Sabırlı arabulucu", "Derin bağlılık", "Ayrıntılara dikkat"],
     challenges: ["Çatışmadan kaçınır", "Kendi pahasına fazla verir", "Tek başına kararsız kalır"],
     compatible: [4, 6, 8],
-    figures: ["Claude Monet", "Amelia Earhart", "Ella Fitzgerald", "Joe Biden", "Madonna", "Barack Obama", "Kobe Bryant", "Jennifer Lopez"],
+    figures: ["Elizabeth Cady Stanton", "Claude Monet", "Amelia Earhart", "Ella Fitzgerald", "Joe Biden", "Madonna", "Tony Robbins", "Barack Obama", "Jennifer Aniston", "Jennifer Lopez", "Kobe Bryant"],
     details: [
       "Köprü iki tarafı birbirine bağlamak için vardır ve sen de hayatını böyle yaşarsın — işten dostluğa her seçimde neredeyse hep şunu ölçersin: insanları birbirine yaklaştırıyor mu, yoksa uzaklaştırıyor mu? Sorunsuz işleyen bir ortaklık, kazanılmış bir ortaklıktan her zaman daha değerlidir sana göre.",
       "Yıpranma sessizce gelir. Gerginlik riskini göze almak yerine bir şikayeti yutarsın ya da hak ettiğin bir şeyi istemekten vazgeçersin, çünkü talep etmek kavga çıkarmak gibi hissettiriyor. Yıllar içinde bu alışkanlık, ihtiyaçları en son karşılanan isim olmana yol açabilir — kendi listende bile.",
@@ -75,7 +75,7 @@ window.I18N.data.tr = {
     strengths: ["Büyüleyici iletişimci", "Hızlı zeka", "İyimser bakış", "Sanatsal içgüdü"],
     challenges: ["Odağı projeler arasında dağıtır", "Ağır duyguları mizahla geçiştirir", "Ruh hali değişkenliğine eğilimli"],
     compatible: [1, 5, 9],
-    figures: ["Jane Austen", "Charles Dickens", "Queen Victoria", "Franz Kafka", "Frida Kahlo", "Audrey Hepburn", "David Bowie", "Jackie Chan"],
+    figures: ["Andrew Jackson", "John Quincy Adams", "Jane Austen", "Charles Dickens", "Queen Victoria", "Anne Sullivan", "W.E.B. Du Bois", "Franz Kafka", "Frida Kahlo", "Indira Gandhi", "Shirley Chisholm", "Fidel Castro", "Thich Nhat Hanh", "Anne Frank", "Audrey Hepburn", "Wilma Mankiller", "David Bowie", "Hillary Clinton", "Jackie Chan", "John Travolta", "Chris Rock", "Vin Diesel", "Snoop Dogg", "Katy Perry"],
     details: [
       "İlham Perisi hemen her şeyi malzemeye dönüştürür — kötü bir gün iyi bir hikayeye, anlık bir düşünce yazılmaya değer bir metne dönüşür. Söz sana kolay gelir; bu yolda yürüyen pek çok kişi fazla planlamadan bir sahneye, kameraya ya da imzalı bir yazıya kavuşur.",
       "İnsanları çekmek kolay kısmı; yakın tutmak ise zor olan. Bir sohbeti eğlenceli ve canlı tutmayı tercih edersin ağır bir his içinde oturmaya; uzun süreli bağlılıklar zamanla hâlâ denenmemiş pek çok olasılığı kafese kilitleyiyormuş gibi hissettirmeye başlayabilir.",
@@ -89,7 +89,7 @@ window.I18N.data.tr = {
     strengths: ["Amansız çalışma disiplini", "Baskı altında güvenilir", "Metodolojik planlayıcı", "Taahhütlere sadık"],
     challenges: ["Sürece katı bağlılık", "Ani değişimlere direnç", "Tükenmişliğe kadar çalışabilir"],
     compatible: [2, 6, 8],
-    figures: ["Leonardo da Vinci", "Sitting Bull", "Marie Curie", "Sigmund Freud", "Harvey Milk", "Clint Eastwood", "Oprah Winfrey", "Bill Gates"],
+    figures: ["Leonardo da Vinci", "Sarah Josepha Hale", "Sitting Bull", "Sigmund Freud", "Marie Curie", "Guglielmo Marconi", "Frances Perkins", "Che Guevara", "Clint Eastwood", "Harvey Milk", "Oprah Winfrey", "Bill Gates", "Demi Moore", "Kim Kardashian"],
     details: [
       "Temel, ağırlık taşır; bunu duyurmasına gerek yoktur. Odada en yüksek sesli varlık genellikle sen değilsindir, ama çoğu zaman herkesin sessizce güvendiği isimsin — çünkü bir aksilikle dramatik değil, metodolojik bir şekilde yüzleşir ve sonra yoluna devam edersin.",
       "Yıllarca biriken bu yönteme duyulan güven, aynı zamanda tavanın da oturduğu yerdir. Bir şeyin nasıl yapılması gerektiğine karar verdikten sonra, daha iyi bir yol kapıdan içeri girmekte güçlük çeker — seni güvenilir kılan disiplin, tam olarak seni güncellenmesi zor biri de yapabilir.",
@@ -103,7 +103,7 @@ window.I18N.data.tr = {
     strengths: ["Anında adapte olur", "Büyüleyici merak", "Değişimden korkmaz", "Geniş beceri yelpazesi"],
     challenges: ["Bağlılık bunaltıcı hissettiriyor", "Huzursuz, kolayca sıkılır", "Dürtüsel kararlar"],
     compatible: [1, 3, 7],
-    figures: ["Thomas Jefferson", "Vincent van Gogh", "Helen Keller", "Franklin D. Roosevelt", "Louis Armstrong", "Malcolm X", "Steven Spielberg", "Beyoncé"],
+    figures: ["Benjamin Franklin", "Thomas Jefferson", "Simón Bolívar", "Abraham Lincoln", "Charles Darwin", "Frédéric Chopin", "Søren Kierkegaard", "James Clerk Maxwell", "Vincent van Gogh", "Helen Keller", "Franklin D. Roosevelt", "Georgia O'Keeffe", "Clark Gable", "Louis Armstrong", "Malcolm X", "Steven Spielberg", "Denzel Washington", "J.K. Rowling", "Jay-Z", "Angelina Jolie", "Beyoncé", "Mark Zuckerberg", "Bruno Mars"],
     details: [
       "Rüzgar uzun süre aynı yönde esmez. Önce planlamak yerine yaparak öğrenirsin; bir şey sana yeni bir şey öğretmeyi bırakır bırakmaz içinin bir köşesi zaten peşinden değecek bir sonraki şeyi tarıyor olur.",
       "Aynı huzursuzluk, yeni insanlarla tanışmayı kolaylaştırır ama onları tutmayı güçleştirir. Bir dostluğun ya da aşkın ilk aşamasında cömert ve heyecanlısın; ama devam etme dürtüsü tam her şey derinleşmek üzereyken gelebilir — o noktanın ötesinde kalmak senden gerçek, kasıtlı bir çaba ister.",
@@ -117,7 +117,7 @@ window.I18N.data.tr = {
     strengths: ["Doğal bakım verici", "Güçlü adalet duygusu", "Topluluk kurar", "Güvenilir destek"],
     challenges: ["Çok fazla sorumluluk üstlenir", "'İyiliğin için' kontrolcü olabilir", "Kendi ihtiyaçlarını ihmal eder"],
     compatible: [2, 4, 9],
-    figures: ["James Madison", "Eleanor Roosevelt", "Albert Einstein", "Thomas Edison", "Agatha Christie", "Duke Ellington", "John Lennon", "Stevie Wonder"],
+    figures: ["Joan of Arc", "Galileo Galilei", "James Madison", "Elizabeth Fry", "Lucretia Mott", "Thomas Edison", "Albert Einstein", "Eleanor Roosevelt", "D. H. Lawrence", "Agatha Christie", "Charles de Gaulle", "Dwight D. Eisenhower", "Ho Chi Minh", "Duke Ellington", "Alan Turing", "Bayard Rustin", "Warren Buffett", "Jane Goodall", "Barbara Jordan", "John Lennon", "Neil Young", "Stevie Wonder"],
     details: [
       "Ocak, sadece orada bulunarak odayı ısıtır. Karşındaki kim olursa olsun — yabancı, yakın bir dost ya da normalde ortak noktanız olmayan biri — genellikle aynı muameleyi görür: sabır, saygı ve gerçek bir yardım teklifi. Bu yüzden danışmanlık, öğretmenlik ve mentorluk bu yoldaki insanlara çoğu zaman kendi aramalarından önce gelir.",
       "Bu içgüdü kendi çevreni aşar. Bir davayı desteklemek, gözden kaçırılan birinin yanında olmak ya da sadece birisinin yardıma ihtiyacı olduğunu fark eden kişi olmak, sana cömertlik gibi değil, yapılması gereken şey gibi hissettiriyor.",
@@ -131,7 +131,7 @@ window.I18N.data.tr = {
     strengths: ["Keskin analitik zihin", "Yalnızlıktan rahat", "Derin, odaklı çalışma", "Sezgiye güvenir"],
     challenges: ["Başkalarından çekilir", "Kararları fazla düşünür", "Duygularını sıkı saklar"],
     compatible: [1, 5, 11],
-    figures: ["Voltaire", "Louis Pasteur", "Winston Churchill", "John F. Kennedy", "Marilyn Monroe", "Stephen Hawking", "Princess Diana", "Elon Musk"],
+    figures: ["Voltaire", "Frederick Douglass", "Louis Pasteur", "Emily Dickinson", "Pyotr Tchaikovsky", "Marcel Proust", "Winston Churchill", "Golda Meir", "Barbara McClintock", "Josephine Baker", "Katharine Hepburn", "Fannie Lou Hamer", "John F. Kennedy", "Marilyn Monroe", "Fred Rogers", "Toni Morrison", "Ruth Bader Ginsburg", "Bruce Lee", "Muhammad Ali", "Stephen Hawking", "Freddie Mercury", "Antonio Banderas", "Princess Diana", "Julia Roberts", "Elon Musk", "Leonardo DiCaprio", "Novak Djokovic", "Taylor Swift"],
     details: [
       "Fener kalabalıklar için değil, yolu aydınlatmak için vardır — bir soruyu yüksek sesle tartışmak yerine kendi içinde çevirip durarak daha fazla zaman geçirirsin. Bu alışkanlığı yalnızca içe dönüklük olmaktan çıkaran şey, sert analizle çoğunlukla haklı çıkan bir sezgiyi birleştirmendir; bu yüzden karşına çıkan ilk açıklamaya nadiren razı olursun.",
       "Bir konuya kendi koşullarında derinlemesine girmeye razısın; ama yeni kanıtlar geldiğinde eğilemeyen bir kural kitabı seni hızla kaybeder — bu dini dogma için de geçerli, ofis politikası için de. Yalnız zaman senin için bir eksiklik değil, düşüncenin gerçekten netleştiği tek koşuldur.",
@@ -145,7 +145,7 @@ window.I18N.data.tr = {
     strengths: ["Stratejik hırs", "Kaynaklarda sağlam yargı", "Doğal liderlik duruşu", "Aksiliklere karşı dirençli"],
     challenges: ["Öz değerini sonuçlara bağlar", "İşi insanların önüne koyabilir", "Güç mücadeleleri"],
     compatible: [2, 4, 22],
-    figures: ["Michelangelo", "Catherine the Great", "Ludwig van Beethoven", "Alexander Graham Bell", "Pablo Picasso", "Nelson Mandela", "Paul Newman", "Aretha Franklin"],
+    figures: ["Michelangelo", "Rembrandt", "Catherine the Great", "Ludwig van Beethoven", "Elizabeth Blackwell", "Harriet Tubman", "Andrew Carnegie", "Alexander Graham Bell", "Oscar Wilde", "Emmeline Pankhurst", "Rudyard Kipling", "Pablo Picasso", "Dorothy Day", "George Orwell", "Jonas Salk", "Nelson Mandela", "Rosalind Franklin", "James Baldwin", "Paul Newman", "Cesar Chavez", "Neil Armstrong", "Bob Dylan", "Aretha Franklin", "Barbra Streisand", "Martin Scorsese", "Aung San Suu Kyi", "Robin Williams", "Sandra Bullock", "Matt Damon", "Dwayne Johnson"],
     details: [
       "Terazi çabayı sonuçla ölçer ve sen de kendi hayatını aynı şekilde değerlendirirsin — hedef ne kadar büyükse, gerçekten ulaşmak o kadar anlam taşır. Para ve statü senin için asıl amaç değil; işin yapıldığını kanıtlayan makbuz gibidir.",
       "Saymadığın birinin sana ne yapacağını söylemesi neredeyse dayanılmaz gelir. Liderlik senin için nefes almak kadar doğaldır, bu yüzden otoriteye karşı çıkmak neredeyse otomatik bir reflekstir — uymak açıkça daha az maliyetli olsa bile. Daha uzun sürede öğrenilen ders şudur: her ilişki, patron dahil, hâlâ karşılıklı vermek-almak üzerine kuruludur; sadece senin okumanın doğru olması üzerine değil.",
@@ -159,7 +159,7 @@ window.I18N.data.tr = {
     strengths: ["Derin empati", "Büyük resim idealizmi", "Zaman ve kaynaklarda cömert", "Olgun perspektif"],
     challenges: ["Bırakmakta zorlanır", "Şehit eğilimi", "Başkalarının bencilliğinden hayal kırıklığı"],
     compatible: [3, 6, 33],
-    figures: ["Gustave Flaubert", "Mahatma Gandhi", "Carl Jung", "Virginia Woolf", "Mother Teresa", "Elvis Presley", "Bob Marley", "Malala Yousafzai"],
+    figures: ["Sojourner Truth", "Henry David Thoreau", "Maria Mitchell", "Gustave Flaubert", "Louisa May Alcott", "John Muir", "John D. Rockefeller", "Anton Chekhov", "Mahatma Gandhi", "Albert Schweitzer", "Carl Jung", "Virginia Woolf", "Khalil Gibran", "Zora Neale Hurston", "Marian Anderson", "Mother Teresa", "Jimmy Carter", "Elvis Presley", "Jimi Hendrix", "Bob Marley", "Prince", "Jim Carrey", "Whitney Houston", "Alicia Keys", "Serena Williams", "Ariana Grande", "Malala Yousafzai"],
     details: [
       "Ufuk ona doğru yürüyerek kazanılır; senin özgün bilgeliğin de öyle — ödünç alınmış bir felsefe değil, gerçekten bir şeylerden geçip öte taraftan çıkmanın bıraktığı tortu. İnsanlar tam da bu yüzden sana yaslanır ve sen de genellikle izin verirsin, çünkü bildiklerin gerçekten işe yarar.",
       "Senden daha büyük bir şeye — ruhsal, dinî ya da sadece güçlü bir iç sese — yönelik bir çekim, bu yolun yüzeyinin altında çoğu zaman akar; bir alışkanlıktan çok bir denge taşı gibi. Bir kriz ortasında mantık tükendiğinde, seni genellikle dengede tutan budur.",
@@ -173,7 +173,7 @@ window.I18N.data.tr = {
     strengths: ["Yüksek sezgi", "Varlığıyla ilham verir", "Başkalarının kaçırdığı kalıpları görür", "Vizyoner empati"],
     challenges: ["Gergin enerji, kaygıya eğilimli", "Ulaşılamaz yüksek standartlar koyar", "Başkalarının duygularını çok yoğun hisseder"],
     compatible: [2, 7, 22],
-    figures: ["Julius Caesar", "Hans Christian Andersen", "Otto von Bismarck", "Jules Verne", "Booker T. Washington", "Beatrix Potter", "Coco Chanel", "Rosa Parks"],
+    figures: ["Julius Caesar", "Wolfgang Amadeus Mozart", "Hans Christian Andersen", "Otto von Bismarck", "Jules Verne", "Booker T. Washington", "Beatrix Potter", "Mary McLeod Bethune", "Coco Chanel", "Rosa Parks", "Bill Clinton", "Michael Jordan", "Michelle Obama", "David Beckham"],
     details: [
       "Ayna genellikle görünmez olanı yansıtır; senin sezgilerin de tam bunu yapar — insan ve durum okuman sıradan önsezilerin çok ötesine geçer, başkalarının altıncı his diyebileceği bir şeye yaklaşır. Bu yeteneğin anlamı sadece ona sahip olmak değildi; kendinin dışındaki biri için kullanılmak üzere verildi.",
       "Bir Üstat Sayı taşımak göründüğünden ağır bir yüktür ve 11 de bunun dışında değil — öz şüphe ve gergin, kaygılı bir enerji bu yolu gölgelemeye eğilimlidir; bu da algıladıklarına güvenmek yerine ikinci kez sorgulamayı gerçekten zorlaştırır. Buradaki çalışmanın büyük bölümü o güveni geliştirmektir; zaten hiç sorgulanmamış olan duyarlılık değil.",
@@ -187,7 +187,7 @@ window.I18N.data.tr = {
     strengths: ["Vizyonu yapıya dönüştürür", "Büyük ölçekte çalışır", "Disiplinli uygulama", "Pratik idealizm"],
     challenges: ["Ezici öz dayatılmış baskı", "Potansiyelini karşılayamama korkusu", "Kapsam konusunda aşırı yüklenme"],
     compatible: [4, 8, 11],
-    figures: ["Harriet Beecher Stowe", "Mark Twain", "Rachel Carson", "Anne Sexton", "Dalai Lama", "Paul McCartney", "Will Smith", "Richard Branson"],
+    figures: ["Harriet Beecher Stowe", "Mark Twain", "Ida B. Wells", "Rachel Carson", "Anne Sexton", "Dalai Lama", "Paul McCartney", "Richard Branson", "Will Smith"],
     details: [
       "Plan, ancak inşa edildikten sonra değer taşır ve sen de kendini bu standarda göre değerlendirirsin — bulanık bir hayali içinde gerçekten durabileceğin bir şeye dönüştürme kapasitesi en yüksek sayı. Buna gerçek bir ağırlık da eşlik eder: sanki ne kadar süreceğini bulmak yıllar alsa da, elindeki bir hediyeyle dünyaya bir şeyler inşa etme borçlusun gibi hissedebilirsin.",
       "Seni diğer çok çalışanlardan ayıran çaba değil, ölçektir — merdiveni sadece çıkmak için tırmanmak nadiren hedefin olur; seni aşacak bir şeye doğru inşa ediyorsun. Aynı sorumluluk duygusu zamanla keskin bir yetersizlik korkusuna dönüşebilir; bu korku donarak altına çökmek yerine yakıt olarak yakmayı öğrenmek işin büyük bölümüdür.",

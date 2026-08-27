@@ -47,7 +47,7 @@ window.I18N.data.te = {
     strengths: ["స్వయంగా ప్రేరణ పొందేవారు", "మౌలిక ఆలోచన", "ఒత్తిడిలో నిర్ణయాత్మకత", "సహజ అధికారం"],
     challenges: ["ఇతరుల వేగంతో సహనం తక్కువగా ఉంటుంది", "పట్టుదలగా మారే ధోరణి", "పని అప్పగించడంలో ఇబ్బంది"],
     compatible: [3, 5, 7],
-    figures: ["Elizabeth I", "Napoleon Bonaparte", "Susan B. Anthony", "Nikola Tesla", "Walt Disney", "Martin Luther King Jr.", "Maya Angelou", "Steve Jobs"],
+    figures: ["Elizabeth I", "William Shakespeare", "Isaac Newton", "George Washington", "Napoleon Bonaparte", "Ada Lovelace", "Emily Brontë", "Karl Marx", "Herman Melville", "Walt Whitman", "Florence Nightingale", "Susan B. Anthony", "Leo Tolstoy", "Alfred Nobel", "Nikola Tesla", "Rabindranath Tagore", "Charlie Chaplin", "Ernest Hemingway", "Walt Disney", "Grace Hopper", "Maya Angelou", "Martin Luther King Jr.", "Wangari Maathai", "Jim Morrison", "Bruce Springsteen", "Steve Jobs", "Eminem", "LeBron James", "Lady Gaga"],
     details: [
       "నిప్పు కణం అనుమతి కోసం వేచి ఉండదు. చాలా సందర్భాల్లో మీరే ముందు చేయి ఎత్తేవారు, ముందు ముసాయిదా పంపేవారు, లేదా అపరిచిత గదిలో ముందు అడుగు వేసేవారు — మీరు నిర్భయులు కాబట్టి కాదు, కదలడం అనేది మీరు భయపడుతున్నారా అని లెక్కిస్తూ నిలబడడం కంటే మెరుగైనది కాబట్టి.",
       "బృందాలు మరియు సంబంధాలు మీరు ఇంకొకరి వేగానికి అనుగుణంగా ఉండాలని అడుగుతాయి — మరియు అదే ఈ మార్గంలో అత్యంత అసౌకర్యమైన భాగం. ఒక నిర్ణయాన్ని చర్చించి నిర్ణయించడం కంటే మీరు స్వయంగా నిర్ణయించుకోవడం ఇష్టపడతారు. అది వేగంగా ముందుకు వెళ్ళేందుకు సహాయపడుతుంది, కానీ చుట్టుపక్కల వారిని సహ-చోదకులుగా కాకుండా ప్రయాణీకులుగా అనిపింపజేయవచ్చు.",
@@ -61,7 +61,7 @@ window.I18N.data.te = {
     strengths: ["గదిలోని వాతావరణాన్ని తక్షణమే పసిగడతారు", "ఓపికగల మధ్యవర్తి", "లోతైన విశ్వసనీయత", "వివరాలపై శ్రద్ధ"],
     challenges: ["సంఘర్షణను దూరంగా ఉంచుకుంటారు", "తమ నష్టంతో ఎక్కువగా ఇస్తారు", "ఒంటరిగా నిర్ణయించుకోవడంలో జంకు"],
     compatible: [4, 6, 8],
-    figures: ["Claude Monet", "Amelia Earhart", "Ella Fitzgerald", "Joe Biden", "Madonna", "Barack Obama", "Kobe Bryant", "Jennifer Lopez"],
+    figures: ["Elizabeth Cady Stanton", "Claude Monet", "Amelia Earhart", "Ella Fitzgerald", "Joe Biden", "Madonna", "Tony Robbins", "Barack Obama", "Jennifer Aniston", "Jennifer Lopez", "Kobe Bryant"],
     details: [
       "వంతెన రెండు ఒడ్డులను కలుపుతుంది, మీరు కూడా అలానే జీవిస్తారు — ఉద్యోగం నుండి స్నేహం వరకు దాదాపు ప్రతి ఎంపికను, అది మనుషులను దగ్గర చేస్తుందా లేదా దూరం చేస్తుందా అనే కొలతన తూగిస్తారు. సజావుగా సాగే భాగస్వామ్యం, విజయంతో ముగిసే భాగస్వామ్యం కంటే మీకు ఎక్కువ ముఖ్యం.",
       "అరిగిపోవడం నిశ్శబ్దంగా జరుగుతుంది. ఉద్రేకం ఏర్పడుతుందని ఒక ఫిర్యాదును మింగేస్తారు, లేదా అడగడం గొడవ పెట్టుకోవడంలా అనిపిస్తుంది కాబట్టి సరైన అభ్యర్థనను నిలిపేస్తారు. సంవత్సరాల పాటు ఈ అలవాటు మీ పేరు అందరి అవసరాలు తీర్చబడిన జాబితాలో చివరికి వస్తుంది — మీ స్వంత జాబితాలోనూ సహా.",
@@ -75,7 +75,7 @@ window.I18N.data.te = {
     strengths: ["అయస్కాంత సంభాషకుడు", "శీఘ్ర బుద్ధి", "ఆశావాద దృష్టి", "కళాత్మక స్వతస్ఫూర్తి"],
     challenges: ["అనేక పనుల మధ్య దృష్టి చెదిరిపోతుంది", "హాస్యంతో కష్టమైన భావాలను దూరంగా ఉంచుతారు", "మూడ్ హెచ్చుతగ్గులు"],
     compatible: [1, 5, 9],
-    figures: ["Jane Austen", "Charles Dickens", "Queen Victoria", "Franz Kafka", "Frida Kahlo", "Audrey Hepburn", "David Bowie", "Jackie Chan"],
+    figures: ["Andrew Jackson", "John Quincy Adams", "Jane Austen", "Charles Dickens", "Queen Victoria", "Anne Sullivan", "W.E.B. Du Bois", "Franz Kafka", "Frida Kahlo", "Indira Gandhi", "Shirley Chisholm", "Fidel Castro", "Thich Nhat Hanh", "Anne Frank", "Audrey Hepburn", "Wilma Mankiller", "David Bowie", "Hillary Clinton", "Jackie Chan", "John Travolta", "Chris Rock", "Vin Diesel", "Snoop Dogg", "Katy Perry"],
     details: [
       "ప్రేరణాదేవత దాదాపు ప్రతి దాన్ని సామగ్రిగా మారుస్తుంది — చెడ్డ రోజు మంచి కథగా, అయాచిత ఆలోచన రాయదగిన వాక్యంగా. మాటలు మీకు సహజంగా వస్తాయి, అందుకే ఈ మార్గంలో చాలా మంది వేదికపై, కెమెరా ముందు, లేదా బైలైన్ వెనుక ప్రత్యేక ప్రణాళిక లేకుండానే చేరుకుంటారు.",
       "వ్యక్తులను ఆకర్షించడం సులభమైన భాగం; వారిని దగ్గరుంచుకోవడం కష్టమైన భాగం. మీరు సంభాషణను తేలికగా నడుపుకోవడం ఇష్టపడతారు, బరువైన విషయంలో కూర్చోవడం కంటే, మరియు దీర్ఘకాలిక నిబద్ధత ఇంకా వేలాడుతున్న ప్రతి సాధ్యతను మూసివేస్తున్నట్లు అనిపించడం మొదలవుతుంది.",
@@ -89,7 +89,7 @@ window.I18N.data.te = {
     strengths: ["అలుపెరగని పని నైతికత", "ఒత్తిడిలో నమ్మదగినవారు", "క్రమపద్ధతి ప్రణాళికకర్త", "నిబద్ధతలకు విశ్వసనీయులు"],
     challenges: ["ప్రక్రియలో దృఢత్వం", "అకస్మాత్తు మార్పులను నిరోధించడం", "అతిగా పని చేసి అలసటపోవడం"],
     compatible: [2, 6, 8],
-    figures: ["Leonardo da Vinci", "Sitting Bull", "Marie Curie", "Sigmund Freud", "Harvey Milk", "Clint Eastwood", "Oprah Winfrey", "Bill Gates"],
+    figures: ["Leonardo da Vinci", "Sarah Josepha Hale", "Sitting Bull", "Sigmund Freud", "Marie Curie", "Guglielmo Marconi", "Frances Perkins", "Che Guevara", "Clint Eastwood", "Harvey Milk", "Oprah Winfrey", "Bill Gates", "Demi Moore", "Kim Kardashian"],
     details: [
       "పునాది దాన్ని చెప్పకుండా బరువు మోస్తుంది. మీరు అరుదుగా గదిలో బిగ్గరగా ఉండే వ్యక్తి, కానీ తరచూ అందరూ నిశ్శబ్దంగా ఆధారపడే వ్యక్తి — ఒక వెనక్కి తగ్గడాన్ని నాటకీయంగా కాకుండా క్రమపద్ధతిలో నిర్వహించి ముందుకు సాగుతారు కాబట్టి.",
       "సంవత్సరాల పాటు నిర్మించిన పద్ధతిపై ఆ నమ్మకమే పైకప్పు కూడా ఉండే చోట. ఒక పని ఎలా చేయాలో మీరు ఒకసారి నిర్ణయించుకున్న తర్వాత, మెరుగైన మార్గానికి తలుపు దాటడం కష్టంగా ఉంటుంది — మీని నమ్మదగినవారిగా చేసే క్రమశిక్షణే మీని అప్‌డేట్ అవడంలో కష్టపెట్టవచ్చు.",
@@ -103,7 +103,7 @@ window.I18N.data.te = {
     strengths: ["తక్షణమే అనుకూలపడతారు", "అయస్కాంత జిజ్ఞాస", "మార్పుతో నిర్భయంగా ఉంటారు", "విస్తృత నైపుణ్య శ్రేణి"],
     challenges: ["నిబద్ధత నిర్బంధంలా అనిపిస్తుంది", "అస్తిరత, త్వరగా విసుగు", "ఆవేశపూరిత నిర్ణయాలు"],
     compatible: [1, 3, 7],
-    figures: ["Thomas Jefferson", "Vincent van Gogh", "Helen Keller", "Franklin D. Roosevelt", "Louis Armstrong", "Malcolm X", "Steven Spielberg", "Beyoncé"],
+    figures: ["Benjamin Franklin", "Thomas Jefferson", "Simón Bolívar", "Abraham Lincoln", "Charles Darwin", "Frédéric Chopin", "Søren Kierkegaard", "James Clerk Maxwell", "Vincent van Gogh", "Helen Keller", "Franklin D. Roosevelt", "Georgia O'Keeffe", "Clark Gable", "Louis Armstrong", "Malcolm X", "Steven Spielberg", "Denzel Washington", "J.K. Rowling", "Jay-Z", "Angelina Jolie", "Beyoncé", "Mark Zuckerberg", "Bruno Mars"],
     details: [
       "గాలి ఒక దిశలో ఎక్కువ కాలం నిలబడదు. మీరు ముందు ప్రణాళిక చేయడం కాదు, చేయడం ద్వారా నేర్చుకుంటారు — ఒక విషయం మీకు కొత్తగా ఏదీ నేర్పడం ఆపిన క్షణమే, మీలో ఏదో ఒక భాగం ఇప్పటికే వెంటాడదగిన తదుపరి విషయం కోసం వెతుకుతోంది.",
       "అదే అస్తిరత్వం కొత్త వ్యక్తులను కలవడం సులభంగా, మరియు వారిని ఉంచుకోవడం కష్టంగా చేస్తుంది. స్నేహం లేదా రోమాన్స్ ప్రారంభ దశలో మీరు ఉదారంగా మరియు ఉత్తేజకరంగా ఉంటారు, కానీ ముందుకు వెళ్ళే తీర్మానం వస్తువులు లోతుగా అవుతాయని అనిపించే సరిగ్గా ఆ సమయానికే వచ్చిపోవచ్చు — ఆ బిందువు దాటి ఉండటం మీకు నిజమైన, ఉద్దేశపూర్వక ప్రయత్నం అవసరం.",
@@ -117,7 +117,7 @@ window.I18N.data.te = {
     strengths: ["సహజ సంరక్షకుడు", "న్యాయభావం బలంగా ఉంటుంది", "సమాజాన్ని నిర్మిస్తారు", "నమ్మకమైన ఆధారం"],
     challenges: ["ఎక్కువ బాధ్యత తీసుకుంటారు", "'వారి మేలు కోసం' నియంత్రించవచ్చు", "స్వంత అవసరాలను నిర్లక్ష్యం చేస్తారు"],
     compatible: [2, 4, 9],
-    figures: ["James Madison", "Eleanor Roosevelt", "Albert Einstein", "Thomas Edison", "Agatha Christie", "Duke Ellington", "John Lennon", "Stevie Wonder"],
+    figures: ["Joan of Arc", "Galileo Galilei", "James Madison", "Elizabeth Fry", "Lucretia Mott", "Thomas Edison", "Albert Einstein", "Eleanor Roosevelt", "D. H. Lawrence", "Agatha Christie", "Charles de Gaulle", "Dwight D. Eisenhower", "Ho Chi Minh", "Duke Ellington", "Alan Turing", "Bayard Rustin", "Warren Buffett", "Jane Goodall", "Barbara Jordan", "John Lennon", "Neil Young", "Stevie Wonder"],
     details: [
       "పొయ్యి కేవలం ఉన్నప్పుడే గదిని వెచ్చగా చేస్తుంది. మీ ముందు ఎవరైనా — అపరిచితుడు, సన్నిహిత మిత్రుడు, సాధారణంగా మీకు పూర్తిగా భిన్నంగా ఉండే వ్యక్తి — అందరినీ మీరు దాదాపు ఒకే విధంగా చూస్తారు: ఓర్పు, గౌరవం, మరియు నిజమైన సహాయ ప్రతిపాదన. అందుకే కౌన్సెలింగ్, బోధన, మార్గదర్శకత్వం ఈ మార్గంలో వారిని తామే వెతుకుంటాయి.",
       "ఆ స్వతస్ఫూర్తి మీ స్వంత వర్గానికి అతీతంగా విస్తరిస్తుంది. ఒక కారణానికి అడుగుపెట్టడం, విస్మరింపబడిన వ్యక్తిని అండగా నిలవడం, లేదా ఒక వ్యక్తికి సహాయం అవసరమని గుర్తించడం — ఇవి మీకు దాతృత్వంలా అనిపించవు, అవి సహజంగా జరగాల్సిన విషయాలు.",
@@ -131,7 +131,7 @@ window.I18N.data.te = {
     strengths: ["పదునైన విశ్లేషణాత్మక మనసు", "ఒంటరిగా సౌకర్యంగా ఉంటారు", "లోతైన, కేంద్రీకృత అధ్యయనం", "అంతర్జ్ఞానంపై నమ్మకం"],
     challenges: ["ఇతరుల నుండి దూరంగా ఉంటారు", "నిర్ణయాలపై అతిగా ఆలోచిస్తారు", "భావాలను జాగ్రత్తగా కాపాడుకుంటారు"],
     compatible: [1, 5, 11],
-    figures: ["Voltaire", "Louis Pasteur", "Winston Churchill", "John F. Kennedy", "Marilyn Monroe", "Stephen Hawking", "Princess Diana", "Elon Musk"],
+    figures: ["Voltaire", "Frederick Douglass", "Louis Pasteur", "Emily Dickinson", "Pyotr Tchaikovsky", "Marcel Proust", "Winston Churchill", "Golda Meir", "Barbara McClintock", "Josephine Baker", "Katharine Hepburn", "Fannie Lou Hamer", "John F. Kennedy", "Marilyn Monroe", "Fred Rogers", "Toni Morrison", "Ruth Bader Ginsburg", "Bruce Lee", "Muhammad Ali", "Stephen Hawking", "Freddie Mercury", "Antonio Banderas", "Princess Diana", "Julia Roberts", "Elon Musk", "Leonardo DiCaprio", "Novak Djokovic", "Taylor Swift"],
     details: [
       "దీపం చూడడానికి అంటే, జనం కోసం కాదు — మీరు ఒక ప్రశ్నను అంతర్గతంగా తిప్పిపలుపాడుతూ ఎక్కువ సమయం గడుపుతారు, బిగ్గరగా మాట్లాడి పరిష్కరించడం కంటే. ఆ అలవాటు కేవలం అంతర్ముఖత కాదు — కఠిన విశ్లేషణను సాధారణంగా సరైన అంతర్జ్ఞానంతో జోడించినప్పుడు అది ఉపయోగకరమవుతుంది, కాబట్టి మీరు వచ్చిన మొదటి వివరణకు సంతృప్తిపడరు.",
       "మీరు మీ షరతులపై ఒక విషయంలో లోతుగా వెళ్ళగలరు, కానీ కొత్త సాక్ష్యాలు వచ్చినప్పుడు వంగలేని నియమావళి మిమ్మల్ని త్వరగా కోల్పోతుంది — వ్యవస్థీకృత మతమైనా కార్యాలయ విధానమైనా. ఒంటరి సమయం మీకు లోపం కాదు; అది మీ ఆలోచన నిజంగా స్పష్టంగా అయ్యే ఏకైక స్థితి.",
@@ -145,7 +145,7 @@ window.I18N.data.te = {
     strengths: ["వ్యూహాత్మక మహత్వాకాంక్ష", "వనరులపై మంచి నిర్ణయం", "సహజ కార్యనిర్వాహక ఉనికి", "వెనక్కి తగ్గడాల్లో స్థితిస్థాపకత"],
     challenges: ["స్వీయ-విలువను ఫలితాలతో ముడిపెడతారు", "వ్యక్తులకంటే పనికి ప్రాధాన్యం ఇవ్వవచ్చు", "అధికార పోరాటాలు"],
     compatible: [2, 4, 22],
-    figures: ["Michelangelo", "Catherine the Great", "Ludwig van Beethoven", "Alexander Graham Bell", "Pablo Picasso", "Nelson Mandela", "Paul Newman", "Aretha Franklin"],
+    figures: ["Michelangelo", "Rembrandt", "Catherine the Great", "Ludwig van Beethoven", "Elizabeth Blackwell", "Harriet Tubman", "Andrew Carnegie", "Alexander Graham Bell", "Oscar Wilde", "Emmeline Pankhurst", "Rudyard Kipling", "Pablo Picasso", "Dorothy Day", "George Orwell", "Jonas Salk", "Nelson Mandela", "Rosalind Franklin", "James Baldwin", "Paul Newman", "Cesar Chavez", "Neil Armstrong", "Bob Dylan", "Aretha Franklin", "Barbra Streisand", "Martin Scorsese", "Aung San Suu Kyi", "Robin Williams", "Sandra Bullock", "Matt Damon", "Dwayne Johnson"],
     details: [
       "త్రాసు ప్రయత్నాన్ని ఫలితంతో తూచుతుంది, మీరు కూడా మీ జీవితాన్ని అలాగే అంచనా వేస్తారు — లక్ష్యం ఎంత పెద్దదైతే, దాన్ని నిజంగా చేరుకోవడానికి అంత అర్థం. డబ్బు మరియు హోదా మీకు నిజంగా లక్ష్యం కాదు — అవి పని జరిగిందని నిరూపించే రసీదు మాత్రమే.",
       "మీరు గౌరవించని వ్యక్తి చెప్పింది వినడం మీకు దాదాపు సహించలేనిది. మీరు శ్వాసించినంత సహజంగా నాయకత్వం వహిస్తారు, కాబట్టి అధికారాన్ని వ్యతిరేకించడం మీకు దాదాపు స్వయంచాలకంగా జరుగుతుంది, అది స్పష్టంగా తక్కువ ఖర్చవుతుందని తెలిసినా. నెమ్మదిగా వచ్చే పాఠం ఏమిటంటే ప్రతి సంబంధం — బాస్ కూడా — ఇచ్చి పుచ్చుకోవడంపై నడుస్తుంది, కేవలం మీరు సరైనవారని అనిపించడంపై కాదు.",
@@ -159,7 +159,7 @@ window.I18N.data.te = {
     strengths: ["లోతైన సానుభూతి", "సమగ్ర దృష్టి ఆదర్శవాదం", "సమయం మరియు వనరులలో ఉదారత", "జ్ఞానవంతమైన దృక్పథం"],
     challenges: ["వదిలివేయడం కష్టం", "అమరవీరుడి ధోరణి", "ఇతరుల స్వప్రయోజనంతో నిరాశ"],
     compatible: [3, 6, 33],
-    figures: ["Gustave Flaubert", "Mahatma Gandhi", "Carl Jung", "Virginia Woolf", "Mother Teresa", "Elvis Presley", "Bob Marley", "Malala Yousafzai"],
+    figures: ["Sojourner Truth", "Henry David Thoreau", "Maria Mitchell", "Gustave Flaubert", "Louisa May Alcott", "John Muir", "John D. Rockefeller", "Anton Chekhov", "Mahatma Gandhi", "Albert Schweitzer", "Carl Jung", "Virginia Woolf", "Khalil Gibran", "Zora Neale Hurston", "Marian Anderson", "Mother Teresa", "Jimmy Carter", "Elvis Presley", "Jimi Hendrix", "Bob Marley", "Prince", "Jim Carrey", "Whitney Houston", "Alicia Keys", "Serena Williams", "Ariana Grande", "Malala Yousafzai"],
     details: [
       "క్షితిజం దానివైపు నడవడం ద్వారా సాధించబడుతుంది, మీ ప్రత్యేకమైన జ్ఞానం కూడా అలానే — అరువు తెచ్చుకున్న తత్వశాస్త్రం కాదు, నిజంగా ఏదో అనుభవించి ఆ వైపు నుండి బయటకు వచ్చిన తర్వాత మిగిలేది. వ్యక్తులు సరిగ్గా ఆ కారణంతో మీపై ఆధారపడతారు, మీరు వారిని ఆధారపడనిస్తారు, ఎందుకంటే మీకు తెలిసింది నిజంగా సహాయపడుతుంది.",
       "మిమ్మల్ని మీరు కంటే పెద్దదేదో వైపు లాగే ఒక చోదకత్వం — ఆధ్యాత్మిక, మతపరమైన, లేదా కేవలం బలమైన అంతర్జ్ఞానం — తరచూ ఈ మార్గం ఉపరితలం కింద పారుతుంది, అలవాటుగా కాదు సమతుల్యతగా. తర్కం సంక్షోభ మధ్యలో అయిపోయినప్పుడు, అదే సాధారణంగా మిమ్మల్ని స్థిరంగా ఉంచుతుంది.",
@@ -173,7 +173,7 @@ window.I18N.data.te = {
     strengths: ["అధిక అంతర్జ్ఞానం", "ఉనికితో ప్రేరేపిస్తారు", "ఇతరులు చూడని నమూనాలను చూస్తారు", "దార్శనిక సానుభూతి"],
     challenges: ["నాడీ శక్తి, ఆందోళన ధోరణి", "అసాధ్యంగా ఉన్నత ప్రమాణాలు", "ఇతరుల భావాలను చాలా తీవ్రంగా అనుభవిస్తారు"],
     compatible: [2, 7, 22],
-    figures: ["Julius Caesar", "Hans Christian Andersen", "Otto von Bismarck", "Jules Verne", "Booker T. Washington", "Beatrix Potter", "Coco Chanel", "Rosa Parks"],
+    figures: ["Julius Caesar", "Wolfgang Amadeus Mozart", "Hans Christian Andersen", "Otto von Bismarck", "Jules Verne", "Booker T. Washington", "Beatrix Potter", "Mary McLeod Bethune", "Coco Chanel", "Rosa Parks", "Bill Clinton", "Michael Jordan", "Michelle Obama", "David Beckham"],
     details: [
       "అద్దం సాధారణంగా అదృశ్యమైనదాన్ని ప్రతిబింబిస్తుంది, మీ అంతర్జ్ఞానం దాదాపు అలానే చేస్తుంది — వ్యక్తులు మరియు పరిస్థితులపై ఒక అవగాహన సాధారణ హంచ్‌లకు చాలా మించి వెళ్తుంది, ఇతరులు ఆరవ ఇంద్రియం అని పిలిచే దానికి దగ్గరగా. ఆ బహుమతి లక్ష్యం ఎప్పుడూ కేవలం దాన్ని కలిగి ఉండడం కాదు; అది మీ కాకుండా ఇంకెవరి కోసమైనా ఉపయోగించబడడానికి.",
       "మాస్టర్ సంఖ్యను మోయడం అది చూస్తే అనిపించే దానికంటే భారీ భారం, మరియు 11 మినహాయింపు కాదు — స్వీయ-సంశయం మరియు నరాల, ఆందోళనకరమైన శక్తి ఈ మార్గంలో నీడగా నడుస్తాయి, మీరు తీసుకుంటున్నదానిపై నమ్మకం ఉంచడం — దాన్ని మళ్ళీ మళ్ళీ అనుమానించడం కాకుండా — నిజంగా కష్టంగా చేస్తుంది. ఇక్కడ చాలా పని ఆ నమ్మకంపై ఉంది, సున్నితత్వంపై కాదు — అది ఎప్పుడూ నిజంగా ప్రశ్నలో లేదు.",
@@ -187,7 +187,7 @@ window.I18N.data.te = {
     strengths: ["దృష్టిని నిర్మాణంగా మారుస్తారు", "అత్యంత పెద్ద స్థాయిలో పని చేస్తారు", "క్రమశిక్షణ అమలు", "ఆచరణాత్మక ఆదర్శవాదం"],
     challenges: ["స్వయంగా విధించుకున్న భారీ ఒత్తిడి", "సంభావ్యతను అందుకోకపోవడానికి భయం", "పరిధిలో అతిగా విస్తరించడం"],
     compatible: [4, 8, 11],
-    figures: ["Harriet Beecher Stowe", "Mark Twain", "Rachel Carson", "Anne Sexton", "Dalai Lama", "Paul McCartney", "Will Smith", "Richard Branson"],
+    figures: ["Harriet Beecher Stowe", "Mark Twain", "Ida B. Wells", "Rachel Carson", "Anne Sexton", "Dalai Lama", "Paul McCartney", "Richard Branson", "Will Smith"],
     details: [
       "నిర్మాణ ప్రణాళిక నిర్మించిన తర్వాత మాత్రమే విలువైనది, మరియు మీరు మిమ్మల్ని ఆ ప్రమాణానికి పట్టుకుంటారు — అస్పష్టమైన కలను మీరు నిజంగా లోపల నిలబడగలిగే దేదైనా చేయగల అత్యంత సమర్థులైన సంఖ్య. దానికి నిజమైన బరువు కూడా ఉంది: మీకు ఒక బహుమతి ఇవ్వబడింది మరియు ఇప్పుడు ప్రపంచానికి దాని ద్వారా నిర్మించిన ఏదో బాకీ ఉన్నట్లు అనిపించవచ్చు, అది ఏమిటో అర్థం చేసుకోవడానికి సంవత్సరాలు పట్టినా.",
       "మీని ఇతర కష్టపడి పని చేసే వ్యక్తుల నుండి వేరు చేసేది ప్రయత్నం కాదు, పరిధి — మీరు అరుదుగా నిచ్చెన ఎక్కాల్సి ఎక్కుతారు, మీరు మీ కంటే ముందు నిలిచే ఏదో వైపు నిర్మిస్తున్నారు. ఆ బాధ్యతా భావమే తప్పిపోవడానికి ఒక తీక్ష్ణమైన భయంగా మారవచ్చు, మరియు ఆ భయాన్ని గడ్డకట్టుకోవడం కాకుండా ఇంధనంగా కాల్చడం నేర్చుకోవడమే ఈ మార్గంలో అతిపెద్ద పని.",

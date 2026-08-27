@@ -47,7 +47,7 @@ window.I18N.data.th = {
     strengths: ["ริเริ่มได้ด้วยตัวเอง", "ความคิดสร้างสรรค์ดั้งเดิม", "ตัดสินใจได้ในยามกดดัน", "มีอำนาจโดยธรรมชาติ"],
     challenges: ["ขาดความอดทนต่อจังหวะของคนอื่น", "อาจแข็งกร้าวในความเห็นของตัวเอง", "มอบหมายงานให้คนอื่นได้ยาก"],
     compatible: [3, 5, 7],
-    figures: ["Elizabeth I", "Napoleon Bonaparte", "Susan B. Anthony", "Nikola Tesla", "Walt Disney", "Martin Luther King Jr.", "Maya Angelou", "Steve Jobs"],
+    figures: ["Elizabeth I", "William Shakespeare", "Isaac Newton", "George Washington", "Napoleon Bonaparte", "Ada Lovelace", "Emily Brontë", "Karl Marx", "Herman Melville", "Walt Whitman", "Florence Nightingale", "Susan B. Anthony", "Leo Tolstoy", "Alfred Nobel", "Nikola Tesla", "Rabindranath Tagore", "Charlie Chaplin", "Ernest Hemingway", "Walt Disney", "Grace Hopper", "Maya Angelou", "Martin Luther King Jr.", "Wangari Maathai", "Jim Morrison", "Bruce Springsteen", "Steve Jobs", "Eminem", "LeBron James", "Lady Gaga"],
     details: [
       "ประกายไฟไม่รอคำอนุญาต โดยปกติแล้วคุณจะเป็นคนแรกที่ยกมือ คนแรกที่ส่งงานฉบับร่าง หรือคนแรกที่ก้าวเข้าไปในห้องที่ไม่คุ้นเคย ไม่ใช่เพราะคุณไม่กลัว แต่เพราะการเคลื่อนไหวดีกว่ายืนค้างอยู่กับที่ขณะที่คุณยังไม่รู้ว่าตัวเองกลัวหรือเปล่า",
       "ทีมงานและความสัมพันธ์ต้องการให้คุณชะลอจังหวะลงเพื่อคนอื่น และนั่นคือส่วนที่ขัดใจบนเส้นทางนี้มากที่สุด คุณอยากตัดสินใจแบบเบ็ดเสร็จมากกว่าเจรจาต่อรอง ซึ่งทำให้คุณได้พื้นที่มากและเร็ว แต่คนรอบข้างอาจรู้สึกเหมือนนั่งอยู่ฝั่งหลังมากกว่าร่วมขับเคลื่อน",
@@ -61,7 +61,7 @@ window.I18N.data.th = {
     strengths: ["อ่านบรรยากาศได้ทันที", "ผู้ไกล่เกลี่ยที่อดทน", "ซื่อสัตย์อย่างลึกซึ้ง", "ใส่ใจในรายละเอียด"],
     challenges: ["หลีกเลี่ยงความขัดแย้ง", "ให้จนเกินไปโดยไม่ดูแลตัวเอง", "ลังเลเมื่ออยู่คนเดียว"],
     compatible: [4, 6, 8],
-    figures: ["Claude Monet", "Amelia Earhart", "Ella Fitzgerald", "Joe Biden", "Madonna", "Barack Obama", "Kobe Bryant", "Jennifer Lopez"],
+    figures: ["Elizabeth Cady Stanton", "Claude Monet", "Amelia Earhart", "Ella Fitzgerald", "Joe Biden", "Madonna", "Tony Robbins", "Barack Obama", "Jennifer Aniston", "Jennifer Lopez", "Kobe Bryant"],
     details: [
       "สะพานมีไว้เพื่อเชื่อมสองฝั่ง และนั่นคือวิถีที่คุณมักดำเนินชีวิต คุณวัดการตัดสินใจแทบทุกอย่างตั้งแต่งานไปถึงมิตรภาพด้วยคำถามว่ามันดึงผู้คนเข้าหากันหรือผลักพวกเขาออกจากกัน ความสัมพันธ์ที่ราบรื่นมีความหมายกับคุณมากกว่าความสัมพันธ์ที่ชนะ",
       "ความล้าปรากฏขึ้นเงียบๆ คุณอาจกลืนคำบ่นเพื่อหลีกเลี่ยงความตึงเครียด หรือปล่อยให้สิ่งที่ควรเรียกร้องผ่านไปโดยไม่พูด เพราะการผลักดันรู้สึกเหมือนกำลังเริ่มทะเลาะ เมื่อเวลาผ่านไป นั่นอาจแปลว่าคุณเป็นชื่อสุดท้ายในรายการคนที่ความต้องการจะได้รับการดูแล รวมถึงในรายการของคุณเองด้วย",
@@ -75,7 +75,7 @@ window.I18N.data.th = {
     strengths: ["สื่อสารได้อย่างน่าหลงใหล", "ไหวพริบเฉียบแหลม", "มองโลกในแง่ดี", "สัญชาตญาณทางศิลปะ"],
     challenges: ["กระจายสมาธิไปหลายโครงการ", "ใช้อารมณ์ขันเพื่อหลีกเลี่ยงความรู้สึกหนัก", "อารมณ์แปรปรวน"],
     compatible: [1, 5, 9],
-    figures: ["Jane Austen", "Charles Dickens", "Queen Victoria", "Franz Kafka", "Frida Kahlo", "Audrey Hepburn", "David Bowie", "Jackie Chan"],
+    figures: ["Andrew Jackson", "John Quincy Adams", "Jane Austen", "Charles Dickens", "Queen Victoria", "Anne Sullivan", "W.E.B. Du Bois", "Franz Kafka", "Frida Kahlo", "Indira Gandhi", "Shirley Chisholm", "Fidel Castro", "Thich Nhat Hanh", "Anne Frank", "Audrey Hepburn", "Wilma Mankiller", "David Bowie", "Hillary Clinton", "Jackie Chan", "John Travolta", "Chris Rock", "Vin Diesel", "Snoop Dogg", "Katy Perry"],
     details: [
       "มิวส์แปลงเกือบทุกอย่างให้กลายเป็นวัตถุดิบ วันที่แย่กลายเป็นเรื่องเล่าที่ดี ความคิดที่ผ่านมากลายเป็นประโยคที่คุ้มค่าเขียน คำพูดมาหาคุณง่ายดาย นั่นคือเหตุผลที่คนจำนวนมากบนเส้นทางนี้จบลงด้วยการยืนอยู่บนเวที หน้ากล้อง หรือมีชื่อโดยบรรทัดโดยไม่ได้วางแผนมาก่อน",
       "ดึงดูดคนเป็นส่วนที่ง่าย รักษาพวกเขาให้ใกล้คือส่วนที่ยากกว่า คุณอยากให้บทสนทนาสนุกและไหลลื่นมากกว่าจะนั่งอยู่กับความรู้สึกหนักๆ และความผูกพันที่ยาวนานอาจเริ่มรู้สึกเหมือนมันล้อมรั้วไว้ซึ่งความเป็นไปได้อีกมากมายที่ยังคุ้มค่าลองสัมผัส",
@@ -89,7 +89,7 @@ window.I18N.data.th = {
     strengths: ["จริยธรรมการทำงานที่ไม่ย่อท้อ", "น่าเชื่อถือในยามกดดัน", "นักวางแผนที่มีระเบียบ", "ซื่อสัตย์ต่อพันธะสัญญา"],
     challenges: ["ยึดติดกับกระบวนการ", "ต้านทานการเปลี่ยนแปลงกะทันหัน", "อาจทำงานหนักจนหมดแรง"],
     compatible: [2, 6, 8],
-    figures: ["Leonardo da Vinci", "Sitting Bull", "Marie Curie", "Sigmund Freud", "Harvey Milk", "Clint Eastwood", "Oprah Winfrey", "Bill Gates"],
+    figures: ["Leonardo da Vinci", "Sarah Josepha Hale", "Sitting Bull", "Sigmund Freud", "Marie Curie", "Guglielmo Marconi", "Frances Perkins", "Che Guevara", "Clint Eastwood", "Harvey Milk", "Oprah Winfrey", "Bill Gates", "Demi Moore", "Kim Kardashian"],
     details: [
       "รากฐานรับน้ำหนักโดยไม่ต้องประกาศ คุณแทบไม่ใช่เสียงที่ดังที่สุดในห้อง แต่มักเป็นสิ่งที่ทุกคนพึ่งพาเงียบๆ เพราะคุณรับมือกับความผิดหวังอย่างมีระเบียบแทนที่จะทำให้เป็นเรื่องใหญ่ แล้วก็เดินหน้าต่อไป",
       "ความไว้วางใจในวิธีการนั้น สะสมมานับปี ก็คือที่ที่เพดานตั้งอยู่เช่นกัน เมื่อคุณตัดสินใจแล้วว่าควรทำสิ่งหนึ่งอย่างไร วิธีที่ดีกว่าก็ยากที่จะผ่านประตูมาได้ วินัยที่ทำให้คุณน่าเชื่อถือก็ง่ายพอๆ กันที่จะทำให้คุณอัปเดตได้ยาก",
@@ -103,7 +103,7 @@ window.I18N.data.th = {
     strengths: ["ปรับตัวได้ทันที", "ความอยากรู้อยากเห็นที่ดึงดูดใจ", "ไม่กลัวการเปลี่ยนแปลง", "ทักษะที่หลากหลาย"],
     challenges: ["ความผูกพันรู้สึกอึดอัด", "กระสับกระส่าย เบื่อง่าย", "ตัดสินใจตามอารมณ์"],
     compatible: [1, 3, 7],
-    figures: ["Thomas Jefferson", "Vincent van Gogh", "Helen Keller", "Franklin D. Roosevelt", "Louis Armstrong", "Malcolm X", "Steven Spielberg", "Beyoncé"],
+    figures: ["Benjamin Franklin", "Thomas Jefferson", "Simón Bolívar", "Abraham Lincoln", "Charles Darwin", "Frédéric Chopin", "Søren Kierkegaard", "James Clerk Maxwell", "Vincent van Gogh", "Helen Keller", "Franklin D. Roosevelt", "Georgia O'Keeffe", "Clark Gable", "Louis Armstrong", "Malcolm X", "Steven Spielberg", "Denzel Washington", "J.K. Rowling", "Jay-Z", "Angelina Jolie", "Beyoncé", "Mark Zuckerberg", "Bruno Mars"],
     details: [
       "สายลมไม่ยึดอยู่กับทิศทางเดียวนาน คุณเรียนรู้จากการลงมือทำมากกว่าการวางแผนล่วงหน้า และในทันทีที่สิ่งใดหยุดสอนอะไรใหม่แก่คุณ บางส่วนในตัวคุณก็เริ่มมองหาสิ่งต่อไปที่คุ้มค่าไล่ตามแล้ว",
       "ความกระสับกระส่ายนั้นทำให้พบคนใหม่ง่ายแต่รักษาพวกเขาไว้ได้ยาก คุณใจกว้างและน่าตื่นเต้นในช่วงแรกของมิตรภาพหรือความรัก แต่แรงดึงให้เดินหน้าอาจมาถึงพอดีตอนที่ทุกอย่างกำลังจะลึกขึ้น และการอยู่เลยจุดนั้นต้องอาศัยความพยายามที่จงใจจริงๆ จากคุณ",
@@ -117,7 +117,7 @@ window.I18N.data.th = {
     strengths: ["ผู้ดูแลโดยธรรมชาติ", "ความรู้สึกยุติธรรมที่แข็งแกร่ง", "สร้างชุมชน", "จุดยึดที่เชื่อถือได้"],
     challenges: ["รับภาระมากเกินไป", "อาจควบคุม 'เพื่อประโยชน์ของเขา'", "ละเลยความต้องการของตัวเอง"],
     compatible: [2, 4, 9],
-    figures: ["James Madison", "Eleanor Roosevelt", "Albert Einstein", "Thomas Edison", "Agatha Christie", "Duke Ellington", "John Lennon", "Stevie Wonder"],
+    figures: ["Joan of Arc", "Galileo Galilei", "James Madison", "Elizabeth Fry", "Lucretia Mott", "Thomas Edison", "Albert Einstein", "Eleanor Roosevelt", "D. H. Lawrence", "Agatha Christie", "Charles de Gaulle", "Dwight D. Eisenhower", "Ho Chi Minh", "Duke Ellington", "Alan Turing", "Bayard Rustin", "Warren Buffett", "Jane Goodall", "Barbara Jordan", "John Lennon", "Neil Young", "Stevie Wonder"],
     details: [
       "เตาไฟทำให้ห้องอบอุ่นเพียงแค่อยู่ในนั้น ใครก็ตามที่อยู่ตรงหน้าคุณ ไม่ว่าจะเป็นคนแปลกหน้า เพื่อนสนิท หรือใครที่ปกติคุณไม่มีอะไรร่วมกัน มักได้รับการปฏิบัติแบบเดียวกันจากคุณ ความอดทน ความเคารพ และการเสนอความช่วยเหลืออย่างจริงใจ นั่นคือเหตุผลที่การให้คำปรึกษา การสอน และการเป็นพี่เลี้ยงมักพบคนบนเส้นทางนี้โดยที่ไม่ต้องออกตามหา",
       "สัญชาตญาณนั้นขยายออกไปนอกวงของคุณเอง การลุกขึ้นเพื่อเหตุการณ์หนึ่ง การสนับสนุนคนที่ถูกมองข้าม หรือเพียงแค่เป็นคนที่สังเกตเห็นว่าใครต้องการความช่วยเหลือ สำหรับคุณนั้นรู้สึกน้อยกว่าความเอื้อเฟื้อ และมากกว่าสิ่งที่ชัดเจนควรทำ",
@@ -131,7 +131,7 @@ window.I18N.data.th = {
     strengths: ["จิตใจวิเคราะห์ที่คมกริบ", "สบายใจเมื่ออยู่คนเดียว", "การศึกษาที่ลึกและมีสมาธิ", "ไว้วางใจสัญชาตญาณ"],
     challenges: ["ถอยหนีจากผู้อื่น", "คิดมากในการตัดสินใจ", "ปกป้องความรู้สึกอย่างเข้มแข็ง"],
     compatible: [1, 5, 11],
-    figures: ["Voltaire", "Louis Pasteur", "Winston Churchill", "John F. Kennedy", "Marilyn Monroe", "Stephen Hawking", "Princess Diana", "Elon Musk"],
+    figures: ["Voltaire", "Frederick Douglass", "Louis Pasteur", "Emily Dickinson", "Pyotr Tchaikovsky", "Marcel Proust", "Winston Churchill", "Golda Meir", "Barbara McClintock", "Josephine Baker", "Katharine Hepburn", "Fannie Lou Hamer", "John F. Kennedy", "Marilyn Monroe", "Fred Rogers", "Toni Morrison", "Ruth Bader Ginsburg", "Bruce Lee", "Muhammad Ali", "Stephen Hawking", "Freddie Mercury", "Antonio Banderas", "Princess Diana", "Julia Roberts", "Elon Musk", "Leonardo DiCaprio", "Novak Djokovic", "Taylor Swift"],
     details: [
       "ตะเกียงมีไว้เพื่อส่องทาง ไม่ใช่เพื่อฝูงชน คุณมักใช้เวลามากขึ้นในการพลิกคำถามอยู่คนเดียวมากกว่าพูดคุยออกมาดังๆ สิ่งที่ทำให้นิสัยนั้นมีประโยชน์มากกว่าแค่การเป็นคนเก็บตัวคือการจับคู่การวิเคราะห์ที่หนักแน่นเข้ากับความรู้สึกที่ถูกต้องโดยปกติ ดังนั้นคุณแทบไม่เคยยอมรับคำอธิบายแรกที่ปรากฏ",
       "คุณยินดีที่จะดำดิ่งในเรื่องหนึ่งตามเงื่อนไขของตัวเอง แต่หนังสือกฎที่งอไม่ได้เมื่อมีหลักฐานใหม่ปรากฏจะทำให้คุณเสียความสนใจอย่างรวดเร็ว ทั้งศาสนาที่จัดตั้งขึ้นและนโยบายสำนักงานก็เช่นกัน เวลาที่อยู่คนเดียวไม่ใช่การขาดทุนสำหรับคุณ มันคือเงื่อนไขเดียวที่ความคิดของคุณจะกระจ่างจริงๆ",
@@ -145,7 +145,7 @@ window.I18N.data.th = {
     strengths: ["ความทะเยอทะยานเชิงกลยุทธ์", "การตัดสินใจที่ดีเกี่ยวกับทรัพยากร", "ความเป็นผู้นำโดยธรรมชาติ", "ฟื้นตัวได้ดีหลังความล้มเหลว"],
     challenges: ["ผูกคุณค่าตัวเองกับผลลัพธ์", "อาจให้งานมาก่อนคน", "การต่อสู้เพื่ออำนาจ"],
     compatible: [2, 4, 22],
-    figures: ["Michelangelo", "Catherine the Great", "Ludwig van Beethoven", "Alexander Graham Bell", "Pablo Picasso", "Nelson Mandela", "Paul Newman", "Aretha Franklin"],
+    figures: ["Michelangelo", "Rembrandt", "Catherine the Great", "Ludwig van Beethoven", "Elizabeth Blackwell", "Harriet Tubman", "Andrew Carnegie", "Alexander Graham Bell", "Oscar Wilde", "Emmeline Pankhurst", "Rudyard Kipling", "Pablo Picasso", "Dorothy Day", "George Orwell", "Jonas Salk", "Nelson Mandela", "Rosalind Franklin", "James Baldwin", "Paul Newman", "Cesar Chavez", "Neil Armstrong", "Bob Dylan", "Aretha Franklin", "Barbra Streisand", "Martin Scorsese", "Aung San Suu Kyi", "Robin Williams", "Sandra Bullock", "Matt Damon", "Dwayne Johnson"],
     details: [
       "ตาชั่งวัดความพยายามเทียบกับผลลัพธ์ และคุณมักให้คะแนนชีวิตตัวเองด้วยวิธีเดียวกัน เป้าหมายยิ่งใหญ่ขึ้น การบรรลุมันก็ยิ่งมีความหมายมากขึ้น เงินและสถานะไม่ใช่เป้าหมายที่แท้จริงสำหรับคุณมากเท่ากับเป็นใบเสร็จที่พิสูจน์ว่างานเกิดขึ้นแล้ว",
       "การถูกบอกให้ทำโดยคนที่คุณไม่เคารพนั้นแทบไม่อาจทน คุณเป็นผู้นำตามธรรมชาติเหมือนการหายใจ ดังนั้นการต่อต้านอำนาจจึงเกือบจะอัตโนมัติสำหรับคุณ แม้ว่าการทำตามจะเสียค่าน้อยกว่าอย่างชัดเจน บทเรียนที่ช้ากว่าคือความสัมพันธ์ทุกอย่าง รวมถึงเจ้านาย ยังคงดำเนินด้วยการให้และรับ ไม่ใช่แค่การอ่านของคุณที่ถูกต้อง",
@@ -159,7 +159,7 @@ window.I18N.data.th = {
     strengths: ["ความเห็นอกเห็นใจที่ลึกซึ้ง", "อุดมคตินิยมในภาพรวม", "ใจกว้างด้วยเวลาและทรัพยากร", "มุมมองที่ฉลาดรอบรู้"],
     challenges: ["ปล่อยวางได้ยาก", "แนวโน้มผู้พลีชีพ", "ผิดหวังกับความเห็นแก่ตัวของผู้อื่น"],
     compatible: [3, 6, 33],
-    figures: ["Gustave Flaubert", "Mahatma Gandhi", "Carl Jung", "Virginia Woolf", "Mother Teresa", "Elvis Presley", "Bob Marley", "Malala Yousafzai"],
+    figures: ["Sojourner Truth", "Henry David Thoreau", "Maria Mitchell", "Gustave Flaubert", "Louisa May Alcott", "John Muir", "John D. Rockefeller", "Anton Chekhov", "Mahatma Gandhi", "Albert Schweitzer", "Carl Jung", "Virginia Woolf", "Khalil Gibran", "Zora Neale Hurston", "Marian Anderson", "Mother Teresa", "Jimmy Carter", "Elvis Presley", "Jimi Hendrix", "Bob Marley", "Prince", "Jim Carrey", "Whitney Houston", "Alicia Keys", "Serena Williams", "Ariana Grande", "Malala Yousafzai"],
     details: [
       "ขอบฟ้าได้มาจากการเดินไปหา และปัญญาแบบเฉพาะของคุณก็เช่นกัน ไม่ใช่ปรัชญาที่ยืมมา แต่เป็นสิ่งที่ตกค้างจากการได้ผ่านบางสิ่งมาจริงๆ และออกมาจากอีกด้านหนึ่ง ผู้คนพึ่งพาคุณด้วยเหตุผลนั้น และคุณมักจะยอมให้พวกเขา เพราะสิ่งที่คุณรู้ช่วยได้จริงๆ",
       "แรงดึงไปสู่บางสิ่งที่ยิ่งใหญ่กว่าตัวเอง ไม่ว่าจะเป็นทางจิตวิญญาณ ศาสนา หรือแค่ความรู้สึกในลำไส้ที่แข็งแกร่ง มักไหลอยู่ใต้พื้นผิวที่นี่ น้อยกว่าความเป็นนิสัยและมากกว่าเป็นน้ำถ่วง เมื่อตรรกะหมดกลางวิกฤต นั่นมักเป็นสิ่งที่ทำให้คุณมั่นคง",
@@ -173,7 +173,7 @@ window.I18N.data.th = {
     strengths: ["สัญชาตญาณที่เพิ่มสูงขึ้น", "สร้างแรงบันดาลใจผ่านการมีอยู่", "เห็นรูปแบบที่คนอื่นพลาด", "ความเห็นอกเห็นใจเชิงวิสัยทัศน์"],
     challenges: ["พลังงานที่ตึงเครียด เสี่ยงต่อความวิตกกังวล", "ตั้งมาตรฐานที่สูงเกินไปสำหรับตัวเอง", "รับรู้อารมณ์ของผู้อื่นอย่างเข้มข้นเกินไป"],
     compatible: [2, 7, 22],
-    figures: ["Julius Caesar", "Hans Christian Andersen", "Otto von Bismarck", "Jules Verne", "Booker T. Washington", "Beatrix Potter", "Coco Chanel", "Rosa Parks"],
+    figures: ["Julius Caesar", "Wolfgang Amadeus Mozart", "Hans Christian Andersen", "Otto von Bismarck", "Jules Verne", "Booker T. Washington", "Beatrix Potter", "Mary McLeod Bethune", "Coco Chanel", "Rosa Parks", "Bill Clinton", "Michael Jordan", "Michelle Obama", "David Beckham"],
     details: [
       "กระจกสะท้อนสิ่งที่มักมองไม่เห็น และนั่นใกล้กับสิ่งที่สัญชาตญาณของคุณทำ การอ่านผู้คนและสถานการณ์ที่ไปได้ไกลกว่าความรู้สึกธรรมดา ใกล้กับสิ่งที่คนอื่นเรียกว่าประสาทสัมผัสที่หก จุดประสงค์ของพรนั้นไม่เคยแค่เพื่อมีมัน มันถูกตั้งใจให้ใช้เพื่อคนอื่นนอกจากตัวคุณ",
       "การแบกเลขมหาบารมีเป็นภาระหนักกว่าที่ดูจากภายนอก และ 11 ก็ไม่ต่างกัน ความสงสัยในตัวเองและพลังงานที่ตึงเครียดและกังวลมักจะเงาอยู่บนเส้นทางนี้ ทำให้ยากอย่างแท้จริงที่จะไว้วางใจสิ่งที่คุณรับรู้แทนที่จะสงสัยซ้ำซาก งานส่วนใหญ่ที่นี่คือความไว้วางใจนั้น ไม่ใช่ความละเอียดอ่อนเอง ซึ่งไม่เคยเป็นปัญหาจริงๆ",
@@ -187,7 +187,7 @@ window.I18N.data.th = {
     strengths: ["เปลี่ยนวิสัยทัศน์ให้กลายเป็นโครงสร้าง", "ทำงานในระดับขนาดใหญ่", "การดำเนินงานที่มีวินัย", "อุดมคตินิยมเชิงปฏิบัติ"],
     challenges: ["ความกดดันที่กำหนดเองอย่างหนักหน่วง", "กลัวไม่บรรลุศักยภาพ", "ขยายขอบเขตมากเกินไป"],
     compatible: [4, 8, 11],
-    figures: ["Harriet Beecher Stowe", "Mark Twain", "Rachel Carson", "Anne Sexton", "Dalai Lama", "Paul McCartney", "Will Smith", "Richard Branson"],
+    figures: ["Harriet Beecher Stowe", "Mark Twain", "Ida B. Wells", "Rachel Carson", "Anne Sexton", "Dalai Lama", "Paul McCartney", "Richard Branson", "Will Smith"],
     details: [
       "พิมพ์เขียวมีคุณค่าก็ต่อเมื่อสร้างขึ้นมาแล้ว และนั่นคือมาตรฐานที่คุณมักจะยึดตัวเอง เลขที่มีความสามารถสูงสุดในการเปลี่ยนความฝันที่ยังเลือนรางให้กลายเป็นสิ่งที่คุณยืนอยู่ในนั้นได้จริงๆ มันมีน้ำหนักจริงๆ เช่นกัน อาจรู้สึกเหมือนคุณได้รับของขวัญที่คุณต้องค้างชำระโลกด้วยสิ่งที่สร้างจากมัน แม้ว่าจะต้องใช้เวลาหลายปีกว่าจะรู้ว่านั้นคืออะไร",
       "สิ่งที่แยกคุณออกจากคนที่ทำงานหนักคนอื่นๆ ไม่ใช่ความพยายาม แต่เป็นขอบเขต คุณไม่ค่อยปีนบันไดเพียงเพื่อปีน คุณกำลังสร้างไปสู่สิ่งที่ยังคงอยู่นานกว่าตัวคุณ ความรู้สึกถึงพันธะเดียวกันนั้นอาจเปลี่ยนเป็นความกลัวอย่างแหลมคมที่จะล้มเหลว และการเรียนรู้ที่จะเผาไหม้ความกลัวนั้นเป็นเชื้อเพลิงแทนที่จะแข็งค้างอยู่ใต้มันคืองานส่วนใหญ่",
