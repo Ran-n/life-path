@@ -139,8 +139,8 @@ h1 {
 
 .topbar-logo-svg {
   display: block;
-  width: 26px;
-  height: 26px;
+  width: 34px;
+  height: 34px;
 }
 
 .topbar-logo-svg .outer {
@@ -171,9 +171,10 @@ h1 {
   white-space: nowrap;
   font-family: var(--font-mono);
   color: var(--muted);
-  font-size: 0.58rem;
-  letter-spacing: 0.06em;
-  text-transform: lowercase;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
   user-select: none;
   transition: color 0.2s ease;
 }

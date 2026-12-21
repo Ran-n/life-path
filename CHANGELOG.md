@@ -6,6 +6,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ## [Unreleased]
 
+### Changed
+
+- The way back to breren.com, top left, shows the mark a little bigger (34 px) and the name as BREREN in capitals, as on every Breren site now.
+
 ### Added
 
 - Highlight figures on the same life path who share the exact same birth day and month: a "Same day" badge on each matching card (with a tooltip naming who else shares it), computed across a number's full figures list so matches are found even when the two people land on different pagination pages; localized across all 25 languages
