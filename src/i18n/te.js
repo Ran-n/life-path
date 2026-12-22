@@ -1,3 +1,9 @@
+/*
++ Authors: 	Ran# <ran.hash@proton.me>
++ Created: 	2026/12/22 09:57:37.016884
++ Revised: 	2026/12/22 10:07:53.016764
+*/
+
 window.I18N = window.I18N || { strings: {}, data: {} };
 
 window.I18N.strings.te = {
@@ -45,6 +51,14 @@ window.I18N.strings.te = {
 
   tabByDate: "తేదీ ద్వారా",
   tabByName: "పేరు ద్వారా",
+
+  docTitleIndex: "జీవన మార్గ సంఖ్య కాలిక్యులేటర్",
+  docTitleGuide: "జీవన మార్గ సంఖ్యల మార్గదర్శకం",
+  calendarDialogLabel: "మీ పుట్టిన తేదీని ఎంచుకోండి",
+  pagePrev: "మునుపటి పేజీ",
+  pageNext: "తదుపరి పేజీ",
+  breakdownSum: "మొత్తం",
+  filterLabel: "సంఖ్య ప్రకారం వడపోయండి",
 
   monthNames: ["జనవరి", "ఫిబ్రవరి", "మార్చి", "ఏప్రిల్", "మే", "జూన్", "జూలై", "ఆగస్టు", "సెప్టెంబర్", "అక్టోబర్", "నవంబర్", "డిసెంబర్"],
   weekdayShort: ["ఆ", "సో", "మం", "బు", "గు", "శు", "శ"]

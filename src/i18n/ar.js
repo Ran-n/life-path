@@ -1,3 +1,9 @@
+/*
++ Authors: 	Ran# <ran.hash@proton.me>
++ Created: 	2026/12/22 09:57:36.164855
++ Revised: 	2026/12/22 10:07:51.653742
+*/
+
 window.I18N = window.I18N || { strings: {}, data: {} };
 
 window.I18N.strings.ar = {
@@ -23,7 +29,7 @@ window.I18N.strings.ar = {
   eyebrowGuide: "الدائرة الكاملة",
   titleGuide: "دليل الأعداد",
   subtitleGuide: "كل موقع على الدائرة، نقاط قوته وظلاله، ومن وقف هناك.",
-  backToSetDate: "← حدّد تاريخك",
+  backToSetDate: "→ حدّد تاريخك",
   filterAll: "الكل",
   strengthsLabel: "نقاط القوة",
   challengesLabel: "التحديات",
@@ -45,6 +51,14 @@ window.I18N.strings.ar = {
 
   tabByDate: "حسب التاريخ",
   tabByName: "حسب الاسم",
+
+  docTitleIndex: "حاسبة رقم مسار الحياة",
+  docTitleGuide: "دليل أرقام مسار الحياة",
+  calendarDialogLabel: "اختر تاريخ ميلادك",
+  pagePrev: "الصفحة السابقة",
+  pageNext: "الصفحة التالية",
+  breakdownSum: "المجموع",
+  filterLabel: "التصفية حسب الرقم",
 
   monthNames: ["يناير", "فبراير", "مارس", "أبريل", "مايو", "يونيو", "يوليو", "أغسطس", "سبتمبر", "أكتوبر", "نوفمبر", "ديسمبر"],
   weekdayShort: ["ح", "ن", "ث", "ر", "خ", "ج", "س"]

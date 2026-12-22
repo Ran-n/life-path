@@ -1,3 +1,9 @@
+/*
++ Authors: 	Ran# <ran.hash@proton.me>
++ Created: 	2026/12/22 09:57:36.581535
++ Revised: 	2026/12/22 10:07:52.529956
+*/
+
 window.I18N = window.I18N || { strings: {}, data: {} };
 
 window.I18N.strings.gl = {
@@ -45,6 +51,14 @@ window.I18N.strings.gl = {
 
   tabByDate: "Por Data",
   tabByName: "Por Nome",
+
+  docTitleIndex: "Calculadora do número de Camiño de Vida",
+  docTitleGuide: "Guía dos números de Camiño de Vida",
+  calendarDialogLabel: "Escolle a túa data de nacemento",
+  pagePrev: "Páxina anterior",
+  pageNext: "Páxina seguinte",
+  breakdownSum: "Suma",
+  filterLabel: "Filtrar por número",
 
   monthNames: ["Xaneiro", "Febreiro", "Marzo", "Abril", "Maio", "Xuño", "Xullo", "Agosto", "Setembro", "Outubro", "Novembro", "Decembro"],
   weekdayShort: ["D", "L", "M", "X", "J", "V", "S"]

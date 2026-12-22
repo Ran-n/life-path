@@ -1,3 +1,9 @@
+/*
++ Authors: 	Ran# <ran.hash@proton.me>
++ Created: 	2026/12/22 09:57:37.049470
++ Revised: 	2026/12/22 10:07:53.072487
+*/
+
 window.I18N = window.I18N || { strings: {}, data: {} };
 
 window.I18N.strings.th = {
@@ -45,6 +51,14 @@ window.I18N.strings.th = {
 
   tabByDate: "ตามวันที่",
   tabByName: "ตามชื่อ",
+
+  docTitleIndex: "เครื่องคำนวณเลขเส้นทางชีวิต",
+  docTitleGuide: "คู่มือเลขเส้นทางชีวิต",
+  calendarDialogLabel: "เลือกวันเกิดของคุณ",
+  pagePrev: "หน้าก่อนหน้า",
+  pageNext: "หน้าถัดไป",
+  breakdownSum: "ผลรวม",
+  filterLabel: "กรองตามตัวเลข",
 
   monthNames: ["มกราคม", "กุมภาพันธ์", "มีนาคม", "เมษายน", "พฤษภาคม", "มิถุนายน", "กรกฎาคม", "สิงหาคม", "กันยายน", "ตุลาคม", "พฤศจิกายน", "ธันวาคม"],
   weekdayShort: ["อา", "จ", "อ", "พ", "พฤ", "ศ", "ส"]

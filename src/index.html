@@ -1,18 +1,36 @@
+<!--
++ Authors: 	Ran# <ran.hash@proton.me>
++ Created: 	2026/12/22 09:57:35.976080
++ Revised: 	2026/12/22 10:07:51.291388
+-->
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Find your numerology Life Path Number from your birth date, read what it means, and see which well-known people share it.">
 <script>
+// Sets the theme before the stylesheet paints, so the page never flashes the
+// wrong one: ?theme= from breren.com, then the visitor's saved choice, then
+// the system's. Storage errors are reported by storage.js once it loads.
 (function () {
   var STORAGE_KEY = 'lifepath-theme';
   var fromQuery = new URLSearchParams(location.search).get('theme');
-  var theme = (fromQuery === 'light' || fromQuery === 'dark') ? fromQuery : (localStorage.getItem(STORAGE_KEY) || 'dark');
-  if (fromQuery) localStorage.setItem(STORAGE_KEY, theme);
+  var stored = null;
+  try { stored = localStorage.getItem(STORAGE_KEY); } catch (e) { /* reported once by storage.js */ }
+  var valid = function (v) { return v === 'light' || v === 'dark'; };
+  var theme = valid(fromQuery) ? fromQuery
+    : valid(stored) ? stored
+    : (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+  if (valid(fromQuery)) {
+    try { localStorage.setItem(STORAGE_KEY, theme); } catch (e) { /* reported once by storage.js */ }
+  }
   document.documentElement.setAttribute('data-theme', theme);
 })();
 </script>
 <title>Life Path Number Calculator</title>
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -84,15 +102,15 @@
       <div class="dob-picker">
         <div class="dob-row">
           <div class="dob-field">
-            <input type="number" id="dobYear" aria-labelledby="dobLabel" placeholder="YYYY" autocomplete="off">
+            <input type="number" id="dobYear" aria-labelledby="dobLabel txtYearLabel" placeholder="YYYY" autocomplete="off">
             <span class="dob-field-label" id="txtYearLabel"></span>
           </div>
           <div class="dob-field">
-            <input type="text" id="dobMonth" aria-labelledby="dobLabel" placeholder="MM" autocomplete="off">
+            <input type="text" id="dobMonth" aria-labelledby="dobLabel txtMonthLabel" placeholder="MM" autocomplete="off">
             <span class="dob-field-label" id="txtMonthLabel"></span>
           </div>
           <div class="dob-field">
-            <input type="number" id="dobDay" aria-labelledby="dobLabel" placeholder="DD" autocomplete="off">
+            <input type="number" id="dobDay" aria-labelledby="dobLabel txtDayLabel" placeholder="DD" autocomplete="off">
             <span class="dob-field-label" id="txtDayLabel"></span>
           </div>
           <div class="dob-field dob-field-toggle">
@@ -105,10 +123,10 @@
           </div>
         </div>
 
-        <div id="dobPopup" class="dob-popup" role="dialog" aria-label="Choose date of birth" hidden>
+        <div id="dobPopup" class="dob-popup" role="dialog" hidden>
           <div class="dob-popup-jump">
-            <select id="calYear" aria-label="Year"></select>
-            <select id="calMonth" aria-label="Month"></select>
+            <select id="calYear"></select>
+            <select id="calMonth"></select>
           </div>
           <div class="dob-weekdays" id="dobWeekdays"></div>
           <div id="calGrid" class="dob-grid"></div>
@@ -121,7 +139,7 @@
         <input type="text" id="personSearch" list="personNamesList" autocomplete="off" spellcheck="false">
         <datalist id="personNamesList"></datalist>
       </div>
-      <p class="lookup-error" id="lookupError" hidden></p>
+      <p class="lookup-error" id="lookupError" role="alert" hidden></p>
     </div>
 
     <button id="submitBtn" type="button"></button>
@@ -136,13 +154,14 @@
     <div class="meaning" id="meaning"></div>
     <div class="details" id="details"></div>
     <div class="figures" id="figures"></div>
-    <button class="breakdown-toggle" id="toggleBreakdown"></button>
+    <button type="button" class="breakdown-toggle" id="toggleBreakdown" aria-expanded="false" aria-controls="breakdown"></button>
     <div class="breakdown" id="breakdown" style="display:none;"></div>
   </div>
 
   <footer id="txtFooter"></footer>
 </div>
 
+<script src="storage.js"></script>
 <script src="data.js"></script>
 <script src="wheel.js"></script>
 <script src="theme.js"></script>
@@ -179,7 +198,8 @@
     while (n > 9 && n !== 11 && n !== 22 && n !== 33) {
       const digits = String(n).split('').map(Number);
       const next = digits.reduce((a, b) => a + b, 0);
-      steps.push(`${digits.join(' + ')} = ${next}`);
+      // Isolated left to right, so the sums read the same in Arabic, Persian and Urdu.
+      steps.push(`\u2066${digits.join(' + ')} = ${next}\u2069`);
       n = next;
     }
     return n;
@@ -188,26 +208,26 @@
   function calculateLifePath(year, month, day) {
     const steps = [];
 
-    steps.push(`Month: ${month}`);
+    steps.push(`${I18N.t('monthFieldLabel')}: ${month}`);
     const mSteps = [];
     const m = reduce(month, mSteps);
     mSteps.forEach(s => steps.push('  ' + s));
     steps.push(`  -> ${m}`);
 
-    steps.push(`Day: ${day}`);
+    steps.push(`${I18N.t('dayFieldLabel')}: ${day}`);
     const dSteps = [];
     const d = reduce(day, dSteps);
     dSteps.forEach(s => steps.push('  ' + s));
     steps.push(`  -> ${d}`);
 
-    steps.push(`Year: ${year}`);
+    steps.push(`${I18N.t('yearFieldLabel')}: ${year}`);
     const ySteps = [];
     const y = reduce(year, ySteps);
     ySteps.forEach(s => steps.push('  ' + s));
     steps.push(`  -> ${y}`);
 
     const total = m + d + y;
-    steps.push(`Sum: ${m} + ${d} + ${y} = ${total}`);
+    steps.push(`${I18N.t('breakdownSum')}: \u2066${m} + ${d} + ${y} = ${total}\u2069`);
 
     const finalSteps = [];
     const result = reduce(total, finalSteps);
@@ -222,6 +242,7 @@
   Theme.setupThemeToggle(I18N.t);
 
   const DOB_STORAGE_KEY = 'lifepath-dob';
+  const TAB_STORAGE_KEY = 'lifepath-input-tab';
   const currentYear = new Date().getFullYear();
 
   function daysInMonth(year, month) {
@@ -281,15 +302,15 @@
   function saveDob() {
     const selected = getSelected();
     if (selected) {
-      localStorage.setItem(DOB_STORAGE_KEY, JSON.stringify(selected));
+      SafeStorage.set(DOB_STORAGE_KEY, JSON.stringify(selected));
     } else if (!yearInput.value && !monthInput.value && !dayInput.value) {
-      localStorage.removeItem(DOB_STORAGE_KEY);
+      SafeStorage.remove(DOB_STORAGE_KEY);
     }
   }
 
   function loadDob() {
     try {
-      const raw = localStorage.getItem(DOB_STORAGE_KEY);
+      const raw = SafeStorage.get(DOB_STORAGE_KEY);
       if (!raw) return;
       const saved = JSON.parse(raw);
       if (!saved || !saved.year || !saved.month || !saved.day) return;
@@ -297,7 +318,8 @@
       monthInput.value = saved.month;
       dayInput.value = saved.day;
     } catch (e) {
-      localStorage.removeItem(DOB_STORAGE_KEY);
+      console.warn('Life Path: the saved birth date was unreadable and has been cleared.', e);
+      SafeStorage.remove(DOB_STORAGE_KEY);
     }
   }
 
@@ -305,7 +327,7 @@
     yearInput.value = '';
     monthInput.value = '';
     dayInput.value = '';
-    localStorage.removeItem(DOB_STORAGE_KEY);
+    SafeStorage.remove(DOB_STORAGE_KEY);
     updateClearVisibility();
     resultEl.classList.remove('visible');
     yearInput.focus();
@@ -330,7 +352,7 @@
       cell.textContent = d;
       if (selected && selected.year === viewYear && selected.month === viewMonth + 1 && selected.day === d) {
         cell.classList.add('dob-day-selected');
-        cell.setAttribute('aria-selected', 'true');
+        cell.setAttribute('aria-pressed', 'true');
       }
       cell.addEventListener('click', () => {
         yearInput.value = viewYear;
@@ -392,7 +414,10 @@
   });
 
   document.addEventListener('keydown', (e) => {
-    if (e.key === 'Escape' && !popup.hidden) closePopup();
+    if (e.key === 'Escape' && !popup.hidden) {
+      closePopup();
+      trigger.focus();
+    }
   });
 
   const submitBtn = document.getElementById('submitBtn');
@@ -428,6 +453,7 @@
     dobPanel.hidden = !isDob;
     namePanel.hidden = isDob;
     submitBtn.textContent = I18N.t(isDob ? 'calculateBtn' : 'lookupBtn');
+    SafeStorage.set(TAB_STORAGE_KEY, tab);
     if (focusPanel) (isDob ? yearInput : personSearchInput).focus();
   }
 
@@ -445,6 +471,7 @@
   toggleBtn.addEventListener('click', () => {
     breakdownShowing = breakdownEl.style.display === 'none';
     breakdownEl.style.display = breakdownShowing ? 'block' : 'none';
+    toggleBtn.setAttribute('aria-expanded', String(breakdownShowing));
     toggleBtn.textContent = I18N.t(breakdownShowing ? 'hideWorking' : 'showWorking');
   });
 
@@ -479,6 +506,7 @@
     breakdownEl.textContent = opts.breakdown || '';
     breakdownEl.style.display = 'none';
     breakdownShowing = false;
+    toggleBtn.setAttribute('aria-expanded', 'false');
     toggleBtn.textContent = I18N.t('showWorking');
     resultEl.classList.add('visible');
   }
@@ -494,14 +522,21 @@
     }
     saveDob();
     const { year, month, day } = selected;
-    const { result, breakdown } = calculateLifePath(year, month, day);
-    lastRender = () => showResult(result, { breakdown });
+    // Worked out again on every render, so the working follows a language change.
+    lastRender = () => {
+      const { result, breakdown } = calculateLifePath(year, month, day);
+      showResult(result, { breakdown });
+    };
     lastRender();
     resultEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
   }
 
   function populatePersonList() {
-    personNamesListEl.innerHTML = allFigureNames().map(name => `<option value="${name}"></option>`).join('');
+    personNamesListEl.replaceChildren(...allFigureNames().map(name => {
+      const option = document.createElement('option');
+      option.value = name;
+      return option;
+    }));
   }
 
   function doPersonLookup() {
@@ -534,9 +569,11 @@
     }
   });
 
-  setActiveTab('dob', false);
+  setActiveTab(SafeStorage.get(TAB_STORAGE_KEY) === 'name' ? 'name' : 'dob', false);
 
   function applyTexts() {
+    document.title = I18N.t('docTitleIndex');
+    Theme.updateLabel(I18N.t);
     document.getElementById('txtEyebrow').textContent = I18N.t('eyebrowIndex');
     document.getElementById('txtTitle').textContent = I18N.t('titleIndex');
     document.getElementById('txtSubtitle').textContent = I18N.t('subtitleIndex');
@@ -548,6 +585,9 @@
     document.getElementById('txtMonthLabel').textContent = I18N.t('monthFieldLabel');
     document.getElementById('txtDayLabel').textContent = I18N.t('dayFieldLabel');
     trigger.setAttribute('aria-label', I18N.t('openCalendar'));
+    popup.setAttribute('aria-label', I18N.t('calendarDialogLabel'));
+    yearSelect.setAttribute('aria-label', I18N.t('yearFieldLabel'));
+    monthSelect.setAttribute('aria-label', I18N.t('monthFieldLabel'));
     toggleBtn.textContent = I18N.t(breakdownShowing ? 'hideWorking' : 'showWorking');
     document.getElementById('txtFooter').textContent = I18N.t('footerIndex');
     tabDobBtn.textContent = I18N.t('tabByDate');

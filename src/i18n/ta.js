@@ -1,3 +1,9 @@
+/*
++ Authors: 	Ran# <ran.hash@proton.me>
++ Created: 	2026/12/22 09:57:36.979698
++ Revised: 	2026/12/22 10:07:52.966492
+*/
+
 window.I18N = window.I18N || { strings: {}, data: {} };
 
 window.I18N.strings.ta = {
@@ -45,6 +51,14 @@ window.I18N.strings.ta = {
 
   tabByDate: "தேதி வழியாக",
   tabByName: "பெயர் வழியாக",
+
+  docTitleIndex: "வாழ்க்கைப் பாதை எண் கணிப்பான்",
+  docTitleGuide: "வாழ்க்கைப் பாதை எண்கள் வழிகாட்டி",
+  calendarDialogLabel: "உங்கள் பிறந்த தேதியைத் தேர்ந்தெடுக்கவும்",
+  pagePrev: "முந்தைய பக்கம்",
+  pageNext: "அடுத்த பக்கம்",
+  breakdownSum: "கூட்டுத்தொகை",
+  filterLabel: "எண் வாரியாக வடிகட்டு",
 
   monthNames: ["ஜனவரி", "பிப்ரவரி", "மார்ச்", "ஏப்ரல்", "மே", "ஜூன்", "ஜூலை", "ஆகஸ்ட்", "செப்டம்பர்", "அக்டோபர்", "நவம்பர்", "டிசம்பர்"],
   weekdayShort: ["ஞா", "தி", "செ", "பு", "வி", "வெ", "ச"]

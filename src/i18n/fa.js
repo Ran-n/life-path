@@ -1,3 +1,9 @@
+/*
++ Authors: 	Ran# <ran.hash@proton.me>
++ Created: 	2026/12/22 09:57:36.466817
++ Revised: 	2026/12/22 10:07:52.454822
+*/
+
 window.I18N = window.I18N || { strings: {}, data: {} };
 
 window.I18N.strings.fa = {
@@ -23,7 +29,7 @@ window.I18N.strings.fa = {
   eyebrowGuide: "صفحه کامل",
   titleGuide: "راهنمای اعداد",
   subtitleGuide: "هر موقعیت در صفحه، نقاط قوت و سایه‌هایش، و کسانی که در آن‌جا ایستاده‌اند.",
-  backToSetDate: "← تاریخت را تنظیم کن",
+  backToSetDate: "→ تاریخت را تنظیم کن",
   filterAll: "همه",
   strengthsLabel: "نقاط قوت",
   challengesLabel: "چالش‌ها",
@@ -45,6 +51,14 @@ window.I18N.strings.fa = {
 
   tabByDate: "بر اساس تاریخ",
   tabByName: "بر اساس نام",
+
+  docTitleIndex: "محاسبه‌گر عدد مسیر زندگی",
+  docTitleGuide: "راهنمای اعداد مسیر زندگی",
+  calendarDialogLabel: "تاریخ تولدت را انتخاب کن",
+  pagePrev: "صفحهٔ قبل",
+  pageNext: "صفحهٔ بعد",
+  breakdownSum: "مجموع",
+  filterLabel: "فیلتر بر اساس عدد",
 
   monthNames: ["ژانویه", "فوریه", "مارس", "آوریل", "مه", "ژوئن", "ژوئیه", "اوت", "سپتامبر", "اکتبر", "نوامبر", "دسامبر"],
   weekdayShort: ["ی", "د", "س", "چ", "پ", "ج", "ش"]

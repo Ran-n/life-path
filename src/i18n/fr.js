@@ -1,3 +1,9 @@
+/*
++ Authors: 	Ran# <ran.hash@proton.me>
++ Created: 	2026/12/22 09:57:36.528697
++ Revised: 	2026/12/22 10:07:52.493056
+*/
+
 window.I18N = window.I18N || { strings: {}, data: {} };
 
 window.I18N.strings.fr = {
@@ -45,6 +51,14 @@ window.I18N.strings.fr = {
 
   tabByDate: "Par Date",
   tabByName: "Par Nom",
+
+  docTitleIndex: "Calculateur du nombre de Chemin de Vie",
+  docTitleGuide: "Guide des nombres de Chemin de Vie",
+  calendarDialogLabel: "Choisissez votre date de naissance",
+  pagePrev: "Page précédente",
+  pageNext: "Page suivante",
+  breakdownSum: "Somme",
+  filterLabel: "Filtrer par nombre",
 
   monthNames: ["Janvier", "Février", "Mars", "Avril", "Mai", "Juin", "Juillet", "Août", "Septembre", "Octobre", "Novembre", "Décembre"],
   weekdayShort: ["D", "L", "M", "M", "J", "V", "S"]

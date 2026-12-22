@@ -1,3 +1,9 @@
+/*
++ Authors: 	Ran# <ran.hash@proton.me>
++ Created: 	2026/12/22 09:57:37.095477
++ Revised: 	2026/12/22 10:07:53.137068
+*/
+
 window.I18N = window.I18N || { strings: {}, data: {} };
 
 window.I18N.strings.tr = {
@@ -45,6 +51,14 @@ window.I18N.strings.tr = {
 
   tabByDate: "Tarihe Göre",
   tabByName: "İsme Göre",
+
+  docTitleIndex: "Yaşam Yolu Sayısı Hesaplayıcı",
+  docTitleGuide: "Yaşam Yolu Sayıları Rehberi",
+  calendarDialogLabel: "Doğum tarihinizi seçin",
+  pagePrev: "Önceki sayfa",
+  pageNext: "Sonraki sayfa",
+  breakdownSum: "Toplam",
+  filterLabel: "Sayıya göre süz",
 
   monthNames: ["Ocak", "Şubat", "Mart", "Nisan", "Mayıs", "Haziran", "Temmuz", "Ağustos", "Eylül", "Ekim", "Kasım", "Aralık"],
   weekdayShort: ["Pz", "Pt", "Sa", "Ça", "Pe", "Cu", "Ct"]

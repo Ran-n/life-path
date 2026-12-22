@@ -1,3 +1,9 @@
+/*
++ Authors: 	Ran# <ran.hash@proton.me>
++ Created: 	2026/12/22 09:57:36.756043
++ Revised: 	2026/12/22 10:07:52.684119
+*/
+
 window.I18N = window.I18N || { strings: {}, data: {} };
 
 window.I18N.strings.ja = {
@@ -45,6 +51,14 @@ window.I18N.strings.ja = {
 
   tabByDate: "日付で",
   tabByName: "名前で",
+
+  docTitleIndex: "ライフパスナンバー計算",
+  docTitleGuide: "ライフパスナンバーガイド",
+  calendarDialogLabel: "生年月日を選択",
+  pagePrev: "前のページ",
+  pageNext: "次のページ",
+  breakdownSum: "合計",
+  filterLabel: "数字で絞り込む",
 
   monthNames: ["1月", "2月", "3月", "4月", "5月", "6月", "7月", "8月", "9月", "10月", "11月", "12月"],
   weekdayShort: ["日", "月", "火", "水", "木", "金", "土"]

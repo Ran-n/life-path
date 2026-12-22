@@ -1,3 +1,9 @@
+/*
++ Authors: 	Ran# <ran.hash@proton.me>
++ Created: 	2026/12/22 09:57:37.175166
++ Revised: 	2026/12/22 10:07:53.298149
+*/
+
 window.I18N = window.I18N || { strings: {}, data: {} };
 
 window.I18N.strings.vi = {
@@ -45,6 +51,14 @@ window.I18N.strings.vi = {
 
   tabByDate: "Theo Ngày",
   tabByName: "Theo Tên",
+
+  docTitleIndex: "Máy tính Con Số Đường Đời",
+  docTitleGuide: "Hướng dẫn Con Số Đường Đời",
+  calendarDialogLabel: "Chọn ngày sinh của bạn",
+  pagePrev: "Trang trước",
+  pageNext: "Trang sau",
+  breakdownSum: "Tổng",
+  filterLabel: "Lọc theo số",
 
   monthNames: ["Tháng Một", "Tháng Hai", "Tháng Ba", "Tháng Tư", "Tháng Năm", "Tháng Sáu", "Tháng Bảy", "Tháng Tám", "Tháng Chín", "Tháng Mười", "Tháng Mười Một", "Tháng Mười Hai"],
   weekdayShort: ["CN", "T2", "T3", "T4", "T5", "T6", "T7"]

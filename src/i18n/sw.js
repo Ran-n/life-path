@@ -1,3 +1,9 @@
+/*
++ Authors: 	Ran# <ran.hash@proton.me>
++ Created: 	2026/12/22 09:57:36.943074
++ Revised: 	2026/12/22 10:07:52.924521
+*/
+
 window.I18N = window.I18N || { strings: {}, data: {} };
 
 window.I18N.strings.sw = {
@@ -45,6 +51,14 @@ window.I18N.strings.sw = {
 
   tabByDate: "Kwa Tarehe",
   tabByName: "Kwa Jina",
+
+  docTitleIndex: "Kikokotoo cha Nambari ya Njia ya Maisha",
+  docTitleGuide: "Mwongozo wa Nambari za Njia ya Maisha",
+  calendarDialogLabel: "Chagua tarehe yako ya kuzaliwa",
+  pagePrev: "Ukurasa uliotangulia",
+  pageNext: "Ukurasa unaofuata",
+  breakdownSum: "Jumla",
+  filterLabel: "Chuja kwa nambari",
 
   monthNames: ["Januari", "Februari", "Machi", "Aprili", "Mei", "Juni", "Julai", "Agosti", "Septemba", "Oktoba", "Novemba", "Desemba"],
   weekdayShort: ["J", "J", "T", "A", "A", "I", "J"]

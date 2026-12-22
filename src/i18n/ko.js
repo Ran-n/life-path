@@ -1,3 +1,9 @@
+/*
++ Authors: 	Ran# <ran.hash@proton.me>
++ Created: 	2026/12/22 09:57:36.794086
++ Revised: 	2026/12/22 10:07:52.722148
+*/
+
 window.I18N = window.I18N || { strings: {}, data: {} };
 
 window.I18N.strings.ko = {
@@ -45,6 +51,14 @@ window.I18N.strings.ko = {
 
   tabByDate: "날짜로",
   tabByName: "이름으로",
+
+  docTitleIndex: "라이프 패스 넘버 계산기",
+  docTitleGuide: "라이프 패스 넘버 가이드",
+  calendarDialogLabel: "생년월일 선택",
+  pagePrev: "이전 페이지",
+  pageNext: "다음 페이지",
+  breakdownSum: "합계",
+  filterLabel: "숫자로 거르기",
 
   monthNames: ["1월", "2월", "3월", "4월", "5월", "6월", "7월", "8월", "9월", "10월", "11월", "12월"],
   weekdayShort: ["일", "월", "화", "수", "목", "금", "토"]

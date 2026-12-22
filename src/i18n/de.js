@@ -1,3 +1,9 @@
+/*
++ Authors: 	Ran# <ran.hash@proton.me>
++ Created: 	2026/12/22 09:57:36.239319
++ Revised: 	2026/12/22 10:07:51.792938
+*/
+
 window.I18N = window.I18N || { strings: {}, data: {} };
 
 window.I18N.strings.de = {
@@ -45,6 +51,14 @@ window.I18N.strings.de = {
 
   tabByDate: "Nach Datum",
   tabByName: "Nach Name",
+
+  docTitleIndex: "Lebenspfad-Zahl berechnen",
+  docTitleGuide: "Leitfaden zu den Lebenspfad-Zahlen",
+  calendarDialogLabel: "Geburtsdatum wählen",
+  pagePrev: "Vorherige Seite",
+  pageNext: "Nächste Seite",
+  breakdownSum: "Summe",
+  filterLabel: "Nach Zahl filtern",
 
   monthNames: ["Januar", "Februar", "März", "April", "Mai", "Juni", "Juli", "August", "September", "Oktober", "November", "Dezember"],
   weekdayShort: ["S", "M", "D", "M", "D", "F", "S"]

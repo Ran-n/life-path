@@ -1,3 +1,9 @@
+/*
++ Authors: 	Ran# <ran.hash@proton.me>
++ Created: 	2026/12/22 09:57:36.624587
++ Revised: 	2026/12/22 10:07:52.572510
+*/
+
 window.I18N = window.I18N || { strings: {}, data: {} };
 
 window.I18N.strings.hi = {
@@ -45,6 +51,14 @@ window.I18N.strings.hi = {
 
   tabByDate: "तिथि से",
   tabByName: "नाम से",
+
+  docTitleIndex: "जीवन पथ अंक कैलकुलेटर",
+  docTitleGuide: "जीवन पथ अंक मार्गदर्शिका",
+  calendarDialogLabel: "अपनी जन्म तिथि चुनें",
+  pagePrev: "पिछला पृष्ठ",
+  pageNext: "अगला पृष्ठ",
+  breakdownSum: "योग",
+  filterLabel: "अंक के अनुसार छाँटें",
 
   monthNames: ["जनवरी", "फ़रवरी", "मार्च", "अप्रैल", "मई", "जून", "जुलाई", "अगस्त", "सितंबर", "अक्टूबर", "नवंबर", "दिसंबर"],
   weekdayShort: ["र", "सो", "मं", "बु", "गु", "शु", "श"]

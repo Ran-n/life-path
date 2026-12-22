@@ -1,3 +1,9 @@
+/*
++ Authors: 	Ran# <ran.hash@proton.me>
++ Created: 	2026/12/22 09:57:37.135231
++ Revised: 	2026/12/22 10:07:53.190505
+*/
+
 window.I18N = window.I18N || { strings: {}, data: {} };
 
 window.I18N.strings.ur = {
@@ -23,7 +29,7 @@ window.I18N.strings.ur = {
   eyebrowGuide: "پوری ڈائل",
   titleGuide: "اعداد کی رہنمائی",
   subtitleGuide: "ڈائل پر ہر مقام، اس کی خوبیاں اور سائے، اور وہاں کون کھڑا رہا۔",
-  backToSetDate: "← اپنی تاریخ مقرر کریں",
+  backToSetDate: "→ اپنی تاریخ مقرر کریں",
   filterAll: "سب",
   strengthsLabel: "خوبیاں",
   challengesLabel: "چیلنجز",
@@ -45,6 +51,14 @@ window.I18N.strings.ur = {
 
   tabByDate: "تاریخ سے",
   tabByName: "نام سے",
+
+  docTitleIndex: "زندگی کے راستے کے عدد کا کیلکولیٹر",
+  docTitleGuide: "زندگی کے راستے کے اعداد کی رہنمائی",
+  calendarDialogLabel: "اپنی تاریخ پیدائش منتخب کریں",
+  pagePrev: "پچھلا صفحہ",
+  pageNext: "اگلا صفحہ",
+  breakdownSum: "مجموعہ",
+  filterLabel: "عدد کے لحاظ سے چھانٹیں",
 
   monthNames: ["جنوری", "فروری", "مارچ", "اپریل", "مئی", "جون", "جولائی", "اگست", "ستمبر", "اکتوبر", "نومبر", "دسمبر"],
   weekdayShort: ["ا", "پ", "م", "ب", "ج", "ج", "ہ"]

@@ -1,3 +1,9 @@
+/*
++ Authors: 	Ran# <ran.hash@proton.me>
++ Created: 	2026/12/22 09:57:36.201576
++ Revised: 	2026/12/22 10:07:51.737042
+*/
+
 window.I18N = window.I18N || { strings: {}, data: {} };
 
 window.I18N.strings.bn = {
@@ -45,6 +51,14 @@ window.I18N.strings.bn = {
 
   tabByDate: "তারিখ অনুযায়ী",
   tabByName: "নাম অনুযায়ী",
+
+  docTitleIndex: "জীবনের পথ সংখ্যা ক্যালকুলেটর",
+  docTitleGuide: "জীবনের পথ সংখ্যা নির্দেশিকা",
+  calendarDialogLabel: "আপনার জন্মতারিখ বেছে নিন",
+  pagePrev: "আগের পৃষ্ঠা",
+  pageNext: "পরের পৃষ্ঠা",
+  breakdownSum: "যোগফল",
+  filterLabel: "সংখ্যা অনুযায়ী বাছুন",
 
   monthNames: ["জানুয়ারি", "ফেব্রুয়ারি", "মার্চ", "এপ্রিল", "মে", "জুন", "জুলাই", "আগস্ট", "সেপ্টেম্বর", "অক্টোবর", "নভেম্বর", "ডিসেম্বর"],
   weekdayShort: ["র", "স", "ম", "বু", "বৃ", "শু", "শ"]

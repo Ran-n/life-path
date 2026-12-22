@@ -1,3 +1,9 @@
+/*
++ Authors: 	Ran# <ran.hash@proton.me>
++ Created: 	2026/12/22 09:57:36.054885
++ Revised: 	2026/12/22 10:07:51.383374
+*/
+
 @import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,500&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap');
 
 :root {
@@ -36,6 +42,9 @@ html[data-theme="light"] {
 }
 
 * { box-sizing: border-box; }
+
+/* The hidden attribute always wins over a component's own display value. */
+[hidden] { display: none !important; }
 
 /* Suppresses per-element transitions for one frame during a theme switch so
    every color on the page flips atomically instead of animating in at
@@ -179,7 +188,8 @@ h1 {
   transition: color 0.2s ease;
 }
 
-.topbar-brand:hover .topbar-logo-caption {
+.topbar-brand:hover .topbar-logo-caption,
+.topbar-brand:focus-within .topbar-logo-caption {
   color: var(--brass-bright);
 }
 
@@ -284,7 +294,7 @@ h1 {
   position: absolute;
   z-index: 30;
   top: calc(100% + 8px);
-  right: 0;
+  inset-inline-end: 0;
   min-width: 190px;
   max-height: 320px;
   overflow-y: auto;
@@ -858,8 +868,11 @@ button:focus-visible {
 
 .meaning {
   background: var(--brass-soft);
-  border-left: 2px solid var(--brass);
-  border-radius: 0 3px 3px 0;
+  border-inline-start: 2px solid var(--brass);
+  border-start-start-radius: 0;
+  border-end-start-radius: 0;
+  border-start-end-radius: 3px;
+  border-end-end-radius: 3px;
   padding: 16px 20px;
   font-size: 0.95rem;
   line-height: 1.6;
@@ -922,8 +935,8 @@ button:focus-visible {
   color: var(--muted);
   line-height: 1.8;
   white-space: pre-wrap;
-  border-left: 1px solid var(--line);
-  padding-left: 14px;
+  border-inline-start: 1px solid var(--line);
+  padding-inline-start: 14px;
 }
 
 footer {
@@ -1097,13 +1110,13 @@ footer {
   font-size: 0.84rem;
   line-height: 1.4;
   color: var(--parchment);
-  padding-left: 18px;
+  padding-inline-start: 18px;
   position: relative;
 }
 
 .trait-list li::before {
   position: absolute;
-  left: 0;
+  inset-inline-start: 0;
   font-family: var(--font-mono);
 }
 
@@ -1133,7 +1146,7 @@ footer {
   letter-spacing: 0.1em;
   text-transform: uppercase;
   color: var(--muted);
-  margin-right: 4px;
+  margin-inline-end: 4px;
 }
 
 .compat-badge {
@@ -1267,6 +1280,11 @@ footer {
   display: block;
 }
 
+/* Previous sits on the right in right-to-left languages, so its chevron points right. */
+html[dir="rtl"] .people-page-btn svg {
+  transform: scaleX(-1);
+}
+
 .people-page-btn:hover:not(:disabled) {
   border-color: var(--brass);
   background: var(--brass-soft);
@@ -1361,7 +1379,7 @@ footer {
 
 .person-shared-badge {
   display: inline-block;
-  margin-left: 7px;
+  margin-inline-start: 7px;
   padding: 1px 8px;
   border: 1px solid var(--brass);
   border-radius: 20px;
@@ -1392,8 +1410,18 @@ footer {
 
 @media (prefers-reduced-motion: reduce) {
   .person-photo-loading { animation: none; }
+  .dial-needle-group { transition: none; }
 }
 
-@media (prefers-reduced-motion: reduce) {
-  .dial-needle-group { transition: none; }
+/* Arabic script in right-to-left languages: letter-spacing pulls the letters
+   apart and breaks their joins, and the generic monospace fallback draws them
+   in a wide typewriter face. The labels keep their mono digits and Latin but
+   take Arabic letters from the system's sans font, untracked. The Breren
+   caption is Latin and keeps its tracking. */
+html[dir="rtl"] {
+  --font-mono: 'IBM Plex Mono', ui-monospace, Menlo, Consolas, sans-serif;
+}
+
+html[dir="rtl"] *:not(.topbar-logo-caption) {
+  letter-spacing: normal !important;
 }

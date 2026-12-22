@@ -1,3 +1,9 @@
+/*
++ Authors: 	Ran# <ran.hash@proton.me>
++ Created: 	2026/12/22 09:57:37.213031
++ Revised: 	2026/12/22 10:07:53.393497
+*/
+
 window.I18N = window.I18N || { strings: {}, data: {} };
 
 window.I18N.strings.zh = {
@@ -45,6 +51,14 @@ window.I18N.strings.zh = {
 
   tabByDate: "按日期",
   tabByName: "按姓名",
+
+  docTitleIndex: "生命之路数字计算器",
+  docTitleGuide: "生命之路数字指南",
+  calendarDialogLabel: "选择你的出生日期",
+  pagePrev: "上一页",
+  pageNext: "下一页",
+  breakdownSum: "总和",
+  filterLabel: "按数字筛选",
 
   monthNames: ["1月", "2月", "3月", "4月", "5月", "6月", "7月", "8月", "9月", "10月", "11月", "12月"],
   weekdayShort: ["日", "一", "二", "三", "四", "五", "六"]

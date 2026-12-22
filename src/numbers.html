@@ -1,18 +1,36 @@
+<!--
++ Authors: 	Ran# <ran.hash@proton.me>
++ Created: 	2026/12/22 09:57:36.017665
++ Revised: 	2026/12/22 10:07:51.340598
+-->
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Every numerology Life Path Number from 1 to 33: its strengths, its challenges, and the well-known people who share it.">
 <script>
+// Sets the theme before the stylesheet paints, so the page never flashes the
+// wrong one: ?theme= from breren.com, then the visitor's saved choice, then
+// the system's. Storage errors are reported by storage.js once it loads.
 (function () {
   var STORAGE_KEY = 'lifepath-theme';
   var fromQuery = new URLSearchParams(location.search).get('theme');
-  var theme = (fromQuery === 'light' || fromQuery === 'dark') ? fromQuery : (localStorage.getItem(STORAGE_KEY) || 'dark');
-  if (fromQuery) localStorage.setItem(STORAGE_KEY, theme);
+  var stored = null;
+  try { stored = localStorage.getItem(STORAGE_KEY); } catch (e) { /* reported once by storage.js */ }
+  var valid = function (v) { return v === 'light' || v === 'dark'; };
+  var theme = valid(fromQuery) ? fromQuery
+    : valid(stored) ? stored
+    : (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+  if (valid(fromQuery)) {
+    try { localStorage.setItem(STORAGE_KEY, theme); } catch (e) { /* reported once by storage.js */ }
+  }
   document.documentElement.setAttribute('data-theme', theme);
 })();
 </script>
 <title>Life Path Numbers Guide</title>
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -68,13 +86,14 @@
   <h1 id="txtTitle"></h1>
   <p class="subtitle" id="txtSubtitle"></p>
 
-  <div id="filter-bar" class="filter-bar"></div>
+  <div id="filter-bar" class="filter-bar" role="group"></div>
 
   <div id="list"></div>
 
   <footer id="txtFooter"></footer>
 </div>
 
+<script src="storage.js"></script>
 <script src="data.js"></script>
 <script src="wheel.js"></script>
 <script src="theme.js"></script>
@@ -112,13 +131,39 @@
 
   Theme.setupThemeToggle(I18N.t);
 
-  const selected = new Set();
+  const FILTER_STORAGE_KEY = 'lifepath-guide-filter';
+  const selected = new Set(loadFilter());
   let allChip;
 
+  // The numbers picked last visit, keeping only ones still on the dial.
+  function loadFilter() {
+    const raw = SafeStorage.get(FILTER_STORAGE_KEY);
+    if (!raw) return [];
+    try {
+      const saved = JSON.parse(raw);
+      return Array.isArray(saved) ? saved.filter(n => WHEEL_ORDER.includes(n)) : [];
+    } catch (e) {
+      console.warn('Life Path: the saved guide filter was unreadable and has been cleared.', e);
+      SafeStorage.remove(FILTER_STORAGE_KEY);
+      return [];
+    }
+  }
+
+  function saveFilter() {
+    if (selected.size) SafeStorage.set(FILTER_STORAGE_KEY, JSON.stringify(Array.from(selected)));
+    else SafeStorage.remove(FILTER_STORAGE_KEY);
+  }
+
+  function setChipState(chip, active) {
+    chip.classList.toggle('filter-chip-active', active);
+    chip.setAttribute('aria-pressed', String(active));
+  }
+
   function render() {
-    allChip.classList.toggle('filter-chip-active', selected.size === 0);
+    saveFilter();
+    setChipState(allChip, selected.size === 0);
     filterBarEl.querySelectorAll('.filter-chip[data-number]').forEach(chip => {
-      chip.classList.toggle('filter-chip-active', selected.has(Number(chip.dataset.number)));
+      setChipState(chip, selected.has(Number(chip.dataset.number)));
     });
     listEl.querySelectorAll('.guide-card').forEach(card => {
       card.hidden = selected.size > 0 && !selected.has(Number(card.dataset.number));
@@ -130,7 +175,8 @@
 
     allChip = document.createElement('button');
     allChip.type = 'button';
-    allChip.className = 'filter-chip' + (selected.size === 0 ? ' filter-chip-active' : '');
+    allChip.className = 'filter-chip';
+    setChipState(allChip, selected.size === 0);
     allChip.textContent = I18N.t('filterAll');
     allChip.addEventListener('click', () => {
       selected.clear();
@@ -141,7 +187,8 @@
     WHEEL_ORDER.forEach(n => {
       const chip = document.createElement('button');
       chip.type = 'button';
-      chip.className = 'filter-chip' + (selected.has(n) ? ' filter-chip-active' : '');
+      chip.className = 'filter-chip';
+      setChipState(chip, selected.has(n));
       chip.textContent = n;
       chip.dataset.number = n;
       chip.addEventListener('click', () => {
@@ -211,6 +258,9 @@
   }
 
   function applyTexts() {
+    document.title = I18N.t('docTitleGuide');
+    Theme.updateLabel(I18N.t);
+    filterBarEl.setAttribute('aria-label', I18N.t('filterLabel'));
     document.getElementById('txtBackToSetDate').textContent = I18N.t('backToSetDate');
     document.getElementById('txtEyebrow').textContent = I18N.t('eyebrowGuide');
     document.getElementById('txtTitle').textContent = I18N.t('titleGuide');

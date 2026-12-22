@@ -1,3 +1,9 @@
+/*
++ Authors: 	Ran# <ran.hash@proton.me>
++ Created: 	2026/12/22 09:57:36.679768
++ Revised: 	2026/12/22 10:07:52.609747
+*/
+
 window.I18N = window.I18N || { strings: {}, data: {} };
 
 window.I18N.strings.id = {
@@ -45,6 +51,14 @@ window.I18N.strings.id = {
 
   tabByDate: "Berdasarkan Tanggal",
   tabByName: "Berdasarkan Nama",
+
+  docTitleIndex: "Kalkulator Angka Jalur Kehidupan",
+  docTitleGuide: "Panduan Angka Jalur Kehidupan",
+  calendarDialogLabel: "Pilih tanggal lahir Anda",
+  pagePrev: "Halaman sebelumnya",
+  pageNext: "Halaman berikutnya",
+  breakdownSum: "Jumlah",
+  filterLabel: "Saring menurut angka",
 
   monthNames: ["Januari", "Februari", "Maret", "April", "Mei", "Juni", "Juli", "Agustus", "September", "Oktober", "November", "Desember"],
   weekdayShort: ["Min", "Sen", "Sel", "Rab", "Kam", "Jum", "Sab"]

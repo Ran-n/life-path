@@ -1,3 +1,9 @@
+/*
++ Authors: 	Ran# <ran.hash@proton.me>
++ Created: 	2026/12/22 09:57:36.276989
++ Revised: 	2026/12/22 10:07:51.844949
+*/
+
 window.I18N = window.I18N || { strings: {}, data: {} };
 
 window.I18N.strings.en = {
@@ -45,6 +51,14 @@ window.I18N.strings.en = {
 
   tabByDate: "By Date",
   tabByName: "By Name",
+
+  docTitleIndex: "Life Path Number Calculator",
+  docTitleGuide: "Life Path Numbers Guide",
+  calendarDialogLabel: "Choose your date of birth",
+  pagePrev: "Previous page",
+  pageNext: "Next page",
+  breakdownSum: "Sum",
+  filterLabel: "Filter by number",
 
   monthNames: ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"],
   weekdayShort: ["S", "M", "T", "W", "T", "F", "S"]

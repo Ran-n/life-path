@@ -1,14 +1,30 @@
 /*
++ Authors: 	Ran# <ran.hash@proton.me>
++ Created: 	2026/12/22 09:57:36.129384
++ Revised: 	2026/12/22 10:07:51.551873
+*/
+
+/*
  * Dark/light theme toggle, shared across pages.
  * Required markup: <button class="theme-btn" id="theme-toggle" type="button"></button>
  * The head of every page must also run the anti-flash snippet that sets
  * data-theme on <html> before the stylesheet loads (see index.html/numbers.html).
+ * Needs storage.js loaded first. Pages call updateLabel(I18N.t) again whenever
+ * the language changes, so the toggle's label follows it.
  */
 (function (global) {
   var STORAGE_KEY = 'lifepath-theme';
+  var OS_DARK = window.matchMedia('(prefers-color-scheme: dark)');
 
+  // The visitor's own choice, or null until they make one.
+  function storedTheme() {
+    var value = SafeStorage.get(STORAGE_KEY);
+    return value === 'light' || value === 'dark' ? value : null;
+  }
+
+  // Until the visitor picks a theme, the page follows the system's, as breren.com does.
   function effectiveTheme() {
-    return localStorage.getItem(STORAGE_KEY) || 'dark';
+    return storedTheme() || (OS_DARK.matches ? 'dark' : 'light');
   }
 
   function applyTheme(theme) {
@@ -33,7 +49,9 @@
         var url = new URL(a.href, location.href);
         url.searchParams.set('theme', theme);
         a.href = url.toString();
-      } catch (e) { /* malformed href, leave untouched */ }
+      } catch (e) {
+        console.warn('Life Path: could not tag the link back to breren.com with the theme.', e);
+      }
     });
   }
 
@@ -52,8 +70,13 @@
     updateLabel(t);
     btn.addEventListener('click', function () {
       var next = effectiveTheme() === 'light' ? 'dark' : 'light';
-      localStorage.setItem(STORAGE_KEY, next);
+      SafeStorage.set(STORAGE_KEY, next);
       applyTheme(next);
+      updateLabel(t);
+    });
+    OS_DARK.addEventListener('change', function () {
+      if (storedTheme()) return;
+      applyTheme(effectiveTheme());
       updateLabel(t);
     });
   }
@@ -61,6 +84,7 @@
   global.Theme = {
     effectiveTheme: effectiveTheme,
     applyTheme: applyTheme,
-    setupThemeToggle: setupThemeToggle
+    setupThemeToggle: setupThemeToggle,
+    updateLabel: updateLabel
   };
 })(window);

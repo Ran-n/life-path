@@ -1,3 +1,9 @@
+/*
++ Authors: 	Ran# <ran.hash@proton.me>
++ Created: 	2026/12/22 09:57:36.832355
++ Revised: 	2026/12/22 10:07:52.763351
+*/
+
 window.I18N = window.I18N || { strings: {}, data: {} };
 
 window.I18N.strings.pa = {
@@ -45,6 +51,14 @@ window.I18N.strings.pa = {
 
   tabByDate: "ਤਾਰੀਖ਼ ਅਨੁਸਾਰ",
   tabByName: "ਨਾਮ ਅਨੁਸਾਰ",
+
+  docTitleIndex: "ਜੀਵਨ ਮਾਰਗ ਅੰਕ ਕੈਲਕੁਲੇਟਰ",
+  docTitleGuide: "ਜੀਵਨ ਮਾਰਗ ਅੰਕ ਮਾਰਗਦਰਸ਼ਿਕਾ",
+  calendarDialogLabel: "ਆਪਣੀ ਜਨਮ ਮਿਤੀ ਚੁਣੋ",
+  pagePrev: "ਪਿਛਲਾ ਪੰਨਾ",
+  pageNext: "ਅਗਲਾ ਪੰਨਾ",
+  breakdownSum: "ਜੋੜ",
+  filterLabel: "ਅੰਕ ਅਨੁਸਾਰ ਛਾਂਟੋ",
 
   monthNames: ["ਜਨਵਰੀ", "ਫ਼ਰਵਰੀ", "ਮਾਰਚ", "ਅਪ੍ਰੈਲ", "ਮਈ", "ਜੂਨ", "ਜੁਲਾਈ", "ਅਗਸਤ", "ਸਤੰਬਰ", "ਅਕਤੂਬਰ", "ਨਵੰਬਰ", "ਦਸੰਬਰ"],
   weekdayShort: ["ਐ", "ਸੋ", "ਮੰ", "ਬੁ", "ਵੀ", "ਸ਼ੁ", "ਸ਼"]

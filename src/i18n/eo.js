@@ -1,3 +1,9 @@
+/*
++ Authors: 	Ran# <ran.hash@proton.me>
++ Created: 	2026/12/22 09:57:36.360862
++ Revised: 	2026/12/22 10:07:52.368133
+*/
+
 window.I18N = window.I18N || { strings: {}, data: {} };
 
 window.I18N.strings.eo = {
@@ -45,6 +51,14 @@ window.I18N.strings.eo = {
 
   tabByDate: "Laŭ Dato",
   tabByName: "Laŭ Nomo",
+
+  docTitleIndex: "Kalkulilo de la Viva-Voja Nombro",
+  docTitleGuide: "Gvidisto pri la Viva-Vojaj Nombroj",
+  calendarDialogLabel: "Elektu vian naskiĝdaton",
+  pagePrev: "Antaŭa paĝo",
+  pageNext: "Sekva paĝo",
+  breakdownSum: "Sumo",
+  filterLabel: "Filtri laŭ nombro",
 
   monthNames: ["Januaro", "Februaro", "Marto", "Aprilo", "Majo", "Junio", "Julio", "Aŭgusto", "Septembro", "Oktobro", "Novembro", "Decembro"],
   weekdayShort: ["D", "L", "Ma", "Me", "Ĵ", "V", "S"]

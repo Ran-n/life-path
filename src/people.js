@@ -1,3 +1,9 @@
+/*
++ Authors: 	Ran# <ran.hash@proton.me>
++ Created: 	2026/12/22 09:57:36.092516
++ Revised: 	2026/12/22 10:07:51.508933
+*/
+
 const personCache = new Map();
 
 function shuffledCopy(arr) {
@@ -61,9 +67,19 @@ function computeSharedBirthdays(figures) {
   return shared;
 }
 
+// Day and month in the reader's language and order ("July 14", "14 juillet").
+function formatMonthDay(month, day) {
+  const date = new Date(2000, month - 1, day);
+  try {
+    return new Intl.DateTimeFormat(I18N.getLang(), { month: 'long', day: 'numeric' }).format(date);
+  } catch (e) {
+    console.warn('Life Path: no date format for this language, using the month list.', e);
+    return `${I18N.t('monthNames')[month - 1]} ${day}`;
+  }
+}
+
 function formatSharedBirthdayTitle(sharedInfo) {
-  const months = I18N.t('monthNames');
-  const date = `${months[sharedInfo.month - 1]} ${sharedInfo.day}`;
+  const date = formatMonthDay(sharedInfo.month, sharedInfo.day);
   return I18N.t('sharedBirthdayTooltip', { date, names: sharedInfo.others.join(', ') });
 }
 
@@ -77,15 +93,18 @@ function initials(name) {
     .toUpperCase();
 }
 
+const WIKIPEDIA_TIMEOUT_MS = 8000;
+
 async function fetchPersonSummary(name) {
   if (personCache.has(name)) return personCache.get(name);
 
   const promise = (async () => {
     try {
       const res = await fetch(
-        `https://en.wikipedia.org/api/rest_v1/page/summary/${encodeURIComponent(name.replace(/ /g, '_'))}`
+        `https://en.wikipedia.org/api/rest_v1/page/summary/${encodeURIComponent(name.replace(/ /g, '_'))}`,
+        { signal: AbortSignal.timeout(WIKIPEDIA_TIMEOUT_MS) }
       );
-      if (!res.ok) throw new Error('not found');
+      if (!res.ok) throw new Error(`Wikipedia answered ${res.status}`);
       const json = await res.json();
       return {
         name,
@@ -95,6 +114,10 @@ async function fetchPersonSummary(name) {
           || `https://en.wikipedia.org/wiki/${encodeURIComponent(name.replace(/ /g, '_'))}`
       };
     } catch (e) {
+      // The card keeps its initials and still links to the article; the next
+      // time the card is built, the summary is asked for again.
+      console.warn(`Life Path: no Wikipedia summary for ${name}.`, e);
+      personCache.delete(name);
       return {
         name,
         thumbnail: null,
@@ -142,7 +165,7 @@ function fetchPersonSummaryForCard(card, name) {
     if (data.thumbnail) {
       const img = document.createElement('img');
       img.src = data.thumbnail;
-      img.alt = name;
+      img.alt = ''; // the name is written right next to the photo
       img.loading = 'lazy';
       photoEl.innerHTML = '';
       photoEl.appendChild(img);
@@ -172,6 +195,7 @@ function buildPeopleSection(figures) {
   const toggleBtn = document.createElement('button');
   toggleBtn.type = 'button';
   toggleBtn.className = 'people-toggle';
+  toggleBtn.setAttribute('aria-expanded', 'false');
   toggleBtn.innerHTML = `
     <span class="people-toggle-label">${I18N.t('seeWhoLabel')}</span>
     <span class="people-toggle-count">${figures.length}</span>
@@ -220,7 +244,7 @@ function buildPeopleSection(figures) {
     prevBtn.type = 'button';
     prevBtn.className = 'people-page-btn';
     prevBtn.innerHTML = chevron('prev');
-    prevBtn.setAttribute('aria-label', 'Previous page');
+    prevBtn.setAttribute('aria-label', I18N.t('pagePrev'));
     prevBtn.disabled = page === 0;
     prevBtn.addEventListener('click', () => { page -= 1; renderPage(); });
 
@@ -232,7 +256,7 @@ function buildPeopleSection(figures) {
     nextBtn.type = 'button';
     nextBtn.className = 'people-page-btn';
     nextBtn.innerHTML = chevron('next');
-    nextBtn.setAttribute('aria-label', 'Next page');
+    nextBtn.setAttribute('aria-label', I18N.t('pageNext'));
     nextBtn.disabled = page === totalPages - 1;
     nextBtn.addEventListener('click', () => { page += 1; renderPage(); });
 
@@ -249,6 +273,7 @@ function buildPeopleSection(figures) {
 
     if (opening) {
       panel.hidden = false;
+      toggleBtn.setAttribute('aria-expanded', 'true');
       toggleBtn.classList.add('people-toggle-open');
       labelEl.textContent = I18N.t('hideFiguresLabel');
       if (!loaded) {
@@ -257,6 +282,7 @@ function buildPeopleSection(figures) {
       }
     } else {
       panel.hidden = true;
+      toggleBtn.setAttribute('aria-expanded', 'false');
       toggleBtn.classList.remove('people-toggle-open');
       labelEl.textContent = I18N.t('seeWhoLabel');
     }
@@ -277,6 +303,7 @@ function buildDetailsSection(details) {
   const toggleBtn = document.createElement('button');
   toggleBtn.type = 'button';
   toggleBtn.className = 'people-toggle details-toggle';
+  toggleBtn.setAttribute('aria-expanded', 'false');
   toggleBtn.innerHTML = `<span class="people-toggle-label">${I18N.t('readFullProfile')}</span>`;
 
   const panel = document.createElement('div');
@@ -289,6 +316,7 @@ function buildDetailsSection(details) {
   toggleBtn.addEventListener('click', () => {
     const opening = panel.hidden;
     panel.hidden = !opening;
+    toggleBtn.setAttribute('aria-expanded', String(opening));
     toggleBtn.classList.toggle('people-toggle-open', opening);
     labelEl.textContent = opening ? I18N.t('hideFullProfile') : I18N.t('readFullProfile');
   });

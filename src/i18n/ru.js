@@ -1,3 +1,9 @@
+/*
++ Authors: 	Ran# <ran.hash@proton.me>
++ Created: 	2026/12/22 09:57:36.906873
++ Revised: 	2026/12/22 10:07:52.873789
+*/
+
 window.I18N = window.I18N || { strings: {}, data: {} };
 
 window.I18N.strings.ru = {
@@ -45,6 +51,14 @@ window.I18N.strings.ru = {
 
   tabByDate: "По Дате",
   tabByName: "По Имени",
+
+  docTitleIndex: "Калькулятор числа жизненного пути",
+  docTitleGuide: "Руководство по числам жизненного пути",
+  calendarDialogLabel: "Выберите дату рождения",
+  pagePrev: "Предыдущая страница",
+  pageNext: "Следующая страница",
+  breakdownSum: "Сумма",
+  filterLabel: "Фильтр по числу",
 
   monthNames: ["Январь", "Февраль", "Март", "Апрель", "Май", "Июнь", "Июль", "Август", "Сентябрь", "Октябрь", "Ноябрь", "Декабрь"],
   weekdayShort: ["Вс", "Пн", "Вт", "Ср", "Чт", "Пт", "Сб"]

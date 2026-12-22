@@ -1,4 +1,10 @@
 /*
++ Authors: 	Ran# <ran.hash@proton.me>
++ Created: 	2026/12/22 09:57:36.317499
++ Revised: 	2026/12/22 10:07:51.982439
+*/
+
+/*
  * Shared language-picker + translation plumbing for the Life Path site.
  * Each per-language file (src/i18n/<code>.js) registers itself into
  * window.I18N.strings[code] and window.I18N.data[code] before this file's
@@ -79,8 +85,11 @@
   var STORAGE_LANG = 'lifepath-lang';
   var currentLang = 'en';
 
+  // Only codes from LANGUAGES count, so a handed-off ?lang= such as
+  // "constructor" can't match an inherited object property.
   function isLoaded(code) {
-    return !!global.I18N.strings[code];
+    return SUPPORTED_LANGS.indexOf(code) !== -1 &&
+      Object.prototype.hasOwnProperty.call(global.I18N.strings, code);
   }
 
   // breren.com hands off the visitor's current language via ?lang= when
@@ -89,10 +98,10 @@
   function detectLang() {
     var fromQuery = (new URLSearchParams(location.search).get('lang') || '').toLowerCase();
     if (fromQuery && isLoaded(fromQuery)) {
-      localStorage.setItem(STORAGE_LANG, fromQuery);
+      SafeStorage.set(STORAGE_LANG, fromQuery);
       return fromQuery;
     }
-    var stored = localStorage.getItem(STORAGE_LANG);
+    var stored = SafeStorage.get(STORAGE_LANG);
     if (stored && isLoaded(stored)) return stored;
     var candidates = navigator.languages || [navigator.language || 'en'];
     for (var i = 0; i < candidates.length; i++) {
@@ -128,7 +137,8 @@
     var raw = (key in store) ? store[key] : (key in fallback ? fallback[key] : key);
     if (vars) {
       Object.keys(vars).forEach(function (k) {
-        raw = raw.replace(new RegExp('\\{' + k + '\\}', 'g'), vars[k]);
+        // A function replacement keeps "$&"-style sequences in a typed name literal.
+        raw = raw.replace(new RegExp('\\{' + k + '\\}', 'g'), function () { return vars[k]; });
       });
     }
     return raw;
@@ -157,7 +167,7 @@
     if (!trigger || !menu) return;
 
     var available = LANGUAGES.filter(function (lang) {
-      return !!global.I18N.strings[lang.code];
+      return isLoaded(lang.code);
     });
 
     available.forEach(function (lang) {
@@ -172,7 +182,7 @@
       btn.innerHTML = '<span class="flag">' + lang.flag + '</span><span>' + lang.name + '</span>';
       btn.addEventListener('click', function () {
         currentLang = lang.code;
-        localStorage.setItem(STORAGE_LANG, lang.code);
+        SafeStorage.set(STORAGE_LANG, lang.code);
         applyDirection(lang.code);
         updateTrigger();
         closeMenu();
@@ -228,7 +238,9 @@
         var url = new URL(a.href, location.href);
         url.searchParams.set('lang', lang);
         a.href = url.toString();
-      } catch (e) { /* malformed href, leave untouched */ }
+      } catch (e) {
+        console.warn('Life Path: could not tag the link back to breren.com with the language.', e);
+      }
     });
   }
 
