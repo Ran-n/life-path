@@ -1,7 +1,7 @@
 <!--
 + Authors: 	Ran# <ran.hash@proton.me>
 + Created: 	2026/12/22 09:57:37.248755
-+ Revised: 	2026/12/22 10:07:51.252236
++ Revised: 	2026/12/23 23:16:57.261933
 -->
 
 # Life Path Number Calculator
@@ -31,7 +31,7 @@ Translations live in [`src/i18n/`](src/i18n/), one file per language code (e.g. 
 
 ## Hosting
 
-The site is mirrored across three hosts, each publishing `src/` on push to `main`, so a GitHub outage doesn't take the site down.
+The site is mirrored across two hosts, each publishing `src/` on push to `main`, so a GitHub outage doesn't take the site down.
 
 ### GitHub Pages (primary)
 
@@ -42,10 +42,6 @@ A workflow at [`.github/workflows/pages.yml`](.github/workflows/pages.yml) deplo
 3. Under **Build and deployment**, set **Source** to `GitHub Actions`.
 4. Push to `main` (or run the workflow manually) to trigger a deploy.
 5. GitHub will publish the site at `https://<your-username>.github.io/<repo-name>/`.
-
-### GitLab Pages (backup)
-
-[`.gitlab-ci.yml`](.gitlab-ci.yml) publishes `src/` via the `pages` job. Push to GitLab and Pages deploys automatically at `https://<your-username>.gitlab.io/<repo-name>/` — no extra setup needed.
 
 ### Codeberg Pages (backup)
 
