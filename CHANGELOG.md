@@ -1,7 +1,7 @@
 <!--
 + Authors: 	Ran# <ran.hash@proton.me>
 + Created: 	2026/12/22 09:57:37.285971
-+ Revised: 	2026/12/23 23:16:57.096844
++ Revised: 	2026/12/23 23:20:47.985612
 -->
 
 # Changelog
@@ -18,6 +18,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ### Removed
 
+- Removed the Codeberg copy of the site and its workflow; the code is on GitHub and GitLab
 - Removed the GitLab Pages copy of the site; GitHub Pages publishes it
 
 ## [1.0.0] - 2026-12-22

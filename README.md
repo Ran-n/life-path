@@ -1,7 +1,7 @@
 <!--
 + Authors: 	Ran# <ran.hash@proton.me>
 + Created: 	2026/12/22 09:57:37.248755
-+ Revised: 	2026/12/23 23:16:57.261933
++ Revised: 	2026/12/23 23:20:48.090320
 -->
 
 # Life Path Number Calculator
@@ -42,10 +42,6 @@ A workflow at [`.github/workflows/pages.yml`](.github/workflows/pages.yml) deplo
 3. Under **Build and deployment**, set **Source** to `GitHub Actions`.
 4. Push to `main` (or run the workflow manually) to trigger a deploy.
 5. GitHub will publish the site at `https://<your-username>.github.io/<repo-name>/`.
-
-### Codeberg Pages (backup)
-
-[`.forgejo/workflows/deploy-pages.yml`](.forgejo/workflows/deploy-pages.yml) copies `src/` onto an orphan `pages` branch (including `src/CNAME` as `.domains`), which is what Codeberg Pages serves from. Push to Codeberg and it deploys at `https://<your-username>.codeberg.page/<repo-name>/` (or the custom domain in `src/CNAME`, once DNS points at it).
 
 ## Contributing
 
