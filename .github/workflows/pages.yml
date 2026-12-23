@@ -19,12 +19,30 @@ jobs:
     runs-on: ubuntu-latest
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      url: ${{ steps.deployment.outputs.page_url || steps.second.outputs.page_url || steps.third.outputs.page_url }}
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
         with:
           path: src
-      - id: deployment
-        uses: actions/deploy-pages@v4
+      # GitHub can take a while (46 s was seen) to list a file it has just
+      # stored, and deploy-pages fails at once when it isn't listed:
+      # https://github.com/actions/deploy-pages/issues/451. So a failed
+      # deploy is tried twice more; only the last one fails the run.
+      - name: Deploy to GitHub Pages
+        id: deployment
+        continue-on-error: true
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
+      - if: steps.deployment.outcome == 'failure'
+        run: sleep 10
+      - name: Deploy again
+        id: second
+        if: steps.deployment.outcome == 'failure'
+        continue-on-error: true
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
+      - if: steps.second.outcome == 'failure'
+        run: sleep 60
+      - name: Deploy one last time
+        id: third
+        if: steps.second.outcome == 'failure'
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1

@@ -1,7 +1,7 @@
 <!--
 + Authors: 	Ran# <ran.hash@proton.me>
 + Created: 	2026/12/22 09:57:37.285971
-+ Revised: 	2026/12/22 10:10:58.987507
++ Revised: 	2026/12/23 22:54:14.335089
 -->
 
 # Changelog
@@ -11,6 +11,10 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ## [Unreleased]
+
+### Fixed
+
+- Fixed site deploys that failed when GitHub hadn't listed the uploaded files yet: the Pages workflow now tries again after 10 and 60 seconds, and its actions moved off the deprecated Node.js 20
 
 ## [1.0.0] - 2026-12-22
 
